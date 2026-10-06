@@ -1,5 +1,5 @@
 """
-CypherCrescent - Python library for cooks and food lovers.
+SEPALSOLVER - A Comprehensive C# Mathematics Library.
 """
 
 __version__ = "0.1.0"
