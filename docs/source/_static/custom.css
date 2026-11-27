@@ -1,0 +1,1017 @@
+﻿/* ==========================================================================
+   SEPALSOLVER BOOK - MODERN TECHNICAL THEME
+   Typography:
+     - Body: Inter / Source Sans 3
+     - Headings: Inter (Bold / Semi-Bold)
+     - Code & Monospace: JetBrains Mono / Cascadia Code
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,400;0,600;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+:root {
+    /* Bright Clean Canvas */
+    --ss-bg-canvas: #ffffff;
+    --ss-bg-surface: #ffffff;
+    --ss-bg-sidebar: #f8fafc;
+    --ss-bg-sidebar-search: #f1f5f9;
+    --ss-bg-sidebar-active: #e0f2fe;
+
+    /* Code & Terminal Palette */
+    --ss-bg-code: #f8fafc;
+    --ss-border-code: #e2e8f0;
+    --ss-bg-terminal: #f8fafc;
+    --ss-bg-code-inline: #f1f5f9;
+
+    /* Typography & Text */
+    --ss-text-heading: #0f172a;
+    /* Deep Slate / Charcoal */
+    --ss-text-main: #2d3748;
+    /* Crisp Reading Body */
+    --ss-text-muted: #64748b;
+    /* Muted Slate */
+    --ss-text-code-inline: #0369a1;
+    /* Deep Tech Blue */
+
+    /* Borders & Accents */
+    --ss-border: #e2e8f0;
+    --ss-border-dark: #cbd5e1;
+    --ss-primary: #0284c7;
+    /* Blue Accent */
+    --ss-primary-dark: #0369a1;
+    --ss-primary-light: #e0f2fe;
+
+    /* Radii & Shadows */
+    --ss-radius-sm: 6px;
+    --ss-radius-md: 8px;
+    --ss-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+    --ss-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* ==========================================================================
+   1. Global Layout & Typography (Inter / Source Sans 3)
+   ========================================================================== */
+
+html,
+body,
+.wy-body-for-nav,
+.rst-content {
+    font-family: "Inter", "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    background-color: var(--ss-bg-canvas) !important;
+    color: var(--ss-text-main) !important;
+    font-size: 16.5px !important;
+    line-height: 1.75 !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.wy-nav-content-wrap {
+    background-color: var(--ss-bg-canvas) !important;
+}
+
+.wy-nav-content {
+    max-width: 1060px !important;
+    padding: 2.4rem 3.2rem 4.8rem 3.2rem !important;
+    background-color: var(--ss-bg-canvas) !important;
+}
+
+/* ==========================================================================
+   2. Headings & Titles (Inter Bold / Semi-Bold)
+   ========================================================================== */
+
+.rst-content h1,
+.rst-content h2,
+.rst-content h3,
+.rst-content h4,
+.rst-content h5,
+.rst-content h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Inter", "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+    color: var(--ss-text-heading) !important;
+    letter-spacing: -0.02em !important;
+    position: relative;
+}
+
+.rst-content h1 {
+    font-size: 2.25rem !important;
+    font-weight: 600 !important;
+    margin-top: 1rem !important;
+    margin-bottom: 1.8rem !important;
+    line-height: 1.28 !important;
+    border-bottom: 1.5px solid var(--ss-border) !important;
+    padding-bottom: 0.7rem !important;
+}
+
+.rst-content h2 {
+    font-size: 1.65rem !important;
+    font-weight: 600 !important;
+    margin-top: 2.6rem !important;
+    margin-bottom: 1.1rem !important;
+    line-height: 1.32 !important;
+    border-bottom: 1px solid var(--ss-border) !important;
+    padding-bottom: 0.45rem !important;
+}
+
+.rst-content h3 {
+    font-size: 1.30rem !important;
+    font-weight: 500 !important;
+    margin-top: 2.0rem !important;
+    margin-bottom: 0.8rem !important;
+    line-height: 1.4 !important;
+}
+
+.rst-content h4 {
+    font-size: 1.12rem !important;
+    font-weight: 500 !important;
+    margin-top: 1.6rem !important;
+    margin-bottom: 0.55rem !important;
+}
+
+.rst-content h5,
+.rst-content h6 {
+    font-size: 1.02rem !important;
+    font-weight: 500 !important;
+}
+
+.rst-content p {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    margin-bottom: 1.4rem !important;
+    color: var(--ss-text-main) !important;
+    font-size: 1.05rem !important;
+}
+
+.rst-content a {
+    color: var(--ss-primary-dark) !important;
+    font-weight: 500 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 3px !important;
+    text-decoration-thickness: 1.5px !important;
+    transition: color 0.15s ease !important;
+}
+
+.rst-content a:hover {
+    color: var(--ss-primary) !important;
+    text-decoration-thickness: 2px !important;
+}
+
+/* ==========================================================================
+   3. Sidebar Navigation & Search (Inter)
+   ========================================================================== */
+
+.wy-nav-side {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    background-color: var(--ss-bg-sidebar) !important;
+    border-right: 1px solid var(--ss-border) !important;
+    box-shadow: 1px 0 0 rgba(0, 0, 0, 0.02) !important;
+}
+
+.wy-side-nav-search {
+    background-color: var(--ss-bg-sidebar) !important;
+    border-bottom: 1px solid var(--ss-border) !important;
+    padding: 1.8rem 1.4rem 1.4rem 1.4rem !important;
+}
+
+.wy-side-nav-search>a {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    font-size: 1.25rem !important;
+    font-weight: 700 !important;
+    color: var(--ss-text-heading) !important;
+    letter-spacing: -0.01em !important;
+}
+
+.wy-side-nav-search .version {
+    color: var(--ss-text-muted) !important;
+    font-size: 0.85rem !important;
+}
+
+.wy-side-nav-search input[type="text"] {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    background-color: var(--ss-bg-sidebar-search) !important;
+    border: 1px solid var(--ss-border) !important;
+    border-radius: var(--ss-radius-md) !important;
+    color: var(--ss-text-heading) !important;
+    padding: 0.6rem 0.9rem !important;
+    box-shadow: none !important;
+    font-size: 0.92rem !important;
+}
+
+.wy-side-nav-search input[type="text"]:focus {
+    border-color: var(--ss-primary) !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+}
+
+.wy-menu-vertical a {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    color: var(--ss-text-main) !important;
+    font-size: 0.94rem !important;
+    font-weight: 500 !important;
+    padding: 0.55rem 1.4rem !important;
+    border-left: 3px solid transparent !important;
+}
+
+.wy-menu-vertical a:hover {
+    background-color: #f1f5f9 !important;
+    color: var(--ss-primary-dark) !important;
+}
+
+.wy-menu-vertical li.current>a,
+.wy-menu-vertical li.on a {
+    background-color: var(--ss-bg-sidebar-active) !important;
+    color: var(--ss-primary-dark) !important;
+    font-weight: 600 !important;
+    border-left: 3px solid var(--ss-primary) !important;
+}
+
+/* ==========================================================================
+   4. Code Blocks, Monospace & Syntax (JetBrains Mono / Cascadia Code)
+   ========================================================================== */
+
+code,
+kbd,
+pre,
+samp,
+tt,
+.rst-content tt,
+.rst-content code,
+.rst-content pre,
+.rst-content .highlight pre,
+.rst-content .literal-block,
+div[class^="highlight"] pre,
+.highlight,
+.terminal {
+    font-family: "JetBrains Mono", "Cascadia Code", "Cascadia Mono", Consolas, "Courier New", monospace !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Inline Code Badges */
+.rst-content code.literal,
+.rst-content tt.literal,
+.rst-content code {
+    background-color: var(--ss-bg-code-inline) !important;
+    color: var(--ss-text-code-inline) !important;
+    border: 1px solid var(--ss-border) !important;
+    border-radius: var(--ss-radius-sm) !important;
+    padding: 0.18em 0.45em !important;
+    font-size: 0.88em !important;
+    font-weight: 500 !important;
+    word-break: break-word !important;
+}
+
+/* Container Wrapper for Code Blocks - Zero Margin All Sides */
+.rst-content div[class^="highlight"],
+.rst-content div[class*="highlight"],
+.rst-content div.highlight,
+.rst-content .highlight,
+.rst-content .literal-block,
+.rst-content pre.literal-block,
+.rst-content div.literal-block-wrapper,
+.literal-block-wrapper,
+div.literal-block-wrapper,
+div[class^="highlight"],
+div[class*="highlight"] {
+    background-color: var(--ss-bg-code) !important;
+    border: 1px solid var(--ss-border-code) !important;
+    border-radius: var(--ss-radius-md) !important;
+    margin: 0 !important;
+    box-shadow: var(--ss-shadow-sm) !important;
+    overflow-x: auto !important;
+}
+
+/* Reset inner highlight wrapper inside outer code block containers to eliminate double borders */
+.rst-content div[class^="highlight"] div.highlight,
+.rst-content div[class*="highlight"] div.highlight,
+.rst-content div[class^="highlight"] .highlight,
+.rst-content div[class*="highlight"] .highlight,
+.rst-content div.literal-block-wrapper div[class^="highlight"],
+.rst-content div.literal-block-wrapper div.highlight,
+div[class^="highlight"] div.highlight,
+div[class*="highlight"] div.highlight,
+div.literal-block-wrapper div[class^="highlight"],
+div.literal-block-wrapper div.highlight {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: visible !important;
+}
+
+/* Pre block formatting - Zero Margin All Sides */
+.rst-content div[class^="highlight"] pre,
+.rst-content div[class*="highlight"] pre,
+.rst-content div.highlight pre,
+.rst-content .highlight pre,
+.rst-content .literal-block pre,
+.rst-content pre.literal-block,
+.rst-content pre,
+pre {
+    background-color: var(--ss-bg-code) !important;
+    color: #1e293b !important;
+    padding: 1.2rem 1.4rem !important;
+    font-size: 0.92rem !important;
+    line-height: 1.65 !important;
+    margin: 0 !important;
+    border: none !important;
+}
+
+/* Copy Button Styling */
+button.copybtn {
+    opacity: 0.5 !important;
+    transition: opacity 0.2s ease, background-color 0.2s ease !important;
+    border-radius: var(--ss-radius-sm) !important;
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid var(--ss-border) !important;
+}
+
+button.copybtn:hover {
+    opacity: 1 !important;
+    background-color: #ffffff !important;
+}
+
+/* ==========================================================================
+   Visual Studio / Antigravity Light Syntax Highlighting
+   - Identifiers, Variables & Fields: Deep Navy Blue (#001080)
+   - Keywords & Control Flow: VS Blue (#0000ff)
+   - Primitive Types & Constants: VS Blue (#0000ff)
+   - Classes, Structs, Interfaces & Builtin Types: VS Teal (#267f99)
+   - Methods & Functions: Warm Amber / Golden Brown (#795e26)
+   - Strings: Dark Crimson Red (#a31515)
+   - Numbers: Emerald Green (#098658)
+   - Comments: Forest Green Italic (#008000)
+   - Operators & Punctuation: Clean Slate (#000000 / #333333)
+   ========================================================================== */
+
+/* 1. General Names / Identifiers & Variables (Default for variables, parameters, fields in C#) */
+.highlight .n,
+.highlight .nv,
+.highlight .vc,
+.highlight .vg,
+.highlight .vi,
+.highlight .vm,
+.highlight .na,
+.highlight .no {
+    color: #001080 !important;
+}
+
+/* 2. Keywords & Control Flow */
+.highlight .k,
+.highlight .kd,
+.highlight .kn,
+.highlight .kp,
+.highlight .kr {
+    color: #0000ff !important;
+    font-weight: 600 !important;
+}
+
+/* Primitive Type Keywords (double, int, string, bool, void, var, object, decimal) */
+.highlight .kt {
+    color: #0000ff !important;
+    font-weight: 600 !important;
+}
+
+/* Keyword Constants (true, false, null) */
+.highlight .kc {
+    color: #0000ff !important;
+    font-weight: 600 !important;
+}
+
+/* Word Operators (is, as, typeof, sizeof) */
+.highlight .ow {
+    color: #0000ff !important;
+    font-weight: 600 !important;
+}
+
+/* 3. Classes, Structs, Interfaces, Namespaces, Builtins & Exceptions (Visual Studio Teal) */
+.highlight .nc,
+.highlight .nn,
+.highlight .nb,
+.highlight .ne,
+.highlight .nd,
+.highlight .nt {
+    color: #267f99 !important;
+    font-weight: 600 !important;
+}
+
+/* 4. Methods & Functions (Visual Studio Golden Brown / Warm Amber) */
+.highlight .nf,
+.highlight .fm {
+    color: #795e26 !important;
+    font-weight: 600 !important;
+}
+
+/* 5. Strings (Visual Studio Crimson) */
+.highlight .s,
+.highlight .sa,
+.highlight .sb,
+.highlight .sc,
+.highlight .dl,
+.highlight .sd,
+.highlight .s2,
+.highlight .se,
+.highlight .sh,
+.highlight .sx,
+.highlight .sr,
+.highlight .s1,
+.highlight .ss {
+    color: #a31515 !important;
+}
+
+/* String Interpolation Delimiters (Curly Brackets { } in $"M = {M}") */
+.highlight .si,
+.highlight .si .p {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    text-shadow: 0 0 1px #0f172a, 0 1px 2px rgba(15, 23, 42, 0.7) !important;
+}
+
+/* Ensure tokens inside string interpolation retain their syntax highlighting */
+.highlight .si .n,
+.highlight .si .nv,
+.highlight .si .na {
+    color: #001080 !important;
+    text-shadow: none !important;
+    font-weight: normal !important;
+}
+
+.highlight .si .nf,
+.highlight .si .fm {
+    color: #795e26 !important;
+    text-shadow: none !important;
+    font-weight: 600 !important;
+}
+
+.highlight .si .m,
+.highlight .si .mf,
+.highlight .si .mi {
+    color: #098658 !important;
+    text-shadow: none !important;
+    font-weight: 600 !important;
+}
+
+.highlight .si .nc,
+.highlight .si .nn {
+    color: #267f99 !important;
+    text-shadow: none !important;
+    font-weight: 600 !important;
+}
+
+/* 6. Comments (Visual Studio Forest Green) */
+.highlight .c,
+.highlight .ch,
+.highlight .cm,
+.highlight .c1,
+.highlight .cs,
+.highlight .cp,
+.highlight .cpf {
+    color: #008000 !important;
+    font-style: italic !important;
+}
+
+/* 7. Numbers (Visual Studio Emerald Green) */
+.highlight .m,
+.highlight .mb,
+.highlight .mf,
+.highlight .mh,
+.highlight .mi,
+.highlight .il,
+.highlight .mo {
+    color: #098658 !important;
+    font-weight: 600 !important;
+}
+
+/* 8. Operators & Punctuation */
+.highlight .o {
+    color: #000000 !important;
+    font-weight: 600 !important;
+}
+
+.highlight .p {
+    color: #333333 !important;
+}
+
+/* Line Numbers & Highlighted Line Styling */
+.highlight .linenos,
+.rst-content div[class^="highlight"] pre .linenos,
+.rst-content div[class*="highlight"] pre .linenos {
+    color: #94a3b8 !important;
+    margin-right: 1rem !important;
+    padding-right: 0.8rem !important;
+    border-right: 1px solid #e2e8f0 !important;
+    user-select: none !important;
+}
+
+.highlight .hll {
+    background-color: #f1f5f9 !important;
+    display: block !important;
+    margin: 0 -1.4rem !important;
+    padding: 0 1.4rem !important;
+}
+
+/* Code & Terminal Blocks inside Admonitions and Example Tags - Zero Margin All Sides */
+.rst-content .admonition div[class^="highlight"],
+.rst-content .admonition div[class*="highlight"],
+.rst-content .admonition div.highlight,
+.rst-content .admonition .highlight,
+.rst-content .admonition .literal-block,
+.rst-content .admonition pre.literal-block,
+.rst-content .admonition div.literal-block-wrapper,
+.rst-content .admonition .literal-block-wrapper,
+.rst-content .admonition pre,
+.rst-content .admonition .terminal,
+.rst-content .admonition div.terminal,
+.rst-content .admonition pre.terminal,
+.rst-content .example-box div[class^="highlight"],
+.rst-content .example-box div[class*="highlight"],
+.rst-content .example-box div.highlight,
+.rst-content .example-box .highlight,
+.rst-content .example-box .literal-block,
+.rst-content .example-box pre.literal-block,
+.rst-content .example-box div.literal-block-wrapper,
+.rst-content .example-box .literal-block-wrapper,
+.rst-content .example-box pre,
+.rst-content .example-box .terminal,
+.rst-content .example-box div.terminal,
+.rst-content .example-box pre.terminal,
+.rst-content .example div[class^="highlight"],
+.rst-content .example div[class*="highlight"],
+.rst-content .example div.highlight,
+.rst-content .example .highlight,
+.rst-content .example .literal-block,
+.rst-content .example pre.literal-block,
+.rst-content .example div.literal-block-wrapper,
+.rst-content .example .literal-block-wrapper,
+.rst-content .example pre,
+.rst-content .example .terminal,
+.rst-content .example div.terminal,
+.rst-content .example pre.terminal {
+    margin: 0 !important;
+}
+
+/* Reset inner highlight wrapper inside Example and Admonition blocks to eliminate double borders */
+.rst-content .admonition div[class^="highlight"] div.highlight,
+.rst-content .admonition div[class*="highlight"] div.highlight,
+.rst-content .admonition div[class^="highlight"] .highlight,
+.rst-content .admonition div[class*="highlight"] .highlight,
+.rst-content .admonition div.literal-block-wrapper div[class^="highlight"],
+.rst-content .admonition div.literal-block-wrapper div.highlight,
+.rst-content .admonition div.literal-block-wrapper .highlight,
+.rst-content .example-box div[class^="highlight"] div.highlight,
+.rst-content .example-box div[class*="highlight"] div.highlight,
+.rst-content .example-box div[class^="highlight"] .highlight,
+.rst-content .example-box div[class*="highlight"] .highlight,
+.rst-content .example-box div.literal-block-wrapper div[class^="highlight"],
+.rst-content .example-box div.literal-block-wrapper div.highlight,
+.rst-content .example div[class^="highlight"] div.highlight,
+.rst-content .example div[class*="highlight"] div.highlight,
+.rst-content .example div[class^="highlight"] .highlight,
+.rst-content .example div[class*="highlight"] .highlight,
+.rst-content .example div.literal-block-wrapper div[class^="highlight"],
+.rst-content .example div.literal-block-wrapper div.highlight,
+.rst-content [class*="example"] div[class^="highlight"] div.highlight,
+.rst-content [class*="example"] div[class*="highlight"] div.highlight,
+.rst-content [class*="example"] div[class^="highlight"] .highlight,
+.rst-content [class*="example"] div[class*="highlight"] .highlight,
+.rst-content [class*="example"] div.literal-block-wrapper div[class^="highlight"],
+.rst-content [class*="example"] div.literal-block-wrapper div.highlight {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: visible !important;
+}
+
+/* Ensure code block container inside Example and Admonition blocks has exactly 1 clean border and reset inherited side padding */
+.rst-content .admonition > div[class^="highlight"],
+.rst-content .admonition > div[class*="highlight"],
+.rst-content .admonition > div.literal-block-wrapper,
+.rst-content .example-box > div[class^="highlight"],
+.rst-content .example-box > div[class*="highlight"],
+.rst-content .example-box > div.literal-block-wrapper,
+.rst-content .example > div[class^="highlight"],
+.rst-content .example > div[class*="highlight"],
+.rst-content .example > div.literal-block-wrapper,
+.rst-content [class*="example"] > div[class^="highlight"],
+.rst-content [class*="example"] > div[class*="highlight"],
+.rst-content [class*="example"] > div.literal-block-wrapper {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    border: 1px solid var(--ss-border-code) !important;
+    border-radius: var(--ss-radius-md) !important;
+}
+
+/* ==========================================================================
+   5. Terminal Directive Block (JetBrains Mono / Cascadia Code) - Zero Margin All Sides
+   ========================================================================== */
+
+/* Universal zero margin for all terminal elements, wrappers, containers and parent highlights */
+.rst-content .terminal,
+.rst-content div.terminal,
+.rst-content pre.terminal,
+.rst-content .literal-block.terminal,
+.rst-content pre.literal-block.terminal,
+.rst-content div.highlight-none,
+.rst-content div[class*="highlight-none"],
+.rst-content div.literal-block-wrapper:has(.terminal),
+.rst-content div[class*="highlight"]:has(.terminal),
+.rst-content div:has(> .terminal),
+.rst-content div:has(> pre.terminal),
+.rst-content div:has(> .highlight > pre.terminal),
+div.terminal,
+pre.terminal,
+.terminal,
+.terminal.literal-block,
+[class*="terminal"],
+div[class*="terminal"],
+pre[class*="terminal"],
+.terminal pre,
+div.terminal pre,
+.rst-content .terminal pre,
+.rst-content div.terminal pre {
+    margin: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.rst-content .terminal,
+.rst-content div.terminal,
+.rst-content pre.terminal,
+div.terminal,
+pre.terminal,
+.terminal.literal-block {
+    background-color: var(--ss-bg-terminal) !important;
+    border: 1px solid var(--ss-border-code) !important;
+    border-left: 4px solid var(--ss-primary) !important;
+    border-radius: var(--ss-radius-md) !important;
+    padding: 1.1rem 1.3rem !important;
+    margin: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    color: #0f172a !important;
+    font-size: 0.90rem !important;
+    line-height: 1.6 !important;
+    box-shadow: var(--ss-shadow-sm) !important;
+}
+
+/* Reset inner highlight wrapper inside terminal to eliminate nested boxes and margins */
+.rst-content .terminal div[class^="highlight"],
+.rst-content .terminal div[class*="highlight"],
+.rst-content .terminal div.highlight,
+.rst-content .terminal .highlight,
+.rst-content div.terminal div[class^="highlight"],
+.rst-content div.terminal div[class*="highlight"],
+.rst-content div.terminal div.highlight,
+.rst-content div.terminal .highlight,
+div.terminal div[class^="highlight"],
+div.terminal div[class*="highlight"],
+div.terminal div.highlight,
+div.terminal .highlight {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 0 !important;
+    overflow-x: visible !important;
+}
+
+/* Reset inner pre inside terminal */
+.rst-content .terminal pre,
+.rst-content div.terminal pre,
+.rst-content .terminal .highlight pre,
+.rst-content div.terminal .highlight pre,
+div.terminal pre,
+pre.terminal,
+.terminal pre {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 0 !important;
+    color: #0f172a !important;
+    font-size: 0.90rem !important;
+    line-height: 1.6 !important;
+    font-family: "JetBrains Mono", "Cascadia Code", SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+}
+
+/* Tighten paragraph immediately preceding a terminal block (e.g. "Ouput" / "Output" labels) */
+.rst-content p:has(+ .terminal),
+.rst-content p:has(+ div.terminal),
+.rst-content p:has(+ div[class*="terminal"]) {
+    margin-bottom: 0.35rem !important;
+}
+
+/* ==========================================================================
+   6. MathJax & Equations (Clean Mathematical Rendering & Proper Layout)
+   ========================================================================== */
+
+/* Universal: Remove unwanted backgrounds, borders, or boxes */
+.rst-content div.math,
+.rst-content div.math-wrapper,
+.rst-content .MathJax_Display,
+.rst-content .katex-display,
+.rst-content mjx-container,
+.rst-content span.math,
+.rst-content .math,
+div.math,
+div.math-wrapper,
+.MathJax_Display,
+.katex-display,
+mjx-container,
+span.math {
+    border: none !important;
+    border-width: 0 !important;
+    border-style: none !important;
+    border-color: transparent !important;
+    outline: none !important;
+    outline-width: 0 !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* --------------------------------------------------------------------------
+   A. BLOCK EQUATIONS (DOCUMENT BODY & INSIDE EXAMPLES / ADMONITIONS)
+   -------------------------------------------------------------------------- */
+
+.rst-content div.math,
+.rst-content div.math-wrapper,
+.rst-content .MathJax_Display,
+.rst-content .katex-display,
+.rst-content mjx-container[display="true"],
+.rst-content .admonition div.math,
+.rst-content .admonition div.math-wrapper,
+.rst-content .example-box div.math,
+.rst-content .example div.math,
+div.math,
+div.math-wrapper,
+.MathJax_Display,
+.katex-display,
+mjx-container[display="true"] {
+    display: block !important;
+    text-align: center !important;
+    margin: 1.4rem auto !important;
+    padding: 0.3rem 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+}
+
+/* --------------------------------------------------------------------------
+   B. INLINE EQUATIONS (PARAGRAPHS, LISTS, HEADINGS & ADMONITION TITLES)
+   -------------------------------------------------------------------------- */
+
+.rst-content span.math,
+.rst-content .math:not(div),
+.rst-content .admonition-title span.math,
+.rst-content .admonition-title .math,
+span.math {
+    border: none !important;
+    background: transparent !important;
+    white-space: nowrap !important;
+}
+
+/* Ensure MathJax preserves internal formatting, matrices, and exponents */
+.MathJax,
+.MathJax_Display,
+mjx-container {
+    white-space: nowrap !important;
+}
+
+.MathJax_Display {
+    text-align: center !important;
+    margin: 1em 0 !important;
+}
+
+/* ==========================================================================
+   7. Clean Light Admonitions & Callouts (Inter / Source Sans 3)
+   ========================================================================== */
+
+.rst-content .admonition {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    border-radius: var(--ss-radius-md) !important;
+    margin: 2rem 0 !important;
+    border: 1px solid var(--ss-border) !important;
+    border-left-width: 5px !important;
+    box-shadow: var(--ss-shadow-sm) !important;
+    overflow: hidden !important;
+    background-color: #ffffff !important;
+}
+
+.rst-content .admonition .admonition-title {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+    letter-spacing: -0.01em !important;
+    padding: 0.75rem 1.3rem !important;
+    margin: 0 !important;
+    border: none !important;
+}
+
+.rst-content .admonition>*:not(.admonition-title) {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    padding-left: 1.3rem !important;
+    padding-right: 1.3rem !important;
+    font-size: 1.02rem !important;
+    color: var(--ss-text-main) !important;
+}
+
+.rst-content .admonition>*:last-child {
+    padding-bottom: 1.2rem !important;
+}
+
+/* Example Box (Blue) */
+.rst-content .admonition.example-box {
+    border-left-color: var(--ss-primary) !important;
+    background: linear-gradient(to right, rgba(2, 132, 199, 0.04), #ffffff) !important;
+}
+
+.rst-content .admonition.example-box .admonition-title {
+    background-color: #e0f2fe !important;
+    color: #0369a1 !important;
+}
+
+/* Note (Sky Blue) */
+.rst-content .admonition.note {
+    border-left-color: #0284c7 !important;
+    background: linear-gradient(to right, rgba(2, 132, 199, 0.04), #ffffff) !important;
+}
+
+.rst-content .admonition.note .admonition-title {
+    background-color: #e0f2fe !important;
+    color: #0369a1 !important;
+}
+
+/* Tip & Hint (Emerald) */
+.rst-content .admonition.tip,
+.rst-content .admonition.hint {
+    border-left-color: #10b981 !important;
+    background: linear-gradient(to right, rgba(16, 185, 129, 0.04), #ffffff) !important;
+}
+
+.rst-content .admonition.tip .admonition-title,
+.rst-content .admonition.hint .admonition-title {
+    background-color: #d1fae5 !important;
+    color: #065f46 !important;
+}
+
+/* Warning & Caution (Amber) */
+.rst-content .admonition.warning,
+.rst-content .admonition.caution {
+    border-left-color: #f59e0b !important;
+    background: linear-gradient(to right, rgba(245, 158, 11, 0.04), #ffffff) !important;
+}
+
+.rst-content .admonition.warning .admonition-title,
+.rst-content .admonition.caution .admonition-title {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+}
+
+/* Danger & Error (Rose) */
+.rst-content .admonition.danger,
+.rst-content .admonition.error {
+    border-left-color: #ef4444 !important;
+    background: linear-gradient(to right, rgba(239, 68, 68, 0.04), #ffffff) !important;
+}
+
+.rst-content .admonition.danger .admonition-title,
+.rst-content .admonition.error .admonition-title {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+}
+
+/* ==========================================================================
+   8. Scientific Tables (Inter / Source Sans 3)
+   ========================================================================== */
+
+.rst-content table.docutils,
+.rst-content table.wy-table-responsive {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 2rem 0 !important;
+    font-size: 0.98rem !important;
+    background-color: #ffffff !important;
+    border-top: 2px solid var(--ss-text-heading) !important;
+    border-bottom: 2px solid var(--ss-text-heading) !important;
+    box-shadow: var(--ss-shadow-sm) !important;
+    overflow: hidden !important;
+}
+
+.rst-content table.docutils th {
+    background-color: #f8fafc !important;
+    color: var(--ss-text-heading) !important;
+    font-weight: 700 !important;
+    padding: 0.85rem 1.1rem !important;
+    border-bottom: 1px solid var(--ss-text-heading) !important;
+}
+
+.rst-content table.docutils td {
+    padding: 0.75rem 1.1rem !important;
+    border-bottom: 1px solid var(--ss-border) !important;
+    color: var(--ss-text-main) !important;
+}
+
+.rst-content table.docutils tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+.rst-content table.docutils tbody tr:hover {
+    background-color: rgba(2, 132, 199, 0.04) !important;
+}
+
+/* ==========================================================================
+   9. Figures & Media Elements
+   ========================================================================== */
+
+.rst-content figure,
+.rst-content .figure {
+    margin: 2.6rem 0 !important;
+    text-align: center !important;
+}
+
+.rst-content figure img,
+.rst-content .figure img {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: var(--ss-radius-md) !important;
+    border: 1px solid var(--ss-border) !important;
+    box-shadow: var(--ss-shadow-md) !important;
+    background-color: #ffffff !important;
+}
+
+.rst-content .caption,
+.rst-content .caption-text,
+.rst-content figcaption {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    font-size: 0.92rem !important;
+    color: var(--ss-text-muted) !important;
+    margin-top: 0.85rem !important;
+    font-style: italic !important;
+}
+
+/* ==========================================================================
+   10. Next / Previous Navigation Footer (Inter)
+   ========================================================================== */
+
+.rst-content .rst-footer-buttons {
+    margin-top: 3.8rem !important;
+    padding-top: 1.6rem !important;
+    border-top: 1px solid var(--ss-border) !important;
+    display: flex !important;
+    justify-content: space-between !important;
+}
+
+.rst-content .rst-footer-buttons a.btn {
+    font-family: "Inter", "Source Sans 3", sans-serif !important;
+    background-color: #f8fafc !important;
+    color: var(--ss-primary-dark) !important;
+    border: 1px solid var(--ss-border) !important;
+    border-radius: var(--ss-radius-md) !important;
+    padding: 0.75rem 1.4rem !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    box-shadow: var(--ss-shadow-sm) !important;
+    transition: all 0.2s ease !important;
+}
+
+.rst-content .rst-footer-buttons a.btn:hover {
+    background-color: var(--ss-primary) !important;
+    color: #ffffff !important;
+    border-color: var(--ss-primary) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2) !important;
+}
+
+.rst-content .rst-footer-buttons a.btn-neutral {
+    color: var(--ss-text-main) !important;
+}
