@@ -23,11 +23,7 @@ Contents
 API
 ---
 
-.. currentmodule:: SepalSolver.Math
-
-.. autosummary::
-   :toctree: generated/
-   :nosignatures:
+.. toctree::
 
    .. Add core classes and functions for Math here
 
@@ -67,6 +63,8 @@ API
    Diff
    Fft
    Ifft
+
+
 See Also
 --------
 

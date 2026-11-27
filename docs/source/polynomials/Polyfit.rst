@@ -5,6 +5,7 @@ Polyfit
 
    Fits a polynomial of degree N to the data points specified by the arrays X and Y.
    Mathematically, this can be represented as finding the coefficients of the polynomial:
+   
    .. math::
    P(x) = a_0 + a_1 x + a_2 x^2 + ... + a_N x^N
    that best fits the given data points (X, Y).
@@ -27,8 +28,8 @@ returns
    
    .. code-block:: csharp
        // Example of fitting a polynomial
-       double[] X = { 1, 2, 3, 4 };
-       double[] Y = { 1, 4, 9, 16 };
+       double[] X = [1, 2, 3, 4];
+       double[] Y = [1, 4, 9, 16];
        int N = 2;
        double[] coefficients = Polyfit(X, Y, N);
        // Print the result
