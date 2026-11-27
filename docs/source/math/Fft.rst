@@ -8,6 +8,7 @@ Fft
    into N/2+1 complex frequency components. The algorithm has O(N log N) computational complexity.
 
 .. code-block:: csharp
+
    Complex[] Fft(double[] X, int n = 1)
 
 *Parameters:*
@@ -24,6 +25,7 @@ returns
    Compute the FFT of a simple sine wave signal:
    
    .. code-block:: csharp
+
        // Create a sine wave signal
        double[] signal = new double[8];
        for (int i = 0; i < signal.Length; i++)
@@ -45,10 +47,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 14: 'Complex' does not contain a definition for 'Imaginary' and no accessible extension method 'Imaginary' accepting a first argument of type 'Complex' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Bin 0: 0.000000 + 0.000000i
    Bin 1: 0.000000 + -4.000000i
@@ -62,6 +65,7 @@ Ouput
    Compute the FFT of a DC signal with custom normalization:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Numerics;
@@ -84,10 +88,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+
    <terminal>
    Frequency bin 0: 0.250000 + 0.000000i
    Frequency bin 1: 0.000000 + 0.000000i

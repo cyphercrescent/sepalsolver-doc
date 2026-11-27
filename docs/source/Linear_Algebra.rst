@@ -33,7 +33,7 @@ In the standard matrix multiplication, multiplying two (2 \times 2) matrices req
 
 
 .. code-block:: C#
-         
+
    // import libraries
    using System;
    using System.Collections.Generic;

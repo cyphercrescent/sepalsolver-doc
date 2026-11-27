@@ -7,6 +7,7 @@ ReadRowVec
    This method parses a single line of space-separated values from the specified file and constructs a one-dimensional matrix representation.
 
 .. code-block:: csharp
+
    RowVec ReadRowVec(string filename)
 
 *Parameters:*
@@ -21,6 +22,7 @@ returns
    Read a row vector from a file named "rowvector_dat.txt":
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -38,8 +40,7 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          0.4387    0.3816    0.7655    0.7952    0.1869
       

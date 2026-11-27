@@ -48,6 +48,7 @@ First Order ODE
 Consider: :math:`y' = 2(a - t)y^2`
 
 .. math:: \frac{dy}{dt} = 2(a - t)y^2;
+
 .. math:: a = 0.25; y_0 = 15.9; t = [0, 1]
 
 .. tabs::
@@ -154,23 +155,28 @@ Second Order ODE
 The mathematical model of a simple harmonic oscilator (SHO) results in a second order differential equation:
 
 .. math:: \frac{d^2y}{dt^2} = -4y
+
 .. math:: y_0 = 0; y'_0 = 5; t = [0, 10];
 
-To solve this, we first transform the problem into a system of first order differential equations:
+   To solve this, we first transform the problem into a system of first order differential equations:
 
 Let
 
 .. math:: v = \frac{dy}{dt}
-hence
+
+   hence
 
 .. math:: \frac{dv}{dt} = -4y
-.. math:: y_0 = 0; v_0 = 5; 
-Now we have 2 equations
+
+.. math:: y_0 = 0; v_0 = 5;
+
+   Now we have 2 equations
 
 .. math:: \frac{dy}{dt} = v
-.. math:: \frac{dv}{dt} = -4y
-.. math:: y_0 = 0; v_0 = 5; 
 
+.. math:: \frac{dv}{dt} = -4y
+
+.. math:: y_0 = 0; v_0 = 5;
 
 .. tabs::
 

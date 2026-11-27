@@ -7,6 +7,7 @@ Randn
    This method creates a vector of size M or M * N matrix with each element independently sampled from a normal distribution characterized by the specified <c>mean</c> and <c>standard deviation</c>.
 
 .. code-block:: csharp
+
    double[] Randn(int N, double mean = 0, double std = 1)
    double[,] Randn(int M, int N, double mean = 0, double standardDeviation = 1)
    double[,] Randn(int[] Size, double mean = 0, double std = 1) => Randn(Size[0], Size[1], mean, std);
@@ -26,6 +27,7 @@ returns
    Create a 2x3 matrix sampled from N(5, 2²):
    
    .. code-block:: csharp
+
        Matrix randval = Randn(2, 3, 5.0, 2.0);
    
        // Display result
@@ -36,9 +38,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          3.5242    2.0389    3.9495
          2.3524    8.8268    3.9909
       

@@ -9,7 +9,7 @@ Complex::
        In this example, we demonstrate various arithmetic operations on complex numbers.
        
 
-       .. code-block:: CSharp 
+       .. code-block:: CSharp
 
           // import libraries
           using CypherCrescent.MathematicsLibrary;
@@ -45,7 +45,7 @@ Complex::
       Output: 
 
 
-       .. code-block:: Terminal 
+       .. code-block:: text
 
           Sum: 4 + 6i
           Difference: -2 - 2i
@@ -90,9 +90,10 @@ Complex::
           Mathematically, this can be represented as:
 
           .. math::
+
              z = 3 + 4i
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -107,7 +108,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              z =   3.0000 + 4.0000i
 
@@ -122,9 +123,10 @@ Complex::
           Mathematically, this can be represented as:
 
           .. math::
+
              z = 5 + 0i
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -139,7 +141,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              z =   5.0000 + 0.0000i
 
@@ -170,13 +172,15 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              \begin{array}{rcl}
               A &=& 3 + 4i  \\
               B &=& 5 + 2i
               \end{array}
+
           The method will return B as it is greater.
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -194,7 +198,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Max Complex =   5.0000 + 2.0000i
 
@@ -212,13 +216,15 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              \begin{array}{rcl}
               A &=& 3 + 4i  \\
               B &=& 5 + 2i
               \end{array}
+
           The method will return A as it is smaller.
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -236,7 +242,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Min Complex =   3.0000 + 4.0000i
 
@@ -254,16 +260,19 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              \text{Magnitude} = 5, \text{Angle} = \frac{\pi}{4}
+
           The Cartesian coordinates are:
 
           .. math::
+
              \begin{array}{rcl}
              \text{Real} &=& 5 \cdot \cos\left(\cfrac{\pi}{4}\right) \\
              \text{Imaginary} &=& 5 \cdot \sin\left(\cfrac{\pi}{4}\right)
              \end{array}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -280,7 +289,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Cartesian Complex =   3.5355 + 3.5355i
 
@@ -297,16 +306,19 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 3 + 4i
+
           The polar coordinates are:
 
           .. math::
+
              \begin{array}{rcl}
              \text{Magnitude} &=& 5  \\
              \text{Argument} &=& \arctan\left(\cfrac{4}{3}\right)
              \end{array}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -322,7 +334,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Magnitude = 5, Argument = 0.9273
 
@@ -341,17 +353,20 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 8 + 0i, N = 3
+
           The roots are:
 
           .. math::
+
              \begin{array}{rcl}
              \text{Root}_1 &=& 2 + 0i \\
              \text{Root}_2 &=& -1 + \sqrt{3}i \\
              \text{Root}_3 &=& -1 - \sqrt{3}i
              \end{array}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -372,7 +387,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Root =   2.0000 + 0.0000i
              Root =  -1.0000 + 1.7321i
@@ -389,7 +404,7 @@ Complex::
       Example: 
           In this example, we generate a random complex number.
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -404,7 +419,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Random Complex =   0.1234 + 0.5678i
 
@@ -421,13 +436,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 3 + 4i
+
           The square root is:
 
           .. math::
+
              \sqrt{z} = \sqrt{3 + 4i}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -443,7 +461,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Sqrt Complex =   2.0000 + 1.0000i
 
@@ -460,13 +478,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The exponential is:
 
           .. math::
+
              e^z = e^{1 + i}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -482,7 +503,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Exp Complex =   1.4687 + 2.2874i
 
@@ -499,13 +520,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The natural logarithm is:
 
           .. math::
+
              \ln(z) = \ln(1 + i)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -521,7 +545,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Log Complex =   0.3466 + 0.7854i
 
@@ -539,13 +563,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i, \text{base} = 2 + i
+
           The logarithm is:
 
           .. math::
+
              \log_{\text{base}}(z) = \frac{\ln(z)}{\ln(\text{base})}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -562,7 +589,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Log Complex =   0.2310 + 0.3218i
 
@@ -579,13 +606,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The sine is:
 
           .. math::
+
              \sin(z) = \frac{e^{i z} - e^{-i z}}{2 i}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -601,7 +631,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Sin Complex =   1.2985 + 0.6350i
 
@@ -618,13 +648,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The cosine is:
 
           .. math::
+
              \cos(z) = \frac{e^{i z} + e^{-i z}}{2}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -640,7 +673,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Cos Complex =   0.8337 - 0.9889i
 
@@ -657,13 +690,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The tangent is:
 
           .. math::
+
              \tan(z) = -i \frac{e^{i z} - e^{-i z}}{e^{i z} + e^{-i z}}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -679,7 +715,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Tan Complex =   0.2718 + 1.0839i
 
@@ -696,13 +732,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The hyperbolic sine is:
 
           .. math::
+
              \sinh(z) = \frac{e^z - e^{-z}}{2}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -718,7 +757,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Sinh Complex =   0.6350 + 1.2985i
 
@@ -735,13 +774,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The hyperbolic cosine is:
 
           .. math::
+
              \cosh(z) = \frac{e^z + e^{-z}}{2}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -757,7 +799,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Cosh Complex =   0.8337 + 0.9889i
 
@@ -774,13 +816,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The hyperbolic tangent is:
 
           .. math::
+
              \tanh(z) = \frac{\sinh(z)}{\cosh(z)}
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -796,7 +841,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Tanh Complex =   1.0839 + 0.2718i
 
@@ -813,13 +858,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse sine is:
 
           .. math::
+
              \sin^{-1}(z) = -i \ln\left(i z + \sqrt{1 - z^2}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -835,7 +883,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Asin Complex = 0.6662 + 1.0613i
 
@@ -852,13 +900,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse cosine is:
 
           .. math::
+
              \cos^{-1}(z) = -i \ln\left(z + i \sqrt{1 - z^2}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -874,7 +925,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Acos Complex = 0.9046 - 1.0613i
 
@@ -891,13 +942,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse tangent is:
 
           .. math::
+
              \tan^{-1}(z) = \frac{i}{2} \ln\left(\frac{1 - i z}{1 + i z}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -913,7 +967,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Atan Complex = 1.0172 + 0.4024i
 
@@ -930,13 +984,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse hyperbolic sine is:
 
           .. math::
+
              \sinh^{-1}(z) = \ln\left(z + \sqrt{z^2 + 1}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -952,7 +1009,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Asinh Complex = 1.0613 + 0.6662i
 
@@ -969,13 +1026,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse hyperbolic cosine is:
 
           .. math::
+
              \cosh^{-1}(z) = \ln\left(z + \sqrt{z^2 - 1}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -991,7 +1051,7 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Acosh Complex = 1.0613 + 0.9046i
 
@@ -1008,13 +1068,16 @@ Complex::
           Mathematically, if we have:
 
           .. math::
+
              z = 1 + i
+
           The inverse hyperbolic tangent is:
 
           .. math::
+
              \tanh^{-1}(z) = \frac{1}{2} \ln\left(\frac{1 + z}{1 - z}\right)
 
-          .. code-block:: CSharp 
+          .. code-block:: CSharp
 
              // import libraries
              using CypherCrescent.MathematicsLibrary;
@@ -1030,6 +1093,6 @@ Complex::
          Output: 
 
 
-          .. code-block:: Terminal 
+          .. code-block:: text
 
              Atanh Complex = 0.4024 + 1.0172i

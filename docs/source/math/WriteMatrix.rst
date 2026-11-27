@@ -7,6 +7,7 @@ WriteMatrix
    This method serializes the matrix in space-separated format, with each row written on a new line in the target file.
 
 .. code-block:: csharp
+
    void WriteMatrix(Matrix A, string filename)
 
 *Parameters:*
@@ -22,6 +23,7 @@ returns
    Write a matrix to a file named "matrixA.txt":
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;

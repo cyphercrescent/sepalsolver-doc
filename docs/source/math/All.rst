@@ -7,6 +7,7 @@ All
    This method checks each element in the input array and returns true only if all values are true; otherwise, false.
 
 .. code-block:: csharp
+
    bool All(bool[] A)
    bool All(bool[,] A)
 
@@ -22,6 +23,7 @@ returns
    Check if all values in a Boolean array or matrix are true:
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -38,6 +40,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       True

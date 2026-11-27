@@ -7,6 +7,7 @@ Diff
    This method returns a new array where each element is the difference between consecutive elements of the input array X.
 
 .. code-block:: csharp
+
    double[] Diff(double[] X)
    ColVec Diff(ColVec X) 
    RowVec Diff(RowVec X) 
@@ -25,6 +26,7 @@ returns
    Compute differences in a numeric sequence:'[ 1.0, 4.0, 9.0, 16.0]'
    
    .. code-block:: csharp
+
        // Create a vector
        double[] values = new double[] { 1.0, 4.0, 9.0, 16.0 };
        
@@ -39,6 +41,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       3 5 7 

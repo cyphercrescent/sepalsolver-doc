@@ -9,6 +9,7 @@ Hist
    Suitable for visualizing data distributions.
 
 .. code-block:: csharp
+
    (List<int> Counts, List<double> Positions, double BinSize, double Vmin, double Vmax) Hist(ColVec V, int bin)
 
 *Parameters:*
@@ -29,6 +30,7 @@ returns
    Create a histogram of 1,000 samples drawn from a normal distribution.
    
    .. code-block:: csharp
+
        // Generate sample data
        var rand = new Random();
        var data = Enumerable.Range(0, 1000).Select(_ => rand.NextDouble() * 10).ToList();
@@ -45,8 +47,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Bin Counts: 57, 56, 41, 56, 49, 42, 52, 50, 45, 60, 43, 43, 45, 49, 62, 53, 46, 55, 50, 46
       Bin Centers: 0.2659282134545904, 0.7630561255358014, 1.2601840376170124, 1.7573119496982235, 2.2544398617794346, 2.7515677738606454, 3.2486956859418563, 3.745823598023067, 4.2429515101042785, 4.740079422185489, 5.2372073342667, 5.734335246347912, 6.231463158429122, 6.728591070510333, 7.225718982591545, 7.722846894672755, 8.219974806753966, 8.717102718835177, 9.214230630916388, 9.711358542997598
 
@@ -58,6 +60,7 @@ Meshgrid
    This method creates two 2D arrays representing all pairs of x and y coordinates from the input vectors, which is often used for evaluating functions over a grid.
 
 .. code-block:: csharp
+
    (Matrix X, Matrix Y) Meshgrid(ColVec x, ColVec y)
    (Matrix X, Matrix Y) Meshgrid(ColVec x)
 
@@ -76,7 +79,7 @@ returns
    Generate a 2D grid from x = [1, 2, 3] and y = [10, 20]
    
    .. code-block:: csharp
-   
+
        // Define input vectors
        ColVec x =new double[]{ 1, 2, 3 };
        ColVec y = new double[] { 10, 20 };
@@ -97,8 +100,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 7: Argument 2: cannot convert from 'SepalSolver.ColVec' to 'SepalSolver.RowVec'
 
@@ -110,6 +113,7 @@ ReadMatrix
    This method loads space-separated integers from each line of the specified file and constructs a matrix representation.
 
 .. code-block:: csharp
+
    Matrix ReadMatrix(string filename)
 
 *Parameters:*
@@ -124,7 +128,7 @@ returns
    Read a matrix from a file named "matrix_dat.txt":
    
    .. code-block:: csharp
-    
+
        string path = "matrix_dat.txt";
    
        // Load matrix
@@ -138,9 +142,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          0.8147    0.0975    0.1576    0.1419    0.6557    0.7577    0.7060
          0.9058    0.2785    0.9706    0.4218    0.0357    0.7431    0.0318
          0.1270    0.5469    0.9572    0.9157    0.8491    0.3922    0.2769
@@ -156,6 +159,7 @@ ReadRowVec
    This method parses a single line of space-separated values from the specified file and constructs a one-dimensional matrix representation.
 
 .. code-block:: csharp
+
    RowVec ReadRowVec(string filename)
 
 *Parameters:*
@@ -170,6 +174,7 @@ returns
    Read a row vector from a file named "rowvector_dat.txt":
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -187,9 +192,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          0.4387    0.3816    0.7655    0.7952    0.1869
       
 
@@ -201,6 +205,7 @@ ReadColVec
    This method parses multiple lines of input from the specified file, with each line representing a single value in the column vector.
 
 .. code-block:: csharp
+
    ColVec ReadColVec(string filename)
 
 *Parameters:*
@@ -215,6 +220,7 @@ returns
    Read a column vector from a file named "colvector_dat.txt":
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -232,9 +238,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          0.8235
          0.6948
          0.3171
@@ -250,6 +255,7 @@ WriteMatrix
    This method serializes the matrix in space-separated format, with each row written on a new line in the target file.
 
 .. code-block:: csharp
+
    void WriteMatrix(Matrix A, string filename)
 
 *Parameters:*
@@ -265,6 +271,7 @@ returns
    Write a matrix to a file named "matrixA.txt":
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -285,6 +292,7 @@ All
    This method checks each element in the input array and returns true only if all values are true; otherwise, false.
 
 .. code-block:: csharp
+
    bool All(bool[] A)
    bool All(bool[,] A)
 
@@ -300,6 +308,7 @@ returns
    Check if all values in a Boolean array or matrix are true:
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -316,8 +325,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       True
 
 
@@ -328,6 +337,7 @@ Any
    This method checks each element in the input array and returns true if at least one value is true; otherwise, false.
 
 .. code-block:: csharp
+
    bool Any(bool[] A)
    bool Any(bool[,] A)
 
@@ -343,7 +353,7 @@ returns
    Check if any value in an array or matrix is true
    
    .. code-block:: csharp
-         
+
        bool[] flags = { false, false, true };
    
        // Evaluate
@@ -356,8 +366,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       True
 
 
@@ -368,6 +378,7 @@ Find
    This method scans the input array and collects the positions of all values that evaluate to true, up to the specified limit.
 
 .. code-block:: csharp
+
    Indexer Find(bool[] A, int k = int.MaxValue)
    Indexer Find(bool[,] A, int k = int.MaxValue)
 
@@ -384,7 +395,7 @@ returns
    Find up to 3 indices where values are true:
    
    .. code-block:: csharp
-       
+
        bool[] mask = { false, true, false, true, true, true };
    
        // Find first 3 matching indices
@@ -399,8 +410,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       1 3 4 
 
 
@@ -411,6 +422,7 @@ DivRem
    This method performs an integer division of a dividend, a by a divisor, b and returns both the quotient and remainder as a tuple.
 
 .. code-block:: csharp
+
    (int, int) DivRem(int a, int b)
 
 *Parameters:*
@@ -426,7 +438,7 @@ returns
    Divide 17 by 5 and get both the quotient and remainder:
    
    .. code-block:: csharp
-   
+
        // Perform division
        (int q, int r) = DivRem(17, 5);
    
@@ -437,8 +449,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Quotient: 3, Remainder: 2
 
 
@@ -449,6 +461,7 @@ Num2Str
    This method transforms the numeric input into a human-readable string format, suitable for display or formatting purposes.
 
 .. code-block:: csharp
+
    string Num2Str(double num)
    string Num2Str(int num)
    string Num2Str(Complex num)
@@ -465,6 +478,7 @@ returns
    Convert a double value to a string:
    
    .. code-block:: csharp
+
        double pi = 3.14159;
        string result = Num2Str(pi);
    
@@ -475,8 +489,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Pi as string:    3.1416
 
 
@@ -487,6 +501,7 @@ Arrayfun
    This method maps a user-defined function across every element in the input array or matrix and produces a transformed array or matrix of the same size.
 
 .. code-block:: csharp
+
    ColVec Arrayfun(Func<double, double> fun, ColVec X)
    ColVec Arrayfun(Func<double, double, double> fun, ColVec X, ColVec Y)
    RowVec Arrayfun(Func<double, double> fun, RowVec X)
@@ -508,6 +523,7 @@ returns
    Apply the square root function to a column vector:
    
    .. code-block:: csharp
+
        // Create column vector
        ColVec vec = new double[] { 1.0, 9.0, 16 64.0 };
    
@@ -523,8 +539,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected
 
@@ -536,6 +552,7 @@ Meshfun
    This method maps a user-defined function across every element in the input array or matrix and produces a transformed array or matrix of the same size.
 
 .. code-block:: csharp
+
    Matrix Meshfun(Func<double, double, double> fun, ColVec X, RowVec Y)
    Matrix Meshfun(Func<double, double, double> fun, RowVec X, ColVec Y)
    Matrix Meshfun(Func<double, double, double> fun, double[] X, double[] Y)
@@ -554,6 +571,7 @@ returns
    Create a mesh grid and apply a function to it:
    
    .. code-block:: csharp
+
        // Create column and row vectors
        ColVec x = new([1.0, 2.0, 3.0]);
        RowVec y = new([4.0, 5.0, 6.0]);
@@ -569,9 +587,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        4   5   6 
        8  10  12 
       12  15  18 
@@ -582,6 +599,7 @@ Ouput
    Apply the square root function to a column vector:
    
    .. code-block:: csharp
+
        // Create column vector
        double[] X = [ 1.0, 9.0, 16 64.0];
        double[] Y = [4.0, 5.0, 6.0];
@@ -597,8 +615,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected
 
@@ -610,6 +628,7 @@ Reshape
    This method returns a output with the given dimensions, populated with the data from the input array.
 
 .. code-block:: csharp
+
    Matrix Reshape(double[] data, int[] Size)
    Matrix Reshape(List<double> data, int[] Size)
    Matrix Reshape(Matrix data, int[] Size)
@@ -627,6 +646,7 @@ returns
    Reshape a one-dimensional array into a 2x3 matrix
    
    .. code-block:: csharp
+
        // Reshape array
        double[] data = [ 1, 2, 3, 4, 5, 6 ];
        int[] size = [ 2, 3 ];
@@ -638,9 +658,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        1   2   3 
        4   5   6 
       
@@ -650,11 +669,14 @@ Hypot
 =====
 
    Calculates the length of the hypotenuse of a right-angled triangle given the lengths of the other two sides.This method computes z = Sqrt(Pow(x, 2) + Pow(y, 2)) by avoiding underflow and overflow.
+
    .. math::
-   \text{hypot}(x,y) = \sqrt{x^2 + y^2}
+
+      \text{hypot}(x,y) = \sqrt{x^2 + y^2}
    
 
 .. code-block:: csharp
+
    double Hypot(double x, double y)
    ColVec Hypot(ColVec x, double y)
    ColVec Hypot(double x, ColVec y)
@@ -685,6 +707,7 @@ returns
    Compute the hypotenus of a triangle with sides 3 and 4
    
    .. code-block:: csharp
+
        // Compute the hypotenus
        var hypotenuse = Hypot(3, 4);
        Console.WriteLine(hypotenuse);
@@ -694,8 +717,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       5
 
 .. admonition:: Example 
@@ -703,6 +726,7 @@ Ouput
    Compute the hypotenus of a triangle with sides :math:`[2,3,4,5]` and :math:`[7,6]^T`
    
    .. code-block:: csharp
+
        // Compute the hypotenus
        RowVec X = new([2,3,4,5]);
        ColVec Y = new([7,6]);
@@ -714,9 +738,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          7.2801    7.6158    8.0623    8.6023
          6.3246    6.7082    7.2111    7.8102
       
@@ -729,6 +752,7 @@ Abs
    This method returns the absolute value of the given input, which is the non-negative value of the input without regard to its sign.
 
 .. code-block:: csharp
+
    int Abs(int x)
    double Abs(double x)
    double Abs(Complex x)
@@ -750,6 +774,7 @@ returns
 
    
    .. code-block:: csharp
+
     // 1. Scalar &amp; Complex
     double val = -12.34;
     Console.WriteLine($"Abs(val) = {Abs(val)}");
@@ -776,8 +801,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 12: The call is ambiguous between the following methods or properties: 'SepalSolver.Matrix.Matrix(System.Collections.Generic.List<double[]>)' and 'SepalSolver.Matrix.Matrix(System.ReadOnlySpan<double[]>)'
 
@@ -799,6 +824,7 @@ Zeros
    This method creates a vector of M rows or matrix of M rows and N columns, where every element is initialized to zero.
 
 .. code-block:: csharp
+
    double[] Zeros(int N)
    double[,] Zeros(int M, int N)
    double[,] Zeros(int[] S)
@@ -817,6 +843,7 @@ returns
    Create a 3x4 matrix of zeros:
    
    .. code-block:: csharp
+
        // Generate 4 by 3 matrix 
        Matrix zeros = Zeros(3, 4);
    
@@ -828,9 +855,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        0   0   0   0 
        0   0   0   0 
        0   0   0   0 
@@ -844,6 +870,7 @@ Ones
    This method creates a matrix of M rows and N columns, where every element is initialized to 1.0.
 
 .. code-block:: csharp
+
    double[] Ones(int M)
    double[,] Ones(int M, int N)
    double[,] Ones(int[] S) 
@@ -862,6 +889,7 @@ returns
    Create a 2x3 matrix of ones:
    
    .. code-block:: csharp
+
        //Generate Matrix 2 by 3 with all the element has 1.0
        Matrix ones = Ones(2, 3);
    
@@ -874,9 +902,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        1   1   1 
        1   1   1 
       
@@ -889,6 +916,7 @@ NaNs
    This method creates a matrix of M rows and N columns, where every element is initialized to 1.0.
 
 .. code-block:: csharp
+
    double[] NaNs(int M)
    double[,] NaNs(int M, int N)
    double[,] NaNs(int[] S) 
@@ -907,6 +935,7 @@ returns
    Create a 2x3 matrix of ones:
    
    .. code-block:: csharp
+
        //Generate Matrix 2 by 3 with all the element has NaN
        Matrix nans = NaNs(2, 3);
    
@@ -919,9 +948,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
             NaN       NaN       NaN
             NaN       NaN       NaN
       
@@ -934,25 +962,26 @@ Repmat
    This method returns a vector of size M or matrix of size M x N in which every element is initialized to the scalar value <c>A</c>.
    
    .. code-block:: csharp
-   double[] Repmat(double A, int M)
-   double[,] Repmat(double A, int M, int N)
-   double[,] Repmat(double A, int[] S)
-   Matrix Repmat(Matrix A, int M, int N)
-   Matrix Repmat(Matrix A, int[] S)
+
+      double[] Repmat(double A, int M)
+      double[,] Repmat(double A, int M, int N)
+      double[,] Repmat(double A, int[] S)
+      Matrix Repmat(Matrix A, int M, int N)
+      Matrix Repmat(Matrix A, int[] S)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
-   Line 5: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
+      Line 5: ; expected
 
 *Parameters:*
    *A*:   The scalar value or matrix to replicate.
@@ -969,6 +998,7 @@ returns
    Create a 2x4 matrix filled with the value 3.14:
    
    .. code-block:: csharp
+
        // Replicate all elements of a matrix same.
        Matrix replicated = Repmat(pi, 2, 4);
    
@@ -981,9 +1011,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          3.1416    3.1416    3.1416    3.1416
          3.1416    3.1416    3.1416    3.1416
       
@@ -996,6 +1025,7 @@ Repelem
    This method expands the input matrix by repeating each element M times row-wise (vertically) and N times column-wise (horizontally), returning the result as a new Matrix with repetitive elements.
 
 .. code-block:: csharp
+
    Matrix Repelem(Matrix A, int M, int N)
 
 *Parameters:*
@@ -1012,7 +1042,7 @@ returns
    Create a 4x6 matrix by replicating a 2x2 matrix:
    
    .. code-block:: csharp
-       
+
        // Create a 2 by 2 matrix
        Matrix A  = new double[,]{{1, 2},{3,4}};
    
@@ -1027,9 +1057,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        1   1   1   2   2   2 
        1   1   1   2   2   2 
        3   3   3   4   4   4 
@@ -1044,6 +1073,7 @@ Kron
    This method generates a block matrix by multiplying each element of matrix X by the entire matrix Y, preserving the structure of X.
 
 .. code-block:: csharp
+
    Matrix Kron(Matrix X, Matrix Y)
 
 *Parameters:*
@@ -1059,6 +1089,7 @@ returns
    Compute the Kronecker product of two 2x2 matrices:
    
    .. code-block:: csharp
+
        // create a 2 by 2 matrix
        Matrix A = new double[,]{{1, 2},{3, 4}};;
          
@@ -1076,9 +1107,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        0   5   0  10 
        6   7  12  14 
        0  15   0  20 
@@ -1093,6 +1123,7 @@ Rand
    This method creates a matrix with M rows and N columns, where each element is independently sampled from a uniform distribution.
 
 .. code-block:: csharp
+
    double[] Rand(int N)
    double[,] Rand(int M, int N)
    double[,] Rand(int[] Size)
@@ -1111,6 +1142,7 @@ returns
    Create a 3x3 matrix of random doubles:
    
    .. code-block:: csharp
+
        Matrix randomMatrix = Rand(3, 3);
    
        // Print matrix contents
@@ -1121,9 +1153,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          0.7150    0.5224    0.7410
          0.8622    0.2624    0.8735
          0.2048    0.7475    0.6339
@@ -1137,6 +1168,7 @@ Randn
    This method creates a vector of size M or M * N matrix with each element independently sampled from a normal distribution characterized by the specified <c>mean</c> and <c>standard deviation</c>.
 
 .. code-block:: csharp
+
    double[] Randn(int N, double mean = 0, double std = 1)
    double[,] Randn(int M, int N, double mean = 0, double standardDeviation = 1)
    double[,] Randn(int[] Size, double mean = 0, double std = 1) => Randn(Size[0], Size[1], mean, std);
@@ -1156,6 +1188,7 @@ returns
    Create a 2x3 matrix sampled from N(5, 2²):
    
    .. code-block:: csharp
+
        Matrix randval = Randn(2, 3, 5.0, 2.0);
    
        // Display result
@@ -1166,9 +1199,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          3.2927    1.5270    6.5420
          2.6876    6.3359    9.1726
       
@@ -1181,6 +1213,7 @@ Randt
    This method creates an M x N matrix where each element is independently sampled from a triangular distribution defined by minimum bound value, mode of distribution likely, and maximum bound value.
 
 .. code-block:: csharp
+
    double[] Randt(int N, double min = 0.0, double likely = 0.5, double max = 1.0)
    double[,] Randt(int M, int N, double min = 0.0, double likely = 0.5, double max = 1.0)
    double[,] Randt(int[] Size, double min = 0.0, double likely = 0.5, double max = 1.0) => RandTri(Size[0], Size[1], min, likely, max)
@@ -1201,6 +1234,7 @@ returns
    Create a 2x3 matrix sampled from a triangular distribution between 10 and 20 with a peak at 15:
    
    .. code-block:: csharp
+
        Matrix triMatrix = Randt(2, 3, 10, 15, 20);
    
        // Display result// Display result
@@ -1211,9 +1245,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
         12.7237   16.1557   12.1555
         16.3891   12.7132   12.5621
       
@@ -1230,6 +1263,7 @@ Linspace
    This method produces a one-dimensional array of N evenly spaced values from a to b, inclusive. If N is 1, the array contains just a.
 
 .. code-block:: csharp
+
    double[] Linspace(double a, double b, int N = 100)
 
 *Parameters:*
@@ -1246,6 +1280,7 @@ returns
    Generate 10 points from -1 to 1:
    
    .. code-block:: csharp
+
        //Generate point from -1 to 1
        RowVec line = Linspace(-1.0, 1.0, 10);
    
@@ -1257,9 +1292,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
         -1.0000   -0.7778   -0.5556   -0.3333   -0.1111    0.1111    0.3333    0.5556    0.7778    1.0000
       
    <terminal>
@@ -1274,6 +1308,7 @@ Logspace
    This method creates a one-dimensional array with N values spaced evenly on a logarithmic scale, ranging from <c>10^a</c> to <c>10^b</c>, inclusive.
 
 .. code-block:: csharp
+
    double[] Logspace(double a, double b, int N = 100)
 
 *Parameters:*
@@ -1290,6 +1325,7 @@ returns
    Generate 5 values from 10⁰ to 10²:
    
    .. code-block:: csharp
+
        // Generate logarithmically space between 1 and 100 inclusive
        RowVec freqs = Logspace(0, 2, 5);
    
@@ -1301,9 +1337,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
          1.0000    3.1623   10.0000   31.6228  100.0000
       
 
@@ -1315,6 +1350,7 @@ Interp1
    This method estimates the output value at a query point <c>x</c> by linearly interpolating between known data points in <c>X</c> and corresponding values in <c>Y</c>.
 
 .. code-block:: csharp
+
    double Interp1(ColVec X, ColVec Y, double x)
    ColVec Interp1(ColVec X, ColVec Y, ColVec x)
    double Interp1(RowVec X, RowVec Y, double x)
@@ -1335,13 +1371,16 @@ returns
 .. admonition:: Example 
 
    Estimate a y-value at x = 1.5 from lookup data using linear interpolation:
+
    .. math::
-   \begin{array}{rl}
-   &X = 0.0,   1.0,   2.0,   3.0 \\
-   &Y = 0.0,   10.0,  20.0,  30.0 \\   
-   \end{array}
+
+      \begin{array}{rl}
+      &X = 0.0,   1.0,   2.0,   3.0 \\
+      &Y = 0.0,   10.0,  20.0,  30.0 \\   
+      \end{array}
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -1359,8 +1398,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Interpolated value at x=1.5: 15
 
 
@@ -1371,32 +1410,33 @@ Hcart
    This method concatenate a scalar value to a vector or matrix to a matrix and other combination returning a new vector or matrix with an additional leading element.
    
    .. code-block:: csharp
-   RowVec Hcart(double a, RowVec B)
-   RowVec Hcart(RowVec A, double b)
-   RowVec Hcart(RowVec A, RowVec B
-   RowVec Hcart(RowVec A, params RowVec[] RowVecs)
-   Matrix Hcart(Matrix A, Matrix B)
-   Matrix Hcart(Matrix A, params Matrix[] Matrices)
+
+      RowVec Hcart(double a, RowVec B)
+      RowVec Hcart(RowVec A, double b)
+      RowVec Hcart(RowVec A, RowVec B
+      RowVec Hcart(RowVec A, params RowVec[] RowVecs)
+      Matrix Hcart(Matrix A, Matrix B)
+      Matrix Hcart(Matrix A, params Matrix[] Matrices)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: Syntax error, ',' expected
-   Line 4: Syntax error, ',' expected
-   Line 4: Type expected
-   Line 4: ) expected
-   Line 4: Identifier expected
-   Line 4: Syntax error, ',' expected
-   Line 4: ; expected
-   Line 5: ; expected
-   Line 6: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: Syntax error, ',' expected
+      Line 4: Syntax error, ',' expected
+      Line 4: Type expected
+      Line 4: ) expected
+      Line 4: Identifier expected
+      Line 4: Syntax error, ',' expected
+      Line 4: ; expected
+      Line 5: ; expected
+      Line 6: ; expected
 
 *Parameters:*
    *a, b*:   The scalar value to prepend.
@@ -1411,6 +1451,7 @@ returns
    Concatenate the value 1.0 to a row vector:
    
    .. code-block:: csharp
+
        // Create a row vector
        RowVec B = new double[] { 2.0, 3.0, 4.0 };
        
@@ -1425,8 +1466,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context
       Line 8: The name 'rows' does not exist in the current context
@@ -1436,7 +1477,7 @@ Ouput
    Horizontally concatenate two 2x2 matrices:
    
    .. code-block:: csharp
-       
+
        // Create a 2 by 2 matrix
        Matrix A = new double[,] {
            { 1, 2 },
@@ -1459,8 +1500,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 13: ; expected
       Line 13: ; expected
@@ -1474,6 +1515,7 @@ Vcart
    concatenate a scalar value to a vector or matrix to a matrix and other combination returning a new vector or matrix with an additional leading element. 
 
 .. code-block:: csharp
+
    ColVec Vcart(double a, ColVec B)
    ColVec Vcart(ColVec A, double b)
    ColVec Vcart(ColVec A, ColVec B)
@@ -1494,6 +1536,7 @@ returns
    Prepend a scalar to a column vector:
    
    .. code-block:: csharp
+
        // Create a vector
        ColVec B = new double[] { 2.0, 3.0, 4.0 };
        
@@ -1508,8 +1551,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context
 
@@ -1518,7 +1561,7 @@ Ouput
    Vertically concatenate two 2x2 matrices:
    
    .. code-block:: csharp
-        
+
        // Create 2 by 2 matrix
        Matrix A = new Matrix(new double[,] {
            { 1, 2 },
@@ -1541,8 +1584,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 17: The name 'console' does not exist in the current context
 
@@ -1554,6 +1597,7 @@ Pow
    This method computes the result of raising x to the power n, returning x^n.
 
 .. code-block:: csharp
+
    Pow(double x, double n)
    Pow(Complex x, double n)
    Pow(double x, Complex n)
@@ -1572,6 +1616,7 @@ returns
    Compute 2 raised to the power 3:
    
    .. code-block:: csharp
+
        // Raise 2 to the power of 3
        double result = Pow(2.0, 3.0);
        Console.WriteLine($"2³ = {result}");
@@ -1581,8 +1626,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       2³ = 8
 
 
@@ -1593,6 +1638,7 @@ Diff
    This method returns a new array where each element is the difference between consecutive elements of the input array X.
 
 .. code-block:: csharp
+
    double[] Diff(double[] X)
    ColVec Diff(ColVec X) 
    RowVec Diff(RowVec X) 
@@ -1611,6 +1657,7 @@ returns
    Compute differences in a numeric sequence:'[ 1.0, 4.0, 9.0, 16.0]'
    
    .. code-block:: csharp
+
        // Create a vector
        double[] values = new double[] { 1.0, 4.0, 9.0, 16.0 };
        
@@ -1625,8 +1672,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       3 5 7 
 
 
@@ -1638,6 +1685,7 @@ Fft
    into N/2+1 complex frequency components. The algorithm has O(N log N) computational complexity.
 
 .. code-block:: csharp
+
    Complex[] Fft(double[] X, int n = 1)
 
 *Parameters:*
@@ -1654,6 +1702,7 @@ returns
    Compute the FFT of a simple sine wave signal:
    
    .. code-block:: csharp
+
        // Create a sine wave signal
        double[] signal = new double[8];
        for (int i = 0; i < signal.Length; i++)
@@ -1675,10 +1724,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 14: 'Complex' does not contain a definition for 'Imaginary' and no accessible extension method 'Imaginary' accepting a first argument of type 'Complex' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Bin 0: 0.000000 + 0.000000i
    Bin 1: 0.000000 + -4.000000i
@@ -1692,6 +1742,7 @@ Ouput
    Compute the FFT of a DC signal with custom normalization:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Numerics;
@@ -1714,10 +1765,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+
    <terminal>
    Frequency bin 0: 0.250000 + 0.000000i
    Frequency bin 1: 0.000000 + 0.000000i
@@ -1733,6 +1785,7 @@ Ifft
    This operation is the inverse of the FFT and reconstructs the original signal from its frequency representation.
 
 .. code-block:: csharp
+
    Complex[] Ifft(double[] X, int n = 1)
 
 *Parameters:*
@@ -1749,6 +1802,7 @@ returns
    Compute the IFFT to reconstruct a time domain signal from frequency coefficients:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Numerics;
@@ -1771,10 +1825,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+
    <terminal>
    Sample 0: 1.000000 + 0.000000i
    Sample 1: 1.000000 + 0.000000i
@@ -1787,6 +1842,7 @@ Ouput
    Compute the IFFT with custom normalization to reconstruct a scaled signal:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Numerics;
@@ -1809,10 +1865,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+
    <terminal>
    Time sample 0: 0.500000 + 0.000000i
    Time sample 1: 0.500000 + 0.000000i

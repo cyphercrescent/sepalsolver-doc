@@ -7,27 +7,28 @@ Max
    This method compares two integer values and returns the one with the greater value.
    
    .. code-block:: csharp
-   int Max(int A, int B)
-   Max(double A, double B)
-   Complex Max(Complex A, Complex B)
-   Complex Max(Complex A, Complex B)
+
+      int Max(int A, int B)
+      Max(double A, double B)
+      Complex Max(Complex A, Complex B)
+      Complex Max(Complex A, Complex B)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: Invalid expression term 'double'
-   Line 2: Syntax error, ',' expected
-   Line 2: Invalid expression term 'double'
-   Line 2: Syntax error, ',' expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: Invalid expression term 'double'
+      Line 2: Syntax error, ',' expected
+      Line 2: Invalid expression term 'double'
+      Line 2: Syntax error, ',' expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
 
 *Parameters:*
    *A*:   The first scalar, array or matrix to compare.
@@ -42,6 +43,7 @@ returns
    Find the maximum of two positive integers:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -61,10 +63,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 13: The name 'console' does not exist in the current context
+
    <terminal>
    23
    </terminal>
@@ -74,6 +77,7 @@ Ouput
    Find the element-wise maximum of two 2x2 matrices:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -101,10 +105,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 21: The name 'console' does not exist in the current context
+
    <terminal>
    3 8
    5 7

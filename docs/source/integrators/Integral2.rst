@@ -5,27 +5,30 @@ Integral2
 
    Computes the definite double integral of a function over a region where both y-bounds are defined by functions of x, using adaptive Gauss-LegendreP quadrature.
    Mathematically, this can be represented as:
+
    .. math::
-   I = \int_{x_1}^{x_2}\int_{y_1}^{y_2} f(x,y) dydx
+
+      I = \int_{x_1}^{x_2}\int_{y_1}^{y_2} f(x,y) dydx
    
    .. code-block:: csharp
-   double Integral2( Func<double, double, double> fun, double x_1, double x_2, double y_1, double y_2)
-   double Integral2( Func<double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2)
-   double Integral2( Func<double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2)
-   double Integral2( Func<double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2)
+
+      double Integral2( Func<double, double, double> fun, double x_1, double x_2, double y_1, double y_2)
+      double Integral2( Func<double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2)
+      double Integral2( Func<double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2)
+      double Integral2( Func<double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
 
 *Parameters:*
    *fun*:   The function to integrate. The function should accept two doubles (x, y) and return a double.
@@ -44,10 +47,13 @@ Remark:
 .. admonition:: Example 
 
    Integrate the function f(x, y) = x * y over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), which can be expressed as:
+
    .. math::
-   \int_{0}^{1} \int_{x^{2}}^{\sqrt{x}} x y \, dy \, dx
+
+      \int_{0}^{1} \int_{x^{2}}^{\sqrt{x}} x y \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using SepalSolver.Math;
@@ -72,10 +78,11 @@ Remark:
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
+
    <terminal>
    The integral is approximately: 0.0833333333277262
    </terminal>
@@ -87,10 +94,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y) = x * y, which can be expressed as:
+
    .. math::
-   \int_{0}^{1} \int_{1}^{2} x y \, dy \, dx
+
+      \int_{0}^{1} \int_{1}^{2} x y \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using SepalSolver.Math;
@@ -115,10 +125,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
+
    <terminal>
    The integral of x*y is approximately: 0.749999999948747
    </terminal>
@@ -126,10 +137,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y) = x * y over the region where x ranges from 0 to 1, and y ranges from x^2 to 2, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2} x y \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2} x y \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -154,10 +168,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 16: 'Integrators' does not contain a definition for 'GaussLeg2'
+
    <terminal>
    The integral is approximately: 0.916666666604556
    </terminal>
@@ -165,10 +180,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y) = x * y over the region where x ranges from 0 to 1, and y ranges from 1 to x^2, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)} x y \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)} x y \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -193,10 +211,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 16: 'Integrators' does not contain a definition for 'GaussLeg2'
+
    <terminal>
    The integral is approximately: -0.166666666655809
    </terminal>
@@ -204,10 +223,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y) = x * y over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)} x y \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)} x y \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using static System.Math
@@ -233,10 +255,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: ; expected
+
    <terminal>
    The integral is approximately: 0.0833333333277262
    </terminal>

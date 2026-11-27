@@ -7,6 +7,7 @@ Interp1
    This method estimates the output value at a query point <c>x</c> by linearly interpolating between known data points in <c>X</c> and corresponding values in <c>Y</c>.
 
 .. code-block:: csharp
+
    double Interp1(ColVec X, ColVec Y, double x)
    ColVec Interp1(ColVec X, ColVec Y, ColVec x)
    double Interp1(RowVec X, RowVec Y, double x)
@@ -27,13 +28,16 @@ returns
 .. admonition:: Example 
 
    Estimate a y-value at x = 1.5 from lookup data using linear interpolation:
+
    .. math::
-   \begin{array}{rl}
-   &X = 0.0,   1.0,   2.0,   3.0 \\
-   &Y = 0.0,   10.0,  20.0,  30.0 \\   
-   \end{array}
+
+      \begin{array}{rl}
+      &X = 0.0,   1.0,   2.0,   3.0 \\
+      &Y = 0.0,   10.0,  20.0,  30.0 \\   
+      \end{array}
    
    .. code-block:: csharp
+
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -51,6 +55,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Interpolated value at x=1.5: 15

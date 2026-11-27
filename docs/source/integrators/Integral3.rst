@@ -5,51 +5,54 @@ Integral3
 
    Computes the definite triple integral of a function over a region where the y-bounds are defined by functions of x, and the z-bounds are defined by functions of x and y, using adaptive Gauss-LegendreP quadrature.
    Mathematically, this can be represented as:
+
    .. math::
-   I = \int_{x_1}^{x_2}\int_{y_1}^{y_2}\int_{z_1}^{z_2} f(x,y, z) dzdydx
+
+      I = \int_{x_1}^{x_2}\int_{y_1}^{y_2}\int_{z_1}^{z_2} f(x,y, z) dzdydx
    
    .. code-block:: csharp
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, double z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, double z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, double z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, double z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, Func<double, double, double> z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, Func<double, double, double> z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, Func<double, double, double> z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, Func<double, double, double> z_1, double z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, double z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, double z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, double z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, double z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
-   double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
+
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, double z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, double z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, double z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, double z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, Func<double, double, double> z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, Func<double, double, double> z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, Func<double, double, double> z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, Func<double, double, double> z_1, double z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, double z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, double z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, double z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, double z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, double y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, double y_1, Func<double, double> y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, double y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
+      double Integral3( Func<double, double, double, double> fun, double x_1, double x_2, Func<double, double> y_1, Func<double, double> y_2, Func<double, double, double> z_1, Func<double, double, double> z_2)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
-   Line 5: ; expected
-   Line 6: ; expected
-   Line 7: ; expected
-   Line 8: ; expected
-   Line 9: ; expected
-   Line 10: ; expected
-   Line 11: ; expected
-   Line 12: ; expected
-   Line 13: ; expected
-   Line 14: ; expected
-   Line 15: ; expected
-   Line 16: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
+      Line 5: ; expected
+      Line 6: ; expected
+      Line 7: ; expected
+      Line 8: ; expected
+      Line 9: ; expected
+      Line 10: ; expected
+      Line 11: ; expected
+      Line 12: ; expected
+      Line 13: ; expected
+      Line 14: ; expected
+      Line 15: ; expected
+      Line 16: ; expected
 
 *Parameters:*
    *fun*:   The function to integrate. The function should accept three doubles (x, y, z) and return a double.
@@ -70,10 +73,13 @@ Remark:
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from 1 to 2, and z ranges from 2 to 3, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using SepalSolver;
@@ -103,9 +109,10 @@ Remark:
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 1.874999999999984
+
    <terminal>
    The triple integral of x*y*z is approximately: 1.8749999998078
    </terminal>
@@ -113,10 +120,13 @@ Ouput
 .. admonition:: Example 
 
       Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), and z ranges from 2 to 3, which can be expressed as:
+
       .. math::
-      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
+
+         \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
       
       .. code-block:: csharp
+
           // import libraries
           using SepalSolver;
           using static System.Math
@@ -146,10 +156,11 @@ Ouput
 Ouput
 
       
-      .. terminal::
-      
+      .. code-block:: text
+
          ❌ Syntax Error in Documentation:
          Line 3: ; expected
+
       <terminal>
       The triple integral of x*y*z is approximately: 0.208333333312197
       </terminal>
@@ -157,10 +168,13 @@ Ouput
 .. admonition:: Example 
 
       Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from 1 to x^2, and z ranges from 2 to 3, which can be expressed as:
+
       .. math::
-      \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
+
+         \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
       
       .. code-block:: csharp
+
           // import libraries
           using SepalSolver;
           using System;
@@ -189,9 +203,10 @@ Ouput
 Ouput
 
       
-      .. terminal::
-      
+      .. code-block:: text
+
          The triple integral of x*y*z is approximately: -0.41666666666666324
+
       <terminal>
       The triple integral of x*y*z is approximately: -0.416666666625285
       </terminal>
@@ -199,10 +214,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to 2, and z ranges from 2 to 3, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1}^{z_2} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -231,9 +249,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 2.291666666666647
+
    <terminal>
    The triple integral of x*y*z is approximately: 2.29166666643309
    </terminal>
@@ -241,10 +260,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{0}^{1} \int_{x^{2}}^{\sqrt{x}}  \int_{xy}^{x+y} x y z \, dz \, dy \, dx
+
+      \int_{0}^{1} \int_{x^{2}}^{\sqrt{x}}  \int_{xy}^{x+y} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using SepalSolver.Math;
@@ -273,10 +295,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
+
    <terminal>
    The triple integral of x*y*z is approximately: 0.0641203694008985
    </terminal>
@@ -288,10 +311,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to 2, and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{0}^{1} \int_{x^{2}}^{2}  \int_{xy}^{x+y} x y z \, dz \, dy \, dx
+
+      \int_{0}^{1} \int_{x^{2}}^{2}  \int_{xy}^{x+y} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using SepalSolver.Math;
@@ -320,10 +346,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
+
    <terminal>
    The triple integral of x*y*z is approximately:  1.56851851820977
    </terminal>
@@ -331,10 +358,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * x * y * y * z over the region where x ranges from -1 to 1, y ranges from -1 to 1, and z ranges from x*y to 2, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1(x, y)}^{z_2} (x^2 y^2 z) \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1(x, y)}^{z_2} (x^2 y^2 z) \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -363,9 +393,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x^2*y^2*z is approximately: 0.808888888888881
+
    <terminal>
    The triple integral of x^2*y^2*z is approximately: 0.808888888786791
    </terminal>
@@ -373,10 +404,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to 2, and z ranges from x*y to 3, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1(x,y)}^{z_2} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1(x,y)}^{z_2} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -405,9 +439,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 3.635416666665707
+
    <terminal>
    The triple integral of x*y*z is approximately: 3.63541666602461
    </terminal>
@@ -415,10 +450,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x + y + z over the region where x ranges from 0 to 1, y ranges from 1 to x + 2, and z ranges from x*y to 4, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1(x, y)}^{z_2} (x + y + z) \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1(x, y)}^{z_2} (x + y + z) \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -447,9 +485,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x+y+z is approximately: 20.71666666666649
+
    <terminal>
    The triple integral of x+y+z is approximately: 20.7166666645573
    </terminal>
@@ -457,10 +496,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * x + y * y + z * z over the region where x ranges from 0 to 1, y ranges from 0 to sqrt(x), and z ranges from x+y to 5, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1(x, y)}^{z_2} (x^2 + y^2 + z^2) \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1(x, y)}^{z_2} (x^2 + y^2 + z^2) \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using static System.Math
@@ -490,10 +532,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: ; expected
+
    <terminal>
    The triple integral of x^2+y^2+z^2 is approximately: 29.0252572989997
    </terminal>
@@ -501,10 +544,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = 1 / (1 + x + y + z) over the region where x ranges from 0 to 1, y ranges from 0 to 2, and z ranges from 1 to x*x + y*y + 3, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1}^{z_2(x, y)} \frac{1}{1 + x + y + z} \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1}^{z_2(x, y)} \frac{1}{1 + x + y + z} \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -533,9 +579,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of 1/(1+x+y+z) is approximately: 1.402085856070391
+
    <terminal>
    The triple integral of 1/(1+x+y+z) is approximately: 1.40208584910316
    </terminal>
@@ -543,10 +590,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y + z over the region where x ranges from 0 to 2, y ranges from sin(x) to 3, and z ranges from -1 to x*x + y + 2, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1}^{z_2(x, y)} (x y + z) \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1}^{z_2(x, y)} (x y + z) \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -575,9 +625,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of xy+z is approximately: 119.27174230829314
+
    <terminal>
    The triple integral of xy+z is approximately: 119.271742284841
    </terminal>
@@ -585,10 +636,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x - y + 2*z over the region where x ranges from 1 to 3, y ranges from -2 to x*x, and z ranges from 0 to x + y + 1, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1}^{z_2(x, y)} (x - y + 2z) \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1}^{z_2(x, y)} (x - y + 2z) \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -617,9 +671,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x-y+2z is approximately: 353.66666666666356
+
    <terminal>
    The triple integral of x-y+2z is approximately: 353.666666629263
    </terminal>
@@ -627,10 +682,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), and z ranges from 2 to x+y, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1}^{z_2(x,y)} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1}^{z_2(x,y)} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using stati System.Math;
@@ -660,11 +718,12 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 3: ; expected
       Line 4: A using clause must precede all other elements defined in the namespace except extern alias declarations
+
    <terminal>
    The triple integral of x*y*z is approximately:   -0.0921296305735099
    </terminal>
@@ -672,10 +731,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from 1 to 2, and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -704,9 +766,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 1.4340277777777652
+
    <terminal>
    The triple integral of x*y*z is approximately:  1.43402777762941
    </terminal>
@@ -714,10 +777,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to 2, and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -746,9 +812,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 1.5685185185175703
+
    <terminal>
    The triple integral of x*y*z is approximately:  1.56851851820977
    </terminal>
@@ -756,10 +823,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from 1 to x^2, and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1}^{y_2(x)}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using System;
@@ -788,9 +858,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: -0.13449074073980133
+
    <terminal>
    The triple integral of x*y*z is approximately: -0.134490740716508
    </terminal>
@@ -798,10 +869,13 @@ Ouput
 .. admonition:: Example 
 
    Integrate the function f(x, y, z) = x * y * z over the region where x ranges from 0 to 1, y ranges from x^2 to sqrt(x), and z ranges from x*y to x+y, which can be expressed as:
+
    .. math::
-   \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
+
+      \int_{x_1}^{x_2} \int_{y_1(x)}^{y_2(x)}  \int_{z_1(x,y)}^{z_2(x,y)} x y z \, dz \, dy \, dx
    
    .. code-block:: csharp
+
        // import libraries
        using SepalSolver;
        using static System.Math;
@@ -831,9 +905,10 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       The triple integral of x*y*z is approximately: 0.06412037025310191
+
    <terminal>
    The triple integral of x*y*z is approximately: 0.0641203694008985
    </terminal>

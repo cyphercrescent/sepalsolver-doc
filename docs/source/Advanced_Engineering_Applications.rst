@@ -23,33 +23,40 @@ For :math:`5 \leq Rd \leq 10`
 
 In an edge drive configuration with the aquifer closed at its outer boundary, the governing equation gives:
 
-.. math:: 
+.. math::
+
    \cfrac{\partial P}{\partial t} = \cfrac{1}{r}\cfrac{\partial}{\partial r}\left(r \cfrac{\partial P}{\partial r} \right)
 
-.. math:: 
+.. math::
+
    P(t = 0, r) = 0, P(t, r = 1) = 1, \cfrac{\partial P}{\partial r}(t, r = r_D) = 0
 
 The solution in laplace space:
 
-.. math:: 
+.. math::
+
    P(s, r) = \Phi_1 I_0(r\sqrt{s}) + \Phi_2 K_0(r\sqrt{s})
 
 Using the boundary conditions to evaluate the constants and substitute them:
 
-.. math:: 
+.. math::
+
    P(s, r) = \cfrac{K_1(r_D\sqrt{s}) I_0(r\sqrt{s}) + I_1(r_D\sqrt{s}) K_0(r\sqrt{s})}{s(K_1(r_D\sqrt{s}) I_0(\sqrt{s}) + I_1(r_D\sqrt{s}) K_0(\sqrt{s}))}
 
 From Darcy law, we know that the rate of water influx is proportional to the negative rate of change of pressure with respect to radial position at the reservoir aquifer boundary, hence total water influx after a time t is thus:
 
-.. math:: 
+.. math::
+
    W(t) = \int_{0}^{t_D} -\cfrac{\partial P}{\partial r} (\tau, r = 1) \partial \tau
 
 This can be accomplised by performing the integration in laplace space before inverting to time space. 
 
-.. math:: 
+.. math::
+
    W(t) = \mathcal{L}^{-1}\left(\frac{-1}{s} \cfrac{\partial P}{\partial r} (s, r = 1) \right)
 
-.. math:: 
+.. math::
+
    W(t) = \mathcal{L}^{-1}\left(\frac{1}{s\sqrt{s}} \cfrac{I_1(r_D\sqrt{s}) K_1(\sqrt{s}) - K_1(r_D\sqrt{s}) I_1(\sqrt{s})}{(I_1(r_D\sqrt{s}) K_0(\sqrt{s}) + K_1(r_D\sqrt{s}) I_0(\sqrt{s}))} \right)
 
 
@@ -65,7 +72,7 @@ Lets see how to compute water influx, and generate the started water influx plot
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -144,15 +151,12 @@ Lets see how to compute water influx, and generate the started water influx plot
 
       .. code-block:: python
 
-      
-
-
    .. tab:: Matlab
 
       Matlab Implementation
 
       .. code-block:: matlab
-         
+
          % define the solution in time space
          function wt = EdgeClosedBoundaryRadial_Wd(tD, rD)
          
@@ -263,7 +267,8 @@ Z-factor
 ~~~~~~~~
 Here we show how to compute Z factor from Hall and Yarborough Ea derivative of Starline Carnahan's Equation of state:
 
-.. math:: 
+.. math::
+
    \begin{array}{rcl}
    t &=& 1/T_{pr}                   \\
    A &=& 0.06125t\exp(-1.2(1-t)^2)  \\
@@ -275,11 +280,13 @@ Here we show how to compute Z factor from Hall and Yarborough Ea derivative of S
 We solve for the root of:
 
 .. math::
+
    -AP_{pr} + \frac{y+y^2+y^3-y^4}{(1-y)^3} - By^2+Cy^D = 0
 
 And then compute:
 
 .. math::
+
    z = \frac{AP_{pr}}{y}
 
 .. figure:: images/ZfactorBookPlot3.png
@@ -293,7 +300,7 @@ And then compute:
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -365,9 +372,6 @@ And then compute:
 
       .. code-block:: python
 
-      
-
-
    .. tab:: Matlab
 
       Matlab Implementation
@@ -429,15 +433,18 @@ Reduced Compressiblity
 Reduced compressibility is given by:
 
 .. math::
+
    c_rT_r = \frac{1}{Ppr} - \frac{1}{z}\frac{dz}{dPpr}
 
 Using Hall and Yarborough Correlation, we can evaluate the reduced compressibility as:
 
 
 .. math::
+
    \chi = \cfrac{1 + 4y + 4y^2 - 4y^3 + y^4}{(1 - y)^4} - 2By + CDy^{(D - 1)}
    
 .. math::
+
    c_rT_r = \cfrac{A Tr}{y\chi};
 
 
@@ -452,7 +459,7 @@ Using Hall and Yarborough Correlation, we can evaluate the reduced compressibili
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -517,9 +524,6 @@ Using Hall and Yarborough Correlation, we can evaluate the reduced compressibili
       Python Implementation
 
       .. code-block:: python
-
-      
-
 
    .. tab:: Matlab
 
@@ -592,19 +596,22 @@ The solutions to the Blasius equation provide valuable insights into the behavio
 
 The Blasius Boundary Layer solution, despite its simplifications, offers a good approximation for real-life engineering problems involving fluid flow over flat surfaces. This understanding is crucial in designing and optimizing various engineering systems, ranging from airfoils in aeronautics to heat exchangers in thermal power plants and thermal shield design on reusable rockets.
 
-.. math:: 
+.. math::
+
    2f''' + f''f = 0
 
 This equation can be solved by transforming it into a system of 1st order differential equations.
 
 Let:
 
-.. math:: 
+.. math::
+
    y_1 = f, y_2 = f', y_3 = f''
 
 hence
 
-.. math:: 
+.. math::
+
    \begin{array}{rcl}
    y'_1&=&f' = y_2, \\
    y'_2&=&f'' = y_3, \\
@@ -613,7 +620,8 @@ hence
 
 So, the system of first order differential equation is thus:
 
-.. math:: 
+.. math::
+
    \begin{array}{rcl}
    y'_1&=&y_2, \\
    y'_2&=&y_3, \\
@@ -622,7 +630,8 @@ So, the system of first order differential equation is thus:
 
 Subject to the following initial and terminal conditions. 
 
-.. math:: 
+.. math::
+
    y_1(0) = 0, y_2(0) = 0, y_2(\infty) = 1
 
 To solve system of ordinary differential equation, you need the initial conditions, but when one of the initial conditions is missing, and we have a terminal condition instead, we can solve for the initial condition we do not have using the terminal condition we have, just like finding the root of a nonlinear function. But to evaluate the value of the function that you want to be zero, you have to perform the integration of the ode, using the guess given by the nonlinear solver and then return the function value which is the difference between the terminal value you obtained from the integration and the desired value. In this case the unknown value is :math:`y_3(0)`, and the function value is :math:`y_2(\infty) - 1`.
@@ -633,7 +642,7 @@ To solve system of ordinary differential equation, you need the initial conditio
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -681,9 +690,6 @@ To solve system of ordinary differential equation, you need the initial conditio
       Python Implementation
 
       .. code-block:: python
-
-      
-
 
    .. tab:: Matlab
 
@@ -733,6 +739,7 @@ Introducing the **Howarth–Dorodnitsyn transformation** (or **Dorodnitsyn-How
 Introducing the self-similar variables
 
 .. math::
+
    \eta = \sqrt{\frac{U}{2\nu_{\infty}x}} \int_0^y \frac{\rho}{\rho_{\infty}}dy, 
    f(\eta) = \frac{\psi}{\sqrt{2\nu_{\infty}U_x}},~
    \tilde{h}(\eta) = \frac{h}{h_{\infty}},~
@@ -741,10 +748,12 @@ Introducing the self-similar variables
 
 the equations reduce to:
 
-.. math:: 
+.. math::
+
    2(\tilde{\rho}\tilde{\mu}f'')' + ff'' = 0,
 
 .. math::
+
    (\tilde{\rho}\tilde{\mu}\tilde{h}')' + Pr f \tilde{h}' + Pr(\gamma - 1)M^2\tilde{\rho}\tilde{\mu}f''^2 = 0
 
 
@@ -753,6 +762,7 @@ where :math:`\gamma` is the specific heat ratio and :math:`M = U/c_\infty` is 
 The boundary conditions are:
 
 .. math::
+
    f(0) = f’(0) = \theta(0) - \tilde{h}_w = f’(\infty)-1 = \tilde{h}(\infty)-1 = 0
 
 The temperature inside the boundary layer will increase even though the plate temperature is maintained at the same temperature as ambient, due to dissipative heating and of course, these dissipation effects are only pronounced when the Mach number :math:`M` is large. 
@@ -765,7 +775,7 @@ Here we present the solution for the model when :math:`M = 0` and :math:`5`.
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -857,9 +867,6 @@ Here we present the solution for the model when :math:`M = 0` and :math:`5`.
 
       .. code-block:: python
 
-      
-
-
    .. tab:: Matlab
 
       Matlab Implementation
@@ -944,7 +951,8 @@ we examine this system in 2D, i.e. :math:`p_i = [x_i, y_i]`,  :math:`d_{ij} = \c
 
 The dynamics of the system can then be modelled as:
 
- .. math:: 
+ .. math::
+
     \cfrac{d^2p_i}{dt^2} = \sum_{i \neq j} g \cfrac{m_j(p_j - p_i)}{r_{ij}^3}
 
 .. tabs::
@@ -953,7 +961,7 @@ The dynamics of the system can then be modelled as:
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -1019,9 +1027,6 @@ The dynamics of the system can then be modelled as:
 
       .. code-block:: python
 
-      
-
-
    .. tab:: Matlab
 
       Matlab Implementation
@@ -1076,7 +1081,7 @@ we can add animation of the solution
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -1101,9 +1106,6 @@ we can add animation of the solution
       Python Implementation
 
       .. code-block:: python
-
-      
-
 
    .. tab:: Matlab
 
@@ -1203,7 +1205,7 @@ By extracting the coeeficients of the derivatives into a matrix, we have:
       CCL-Math Implementation
 
       .. code-block:: C#
-         
+
          // import libraries
          using System;
          using System.Collections.Generic;
@@ -1255,9 +1257,6 @@ By extracting the coeeficients of the derivatives into a matrix, we have:
       Python Implementation
 
       .. code-block:: python
-
-      
-
 
    .. tab:: Matlab
 

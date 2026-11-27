@@ -7,6 +7,7 @@ Reshape
    This method returns a output with the given dimensions, populated with the data from the input array.
 
 .. code-block:: csharp
+
    Matrix Reshape(double[] data, int[] Size)
    Matrix Reshape(List<double> data, int[] Size)
    Matrix Reshape(Matrix data, int[] Size)
@@ -24,6 +25,7 @@ returns
    Reshape a one-dimensional array into a 2x3 matrix
    
    .. code-block:: csharp
+
        // Reshape array
        double[] data = [ 1, 2, 3, 4, 5, 6 ];
        int[] size = [ 2, 3 ];
@@ -35,9 +37,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        1   2   3 
        4   5   6 
       

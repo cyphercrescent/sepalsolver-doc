@@ -7,17 +7,18 @@ Floor
    This method rounds down to the nearest integer, always moving toward negative infinity regardless of the sign of the input.
    
    .. code-block:: csharp
-   double Floor(double x)
+
+      double Floor(double x)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
 
 *Parameters:*
    *x*:   The double-precision floating-point number to floor.
@@ -31,6 +32,7 @@ returns
    Floor a positive decimal number:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -49,10 +51,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 12: The name 'console' does not exist in the current context
+
    <terminal>
    4
    </terminal>

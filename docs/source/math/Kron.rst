@@ -7,6 +7,7 @@ Kron
    This method generates a block matrix by multiplying each element of matrix X by the entire matrix Y, preserving the structure of X.
 
 .. code-block:: csharp
+
    Matrix Kron(Matrix X, Matrix Y)
 
 *Parameters:*
@@ -22,6 +23,7 @@ returns
    Compute the Kronecker product of two 2x2 matrices:
    
    .. code-block:: csharp
+
        // create a 2 by 2 matrix
        Matrix A = new double[,]{{1, 2},{3, 4}};;
          
@@ -39,9 +41,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
-      
+   .. code-block:: text
+
        0   5   0  10 
        6   7  12  14 
        0  15   0  20 

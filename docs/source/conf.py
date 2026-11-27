@@ -2,7 +2,7 @@
 
 # -- Project information
 
-project = 'CypherCresent'
+project = 'CypherCrescent'
 copyright = '2025, CypherCrescent'
 author = 'CypherCrescent'
 
@@ -21,8 +21,11 @@ extensions = [
     'sphinx_tabs.tabs',
     'sphinx.ext.autosectionlabel',
     'sphinx_copybutton',
-    'sphinx_design'
+    'sphinx_design',
 ]
+
+autosectionlabel_prefix_document = True
+autosummary_generate = False
 
 intersphinx_mapping = {
     'python': ('https://docs.python.org/3/', None),
@@ -30,7 +33,8 @@ intersphinx_mapping = {
 }
 intersphinx_disabled_domains = ['std']
 
-templates_path = ['_templates']
+templates_path = []
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'usage.rst']
 
 # -- Options for HTML output
 

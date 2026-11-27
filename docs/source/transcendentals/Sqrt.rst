@@ -7,33 +7,34 @@ Sqrt
    This method returns the positive square root of the input value. For negative inputs, the result is NaN (Not a Number).
    
    .. code-block:: csharp
-   double Sqrt(double x)
-   AutoDiff Sqrt(AutoDiff x)
-   Complex Sqrt(Complex x)
-   Matrix Sqrt(Matrix x)
-   ColVec Sqrt(ColVec x)
-   RowVec Sqrt(RowVec x)
-   SparseMatrix Sqrt(SparseMatrix x)
-   SparseColVec Sqrt(SparseColVec x)
-   SparseRowVec Sqrt(SparseRowVec x)
+
+      double Sqrt(double x)
+      AutoDiff Sqrt(AutoDiff x)
+      Complex Sqrt(Complex x)
+      Matrix Sqrt(Matrix x)
+      ColVec Sqrt(ColVec x)
+      RowVec Sqrt(RowVec x)
+      SparseMatrix Sqrt(SparseMatrix x)
+      SparseColVec Sqrt(SparseColVec x)
+      SparseRowVec Sqrt(SparseRowVec x)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
-   Line 5: ; expected
-   Line 6: ; expected
-   Line 7: ; expected
-   Line 8: ; expected
-   Line 9: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
+      Line 5: ; expected
+      Line 6: ; expected
+      Line 7: ; expected
+      Line 8: ; expected
+      Line 9: ; expected
 
 *Parameters:*
    *x*:   The number whose square root is to be calculated. Must be non-negative for real results.
@@ -47,6 +48,7 @@ returns
    Calculate the square root of a positive number, 25:
    
    .. code-block:: csharp
+
        // Create a double value
        double value = 25.0;
        
@@ -61,7 +63,7 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context

@@ -7,6 +7,7 @@ Find
    This method scans the input array and collects the positions of all values that evaluate to true, up to the specified limit.
 
 .. code-block:: csharp
+
    Indexer Find(bool[] A, int k = int.MaxValue)
    Indexer Find(bool[,] A, int k = int.MaxValue)
 
@@ -23,7 +24,7 @@ returns
    Find up to 3 indices where values are true:
    
    .. code-block:: csharp
-       
+
        bool[] mask = { false, true, false, true, true, true };
    
        // Find first 3 matching indices
@@ -38,6 +39,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       1 3 4 

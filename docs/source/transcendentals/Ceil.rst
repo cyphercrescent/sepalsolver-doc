@@ -7,17 +7,18 @@ Ceil
    This method rounds up to the nearest integer, always moving toward positive infinity regardless of the sign of the input.
    
    .. code-block:: csharp
-   double Ceil(double x)
+
+      double Ceil(double x)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
 
 *Parameters:*
    *x*:   The double-precision floating-point number to ceiling.
@@ -31,6 +32,7 @@ returns
    Ceiling a positive decimal number:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -49,10 +51,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 12: The name 'console' does not exist in the current context
+
    <terminal>
    5
    </terminal>

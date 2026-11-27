@@ -7,21 +7,22 @@ Full
    This function takes a sparse matrix and returns a standard dense matrix where all elements are stored in memory.
    
    .. code-block:: csharp
-   Matrix Full(SparseMatrix A)
-   Matrix Full(SparseColVec A)
-   Matrix Full(SparseRowVec A)
+
+      Matrix Full(SparseMatrix A)
+      Matrix Full(SparseColVec A)
+      Matrix Full(SparseRowVec A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
 
 *Parameters:*
    *A*:   The sparse matrix to be converted to full matrix format. Can be any valid sparse matrix with defined dimensions.
@@ -35,6 +36,7 @@ returns
    Convert a 3x3 sparse matrix to full matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -56,8 +58,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Full matrix:
       
        1   0   0 
@@ -76,6 +78,7 @@ Ouput
    Convert a sparse column vector to full matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -96,8 +99,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Full matrix from sparse vector:
       
          2.5000
@@ -121,33 +124,34 @@ Sparse
    This function takes a standard dense matrix and returns a sparse matrix where only non-zero values are explicitly stored.
    
    .. code-block:: csharp
-   SparseMatrix Sparse(Matrix A)
-   SparseMatrix Sparse(int[] I, int[] J, double[] V)
-   Sparse(int[] I, int[] J, double[] V, int M, int N)
+
+      SparseMatrix Sparse(Matrix A)
+      SparseMatrix Sparse(int[] I, int[] J, double[] V)
+      Sparse(int[] I, int[] J, double[] V, int M, int N)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: Invalid expression term 'int'
-   Line 3: Syntax error; value expected
-   Line 3: Syntax error, ',' expected
-   Line 3: Invalid expression term 'int'
-   Line 3: Syntax error; value expected
-   Line 3: Syntax error, ',' expected
-   Line 3: Invalid expression term 'double'
-   Line 3: Syntax error; value expected
-   Line 3: Syntax error, ',' expected
-   Line 3: Invalid expression term 'int'
-   Line 3: Syntax error, ',' expected
-   Line 3: Invalid expression term 'int'
-   Line 3: Syntax error, ',' expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: Invalid expression term 'int'
+      Line 3: Syntax error; value expected
+      Line 3: Syntax error, ',' expected
+      Line 3: Invalid expression term 'int'
+      Line 3: Syntax error; value expected
+      Line 3: Syntax error, ',' expected
+      Line 3: Invalid expression term 'double'
+      Line 3: Syntax error; value expected
+      Line 3: Syntax error, ',' expected
+      Line 3: Invalid expression term 'int'
+      Line 3: Syntax error, ',' expected
+      Line 3: Invalid expression term 'int'
+      Line 3: Syntax error, ',' expected
 
 *Parameters:*
    *A*:   The dense matrix to be converted to sparse matrix format. Can be any valid matrix with defined dimensions.
@@ -164,6 +168,7 @@ returns
    Convert a 3x3 dense matrix to sparse matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -186,8 +191,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Sparse matrix:
       
        (0,0)            1.0000
@@ -206,6 +211,7 @@ Ouput
    Create a 3x3 sparse matrix from triplet format:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -226,8 +232,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Sparse matrix from triplets:
       
        (0,0)            1.0000
@@ -249,21 +255,22 @@ Eye
    This function generates a square matrix where all diagonal elements are 1.0 and all off-diagonal elements are 0.0.
    
    .. code-block:: csharp
-   Matrix Eye(int N)
-   Matrix Eye(int[] Size)
-   Matrix Eye(int M, int N)
+
+      Matrix Eye(int N)
+      Matrix Eye(int[] Size)
+      Matrix Eye(int M, int N)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
 
 *Parameters:*
    *N*:   The size of the square identity matrix. Must be a positive integer greater than zero.
@@ -277,6 +284,7 @@ returns
    Create a 3x3 identity matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -295,8 +303,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       3x3 Identity matrix:
       
        1   0   0 
@@ -315,6 +323,7 @@ Ouput
    Create a 4x4 identity matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -333,8 +342,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       4x4 Identity matrix:
       
        1   0   0   0 
@@ -359,19 +368,20 @@ Triu
    The main diagonal and all elements above it are preserved from the original matrix.
    
    .. code-block:: csharp
-   Matrix Triu(Matrix A)
-   SparseMatrix Triu(SparseMatrix A)
+
+      Matrix Triu(Matrix A)
+      SparseMatrix Triu(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix from which to extract the upper triangular part. Can be any m×n matrix (not necessarily square).
@@ -385,6 +395,7 @@ returns
    Extract the upper triangular part of a 3×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -410,8 +421,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -441,6 +452,7 @@ Ouput
    Extract the upper triangular part of a rectangular 4×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -467,8 +479,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -506,19 +518,20 @@ Tril
    The main diagonal and all elements below it are preserved from the original matrix.
    
    .. code-block:: csharp
-   Matrix Tril(Matrix A)
-   SparseMatrix Tril(SparseMatrix A)
+
+      Matrix Tril(Matrix A)
+      SparseMatrix Tril(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix from which to extract the lower triangular part. Can be any m×n matrix (not necessarily square).
@@ -532,6 +545,7 @@ returns
    Extract the lower triangular part of a 3×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -557,8 +571,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -588,6 +602,7 @@ Ouput
    Extract the lower triangular part of a rectangular 3×4 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -613,8 +628,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3   4 
@@ -648,19 +663,20 @@ Flipud
    For a matrix A with m rows, the element A[i,j] becomes A[m-1-i,j] in the flipped matrix.
    
    .. code-block:: csharp
-   Matrix Flipud(Matrix A)
-   SparseMatrix Flipud(SparseMatrix A)
+
+      Matrix Flipud(Matrix A)
+      SparseMatrix Flipud(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be flipped vertically. Can be any m×n matrix or column vector.
@@ -674,6 +690,7 @@ returns
    Flip a 3×3 matrix vertically:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -699,8 +716,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -730,6 +747,7 @@ Ouput
    Flip a rectangular 4×2 matrix vertically:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -756,8 +774,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2 
@@ -795,19 +813,20 @@ Flip
    For a matrix A with n columns, the element A[i,j] becomes A[i,n-1-j] in the flipped matrix.
    
    .. code-block:: csharp
-   Matrix Fliplr(Matrix A)
-   SparseMatrix Fliplr(SparseMatrix A)
+
+      Matrix Fliplr(Matrix A)
+      SparseMatrix Fliplr(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be flipped horizontally. Can be any m×n matrix or row vector.
@@ -821,6 +840,7 @@ returns
    Flip a 3×3 matrix horizontally:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -846,8 +866,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -877,6 +897,7 @@ Ouput
    Flip a rectangular 2×4 matrix horizontally:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -901,8 +922,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3   4 
@@ -933,19 +954,20 @@ Trireduce
    The tridiagonal reduction is a key step in computing eigenvalues and eigenvectors of symmetric matrices efficiently.
    
    .. code-block:: csharp
-   (Matrix U, Matrix T, Matrix V) Trireduce(Matrix A)
-   (SparseMatrix U, SparseMatrix T, SparseMatrix V) Trireduce(SparseMatrix A)
+
+      (Matrix U, Matrix T, Matrix V) Trireduce(Matrix A)
+      (SparseMatrix U, SparseMatrix T, SparseMatrix V) Trireduce(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be reduced to tridiagonal form. Must be a symmetric n×n matrix for optimal results.
@@ -963,6 +985,7 @@ returns
    Perform tridiagonal reduction on a 3×3 symmetric matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -992,8 +1015,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original symmetric matrix A:
       
        4   1   2 
@@ -1045,6 +1068,7 @@ Ouput
    Perform tridiagonal reduction on a 4×4 symmetric matrix and verify reconstruction:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1076,10 +1100,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 17: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Original symmetric matrix A:
    2  1  0  1
@@ -1110,19 +1135,20 @@ Bireduce
    The bidiagonal reduction is a key step in computing the Singular Value Decomposition (SVD) of a matrix.
    
    .. code-block:: csharp
-   (Matrix U, Matrix B, Matrix V) Bireduce(Matrix A)
-   (SparseMatrix U, SparseMatrix B, SparseMatrix V) Bireduce(SparseMatrix A)
+
+      (Matrix U, Matrix B, Matrix V) Bireduce(Matrix A)
+      (SparseMatrix U, SparseMatrix B, SparseMatrix V) Bireduce(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be reduced to bidiagonal form. Can be any m×n matrix with m ≥ n for optimal performance.
@@ -1140,6 +1166,7 @@ returns
    Perform bidiagonal reduction on a 3×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1169,8 +1196,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -1222,6 +1249,7 @@ Ouput
    Perform bidiagonal reduction on a rectangular 4×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1253,10 +1281,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 17: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Original matrix A:
    1  2  1
@@ -1299,6 +1328,7 @@ Diag
    All elements of the diagonal are returned, including zeros, making it suitable for dense matrix operations.
 
 .. code-block:: csharp
+
    ColVec Diag(Matrix A, int k = 0)
    Matrix Diag(ColVec A, int k = 0)
    Matrix Diag(double[] A, int k = 0)
@@ -1318,6 +1348,7 @@ returns
    Extract the main diagonal from a 4×4 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1344,8 +1375,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Matrix A:
       
        1   2   3   4 
@@ -1366,6 +1397,7 @@ Ouput
    Extract different diagonals from a rectangular matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1404,8 +1436,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Matrix A:
       
        1   2   3   4   5 
@@ -1453,19 +1485,20 @@ Spdiag
    Only non-zero elements are stored in the resulting sparse column vector, making it memory-efficient for large sparse matrices.
    
    .. code-block:: csharp
-   SparseColVec Spdiag(SparseMatrix A, int k = 0)
-   SparseMatrix Spdiag(ColVec A, int k = 0)
+
+      SparseColVec Spdiag(SparseMatrix A, int k = 0)
+      SparseMatrix Spdiag(ColVec A, int k = 0)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input sparse matrix from which to extract the diagonal. Can be any m×n sparse matrix.
@@ -1481,6 +1514,7 @@ returns
    Extract the main diagonal from a 4×4 sparse matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1508,10 +1542,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 6: 'SparseMatrix' does not contain a constructor that takes 2 arguments
+
    <terminal>
    Sparse matrix A:
    1  0  5  0
@@ -1531,6 +1566,7 @@ Ouput
    Extract different diagonals from a sparse matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1563,10 +1599,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 6: 'SparseMatrix' does not contain a constructor that takes 2 arguments
+
    <terminal>
    Sparse matrix A:
    1  2  3  0  0
@@ -1604,19 +1641,20 @@ Spdiags
    The function places the vectors in Alist along the diagonals specified by klist to form a sparse matrix.
    
    .. code-block:: csharp
-   SparseMatrix Spdiags(List<SparseColVec> Alist, List<int> klist)
-   Spdiags(List<ColVec> Alist, List<int> klist) 
+
+      SparseMatrix Spdiags(List<SparseColVec> Alist, List<int> klist)
+      Spdiags(List<ColVec> Alist, List<int> klist) 
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: Syntax error, ',' expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: Syntax error, ',' expected
 
 *Parameters:*
    *Alist*:   A list of sparse column vectors containing the diagonal elements. Each vector represents the elements    to be placed along the corresponding diagonal specified in klist. The vectors must have compatible    dimensions with the resulting matrix size.
@@ -1632,6 +1670,7 @@ returns
    Create a tridiagonal sparse matrix with main diagonal and adjacent diagonals:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Collections.Generic;
@@ -1658,8 +1697,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Tridiagonal matrix:
       
        (0,0)            2.0000
@@ -1686,6 +1725,7 @@ Ouput
    Create a sparse matrix with multiple super-diagonals:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using System.Collections.Generic;
@@ -1712,8 +1752,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Matrix with super-diagonals:
       
        (0,0)            1.0000
@@ -1748,19 +1788,20 @@ Lu
    The LU decomposition is fundamental for solving linear systems, computing determinants, and matrix inversion.
    
    .. code-block:: csharp
-   (Matrix L, Matrix U, PermIndexer P) Lu(Matrix A)
-   (SparseMatrix L, SparseMatrix U, PermIndexer P) Lu(SparseMatrix A)
+
+      (Matrix L, Matrix U, PermIndexer P) Lu(Matrix A)
+      (SparseMatrix L, SparseMatrix U, PermIndexer P) Lu(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be decomposed. Must be a square n×n matrix for complete LU decomposition.
@@ -1778,6 +1819,7 @@ returns
    Perform LU decomposition on a 3×3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1807,8 +1849,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        2   1   3 
@@ -1829,6 +1871,7 @@ Ouput
       
       Permutation indexer P:
       1,	0,	2
+
    <terminal>
    Original matrix A:
    2  1  3
@@ -1854,6 +1897,7 @@ Ouput
    Perform LU decomposition and verify reconstruction:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1886,10 +1930,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 17: 'PermIndexer' does not contain a definition for 'ApplyToRows' and no accessible extension method 'ApplyToRows' accepting a first argument of type 'PermIndexer' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Original matrix A:
    1   2   3   4
@@ -1919,19 +1964,20 @@ Chol
    with positive diagonal elements. This decomposition is unique and numerically stable for solving linear systems.
    
    .. code-block:: csharp
-   Matrix Chol(Matrix A)
-   SparseMatrix Chol(SparseMatrix A)
+
+      Matrix Chol(Matrix A)
+      SparseMatrix Chol(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   A symmetric positive definite matrix to be decomposed. The matrix must be square, symmetric, and have all    positive eigenvalues. If the matrix is not positive definite, the function may throw an exception or return    an error depending on the overload used.
@@ -1946,6 +1992,7 @@ returns
    Compute the Cholesky decomposition of a 3x3 positive definite matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -1972,8 +2019,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
          4.0000    2.0000    1.0000
@@ -2002,6 +2049,7 @@ Ouput
    Verify the Cholesky decomposition by reconstructing the original matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2030,10 +2078,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 16: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Cholesky factor L:
    3.0000   0.0000   0.0000 
@@ -2054,19 +2103,20 @@ Qr
    fundamental in numerical linear algebra and is used for solving linear least squares problems and eigenvalue computations.
    
    .. code-block:: csharp
-   (Matrix Q, Matrix R) Qr(Matrix A)
-   (SparseMatrix Q, SparseMatrix R) Qr(SparseMatrix A)
+
+      (Matrix Q, Matrix R) Qr(Matrix A)
+      (SparseMatrix Q, SparseMatrix R) Qr(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input matrix to be decomposed. The matrix can be rectangular (m×n) and does not need to be square.    For the decomposition to be meaningful, the matrix should have linearly independent columns, though    the algorithm can handle rank-deficient matrices.
@@ -2081,6 +2131,7 @@ returns
    Compute the QR decomposition of a 3x3 matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2109,8 +2160,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Original matrix A:
       
        1   2   3 
@@ -2149,6 +2200,7 @@ Ouput
    Verify the QR decomposition by reconstructing the original matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2180,8 +2232,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Orthogonal matrix Q:
       
         -0.8944    0.4082    0.1826
@@ -2224,19 +2276,20 @@ Ldl
    linear systems and computing determinants of symmetric matrices without requiring square roots.
    
    .. code-block:: csharp
-   (Matrix L, Matrix D) Ldl(Matrix A)
-   (SparseMatrix L, SparseMatrix D) Ldl(SparseMatrix A)
+
+      (Matrix L, Matrix D) Ldl(Matrix A)
+      (SparseMatrix L, SparseMatrix D) Ldl(SparseMatrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The input symmetric matrix to be decomposed. Must be a square matrix where A[i,j] = A[j,i].   The matrix should be positive definite or positive semidefinite for numerical stability.
@@ -2253,6 +2306,7 @@ returns
    Decompose a simple 3x3 symmetric matrix:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2285,10 +2339,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 24: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Original matrix A:
    4,   2,   1
@@ -2316,6 +2371,7 @@ Ouput
    Use LDL decomposition to solve a linear system Ax = b:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2352,13 +2408,14 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 20: The name 'ForwardSubstitution' does not exist in the current context
       Line 23: The name 'DiagonalSolve' does not exist in the current context
       Line 26: The name 'BackSubstitution' does not exist in the current context
       Line 26: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+
    <terminal>
    Solution x = [1, 1, 1]
    Verification Ax = [13, 10, 7]
@@ -2387,19 +2444,20 @@ Mldivide
    for overdetermined systems. The function is equivalent to MATLAB's backslash operator A\b.
    
    .. code-block:: csharp
-   ColVec Mldivide(Matrix A, ColVec b)
-   Matrix Mldivide(Matrix A, Matrix B)
+
+      ColVec Mldivide(Matrix A, ColVec b)
+      Matrix Mldivide(Matrix A, Matrix B)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *A*:   The coefficient matrix of the linear system. Can be square (n×n) for exact solutions or rectangular (m×n where m>n)   for least-squares solutions. For square systems, A should be non-singular. For overdetermined systems, A should   have full column rank for a unique least-squares solution.
@@ -2415,6 +2473,7 @@ returns
    Solve a square linear system Ax = b:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2445,8 +2504,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Solution x = 
          0.5000
          0.0000
@@ -2473,6 +2532,7 @@ Ouput
    Solve an overdetermined system using least-squares:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2505,8 +2565,8 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Least-squares solution x = 
          0.6538
          1.8077
@@ -2542,19 +2602,20 @@ Mrdivide
    and then transposing the result. The function is equivalent to MATLAB's forward slash operator b/A.
    
    .. code-block:: csharp
-   RowVec Mrdivide(RowVec b, Matrix A)
-   Matrix Mrdivide(Matrix B, Matrix A)
+
+      RowVec Mrdivide(RowVec b, Matrix A)
+      Matrix Mrdivide(Matrix B, Matrix A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
 
 *Parameters:*
    *b*:   The right-hand side row vector of the linear system. Must have the same number of columns as matrix A has rows.   This represents the known values in the equation xA = b.
@@ -2570,6 +2631,7 @@ returns
    Solve a square linear system xA = b:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2601,10 +2663,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 23: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
+
    <terminal>
    Solution x = [2, 3, 1]
    Verification xA = [14, 12, 16]
@@ -2616,6 +2679,7 @@ Ouput
    Solve an underdetermined system using minimum-norm solution:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2649,10 +2713,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 21: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
+
    <terminal>
    Minimum-norm solution x = [1.4, 1.2, 1.0]
    Solution norm ||x|| = 2.140093
@@ -2671,25 +2736,26 @@ ConjGrad
    occurs much faster depending on the condition number of A.
    
    .. code-block:: csharp
-   (ColVec x, int flag, double relres, int iter, ColVec resvec) ConjGrad(Matrix A, ColVec b, double tol = 1e-6, int maxiter = 100)
-   (ColVec x, int flag, double relres, int iter, ColVec resvec) ConjGrad(SparseMatrix A, ColVec b, double tol = 1e-6, int maxiter = 100)
-   (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(Matrix A, ColVec b, int restart = 20, double tol = 1e-6, int maxiter = 100)
-   (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(SparseMatrix A, ColVec b, int restart = 20, double tol = 1e-6, int maxiter = 100)
-   (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(SparseMatrix A, ColVec b, double tol = 1e-6, int maxiter = 100, SparseMatrix M1 = null, SparseMatrix M2 = null, int? rstart = null, ColVec x0 = null)
+
+      (ColVec x, int flag, double relres, int iter, ColVec resvec) ConjGrad(Matrix A, ColVec b, double tol = 1e-6, int maxiter = 100)
+      (ColVec x, int flag, double relres, int iter, ColVec resvec) ConjGrad(SparseMatrix A, ColVec b, double tol = 1e-6, int maxiter = 100)
+      (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(Matrix A, ColVec b, int restart = 20, double tol = 1e-6, int maxiter = 100)
+      (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(SparseMatrix A, ColVec b, int restart = 20, double tol = 1e-6, int maxiter = 100)
+      (ColVec x, int flag, double relres, int iter, ColVec resvec) GenMinRes(SparseMatrix A, ColVec b, double tol = 1e-6, int maxiter = 100, SparseMatrix M1 = null, SparseMatrix M2 = null, int? rstart = null, ColVec x0 = null)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
-   Line 5: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
+      Line 5: ; expected
 
 *Parameters:*
    *A*:   The coefficient matrix of the linear system. Must be symmetric and positive definite for guaranteed convergence.   The matrix should be well-conditioned for optimal performance, as the convergence rate depends on the condition number.
@@ -2711,6 +2777,7 @@ returns
    Solve a symmetric positive definite system using Conjugate Gradient:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2744,8 +2811,8 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Solution x = 
          0.2222
          0.1111
@@ -2772,6 +2839,7 @@ Ouput
    Solve a large sparse system with custom tolerance and analyze convergence:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -2808,10 +2876,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 6: Array creation must have array size or array initializer
+
    <terminal>
    Solution x = [1, 1, 1, 1, 1]
    Convergence flag = 0

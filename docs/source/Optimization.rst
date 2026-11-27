@@ -72,7 +72,7 @@ Advanced Options
 fzero also allows for more advanced usage with additional options:
 
 .. code-block:: C#
-   
+
    var options = SolverSet(Display: true);
 
 
@@ -112,10 +112,12 @@ Root of System of Nonlinear Equation
 ------------------------------------
 
 .. math:: 3x_1 - \cos(x_2 x_3) - \frac{1}{2} = 0
-.. math:: x_1^2 - 81(x_2+0.1)^2 + \sin(x_3) + 1.06 = 0
-.. math:: e^{x_1x_2} + 20x_3 + \frac{10\pi-3}{3} = 0
-.. math:: x_0 = [0.1, 0.1, -0.1]^T
 
+.. math:: x_1^2 - 81(x_2+0.1)^2 + \sin(x_3) + 1.06 = 0
+
+.. math:: e^{x_1x_2} + 20x_3 + \frac{10\pi-3}{3} = 0
+
+.. math:: x_0 = [0.1, 0.1, -0.1]^T
 
 .. code-block:: C#
 
@@ -166,6 +168,7 @@ Applications of Linear Programming with Sepal Solver
 Below are some examples of linear programming problems solved using SepalSolver Linear Programming tool.
 
 Starting with just inequality conditions
+
    .. code-block:: C#
 
       // import libraries
@@ -196,8 +199,9 @@ Starting with just inequality conditions
          1.3333
 
 We can add the equality conditions
+
    .. code-block:: C#
-      
+
       double[,] Aeq = new double[,] { { 1, 1.0 / 4 } };
       double[] beq = [1.0 / 2];
       result = Linprog(f, A, b, Aeq, beq);
@@ -215,8 +219,9 @@ We can add the equality conditions
 
 
 We can add lower and upper bound for the variables
+
    .. code-block:: C#
-      
+
       double[] Lb = [-1, -0.5], Ub = [1.5, 1.25];
       result = Linprog(f, A, b, Aeq, beq, Lb, Ub);
       Console.WriteLine(result);
@@ -284,9 +289,10 @@ Applications of Least Squares Fitting with Sepal Solver
 
 Example 1
 We are to fit the model: :math:`y = a e^{bx}` to the data:
-   .. math:: x = [0.9, 1.5, 13.8, 19.8, 24.1, 28.2, 35.2, 60.3, 74.6, 81.3]
-   .. math:: y = [455.2, 428.6, 124.1, 67.3, 43.2, 28.1, 13.1, -0.4, -1.3, -1.5]
 
+   .. math:: x = [0.9, 1.5, 13.8, 19.8, 24.1, 28.2, 35.2, 60.3, 74.6, 81.3]
+
+   .. math:: y = [455.2, 428.6, 124.1, 67.3, 43.2, 28.1, 13.1, -0.4, -1.3, -1.5]
 
    .. code-block:: C#
 

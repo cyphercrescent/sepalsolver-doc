@@ -7,6 +7,7 @@ Num2Str
    This method transforms the numeric input into a human-readable string format, suitable for display or formatting purposes.
 
 .. code-block:: csharp
+
    string Num2Str(double num)
    string Num2Str(int num)
    string Num2Str(Complex num)
@@ -23,6 +24,7 @@ returns
    Convert a double value to a string:
    
    .. code-block:: csharp
+
        double pi = 3.14159;
        string result = Num2Str(pi);
    
@@ -33,6 +35,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       Pi as string:    3.1416

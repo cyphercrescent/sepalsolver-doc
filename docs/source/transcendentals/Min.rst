@@ -7,39 +7,40 @@ Min
    This method compares two integer values and returns the one with the lesser value.
    
    .. code-block:: csharp
-   int Min(int A, int B)
-   double Min(double A, double B)
-   Complex Min(Complex A, Complex B)
-   Matrix Min(Matrix A, Matrix B)
-   Matrix Min(Matrix A, double b)
-   Matrix Min(double b, Matrix A)
-   ColVec Min(ColVec A, ColVec B)
-   ColVec Min(ColVec A, double b)
-   ColVec Min(double b, ColVec A)
-   RowVec Min(RowVec A, RowVec B)
-   RowVec Min(RowVec A, double b)
-   RowVec Min(double b, RowVec A)
+
+      int Min(int A, int B)
+      double Min(double A, double B)
+      Complex Min(Complex A, Complex B)
+      Matrix Min(Matrix A, Matrix B)
+      Matrix Min(Matrix A, double b)
+      Matrix Min(double b, Matrix A)
+      ColVec Min(ColVec A, ColVec B)
+      ColVec Min(ColVec A, double b)
+      ColVec Min(double b, ColVec A)
+      RowVec Min(RowVec A, RowVec B)
+      RowVec Min(RowVec A, double b)
+      RowVec Min(double b, RowVec A)
    
    
 
 Ouput
 
    
-   .. terminal::
-   
-   ❌ Syntax Error in Documentation:
-   Line 1: ; expected
-   Line 2: ; expected
-   Line 3: ; expected
-   Line 4: ; expected
-   Line 5: ; expected
-   Line 6: ; expected
-   Line 7: ; expected
-   Line 8: ; expected
-   Line 9: ; expected
-   Line 10: ; expected
-   Line 11: ; expected
-   Line 12: ; expected
+   .. code-block:: text
+
+      ❌ Syntax Error in Documentation:
+      Line 1: ; expected
+      Line 2: ; expected
+      Line 3: ; expected
+      Line 4: ; expected
+      Line 5: ; expected
+      Line 6: ; expected
+      Line 7: ; expected
+      Line 8: ; expected
+      Line 9: ; expected
+      Line 10: ; expected
+      Line 11: ; expected
+      Line 12: ; expected
 
 *Parameters:*
    *A*:   The first integer to compare.
@@ -54,6 +55,7 @@ returns
    Find the minimum of two positive integers:
    
    .. code-block:: csharp
+
        // import libraries
        using System;
        using static SepalSolver.Math;
@@ -73,10 +75,11 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       ❌ Syntax Error in Documentation:
       Line 13: The name 'console' does not exist in the current context
+
    <terminal>
    15
    </terminal>

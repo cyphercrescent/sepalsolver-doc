@@ -7,6 +7,7 @@ Pow
    This method computes the result of raising x to the power n, returning x^n.
 
 .. code-block:: csharp
+
    Pow(double x, double n)
    Pow(Complex x, double n)
    Pow(double x, Complex n)
@@ -25,6 +26,7 @@ returns
    Compute 2 raised to the power 3:
    
    .. code-block:: csharp
+
        // Raise 2 to the power of 3
        double result = Pow(2.0, 3.0);
        Console.WriteLine($"2³ = {result}");
@@ -34,6 +36,6 @@ returns
 Ouput
 
    
-   .. terminal::
-   
+   .. code-block:: text
+
       2³ = 8
