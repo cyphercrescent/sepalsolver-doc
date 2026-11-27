@@ -6,7 +6,6 @@ Integral
    Computes the definite integral of a function using adaptive Gauss-LegendreP quadrature.
 
 .. code-block:: csharp
-
    double Integral(Func<double, double> fun, double x_1, double x_2, double eps = 1e-6)
 
 *Parameters:*
@@ -26,12 +25,11 @@ Remark:
    Integrate the function f(x) = x^2, which can be expressed as:
    
    .. math::
-
+   
       \int_{x_1}^{x_2} x^2 \, dx
    
    
    .. code-block:: csharp
-
        // Define the function to integrate
        Func<double, double> f = (x) => x * x;
        // Set the lower bound of x
@@ -48,10 +46,9 @@ Remark:
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ∫₀² x² dx ≈ 0.333333
-
 <exception cref="System.ArgumentNullException">
 Thrown when the fun is null.
 </exception>

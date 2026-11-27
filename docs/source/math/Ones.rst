@@ -7,7 +7,6 @@ Ones
    This method creates a matrix of M rows and N columns, where every element is initialized to 1.0.
 
 .. code-block:: csharp
-
    double[] Ones(int M)
    double[,] Ones(int M, int N)
    double[,] Ones(int[] S) 
@@ -26,7 +25,6 @@ returns
    Create a 2x3 matrix of ones:
    
    .. code-block:: csharp
-
        //Generate Matrix 2 by 3 with all the element has 1.0
        Matrix ones = Ones(2, 3);
    
@@ -39,8 +37,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
        1   1   1 
        1   1   1 
       

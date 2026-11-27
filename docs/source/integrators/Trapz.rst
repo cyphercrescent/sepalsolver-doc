@@ -9,7 +9,6 @@ Trapz
    the composite trapezoidal rule over the provided coordinates.
 
 .. code-block:: csharp
-
    double Trapz(Func<double, double> fun, double x_1, double x_2, double eps = 1e-6)
    double Trapz(ColVec X, ColVec Y)
 
@@ -30,7 +29,6 @@ returns
    Integrate a continuous polynomial function x² from 0 to 2:
    
    .. code-block:: csharp
-
         // Define function and limits
         Func<double, double> polynomial = x => x * x;
         double lowerLimit = 0.0;
@@ -45,8 +43,8 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ∫₀² x² dx = 2.666667
 
 .. admonition:: Example 
@@ -54,7 +52,6 @@ Ouput
    Integrate discrete samples of a quadratic function:
    
    .. code-block:: csharp
-
         // Discrete data points over [0, 2]
         ColVec xValues = new([ 0.0, 0.5, 1.0, 1.5, 2.0 ]);
         ColVec yValues = new([ 0.0, 0.25, 1.0, 2.25, 4.0 ]);
@@ -68,6 +65,6 @@ Ouput
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ∫₀² x² dx ≈ 2.750000

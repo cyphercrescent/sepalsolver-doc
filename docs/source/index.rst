@@ -25,12 +25,10 @@ Contents
 --------
 
 .. toctree::
-   :maxdepth: 2
 
-   math/index
-   polynomials/index
-   integrators/index
-   transcendentals/index
+   math/index.rst
+   polynomials/index.rst
+   integrators/index.rst
    
 
 

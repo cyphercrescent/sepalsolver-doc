@@ -7,7 +7,6 @@ Abs
    This method returns the absolute value of the given input, which is the non-negative value of the input without regard to its sign.
 
 .. code-block:: csharp
-
    int Abs(int x)
    double Abs(double x)
    double Abs(Complex x)
@@ -29,7 +28,6 @@ returns
 
    
    .. code-block:: csharp
-
     // 1. Scalar &amp; Complex
     double val = -12.34;
     Console.WriteLine($"Abs(val) = {Abs(val)}");
@@ -56,7 +54,7 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 12: The call is ambiguous between the following methods or properties: 'SepalSolver.Matrix.Matrix(System.Collections.Generic.List<double[]>)' and 'SepalSolver.Matrix.Matrix(System.ReadOnlySpan<double[]>)'

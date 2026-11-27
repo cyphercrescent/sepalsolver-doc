@@ -7,7 +7,6 @@ Logspace
    This method creates a one-dimensional array with N values spaced evenly on a logarithmic scale, ranging from <c>10^a</c> to <c>10^b</c>, inclusive.
 
 .. code-block:: csharp
-
    double[] Logspace(double a, double b, int N = 100)
 
 *Parameters:*
@@ -24,7 +23,6 @@ returns
    Generate 5 values from 10⁰ to 10²:
    
    .. code-block:: csharp
-
        // Generate logarithmically space between 1 and 100 inclusive
        RowVec freqs = Logspace(0, 2, 5);
    
@@ -36,7 +34,8 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
          1.0000    3.1623   10.0000   31.6228  100.0000
       

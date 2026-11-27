@@ -7,7 +7,6 @@ Zeros
    This method creates a vector of M rows or matrix of M rows and N columns, where every element is initialized to zero.
 
 .. code-block:: csharp
-
    double[] Zeros(int N)
    double[,] Zeros(int M, int N)
    double[,] Zeros(int[] S)
@@ -26,7 +25,6 @@ returns
    Create a 3x4 matrix of zeros:
    
    .. code-block:: csharp
-
        // Generate 4 by 3 matrix 
        Matrix zeros = Zeros(3, 4);
    
@@ -38,8 +36,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
        0   0   0   0 
        0   0   0   0 
        0   0   0   0 

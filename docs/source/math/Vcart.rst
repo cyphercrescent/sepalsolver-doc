@@ -7,7 +7,6 @@ Vcart
    concatenate a scalar value to a vector or matrix to a matrix and other combination returning a new vector or matrix with an additional leading element. 
 
 .. code-block:: csharp
-
    ColVec Vcart(double a, ColVec B)
    ColVec Vcart(ColVec A, double b)
    ColVec Vcart(ColVec A, ColVec B)
@@ -28,7 +27,6 @@ returns
    Prepend a scalar to a column vector:
    
    .. code-block:: csharp
-
        // Create a vector
        ColVec B = new double[] { 2.0, 3.0, 4.0 };
        
@@ -43,8 +41,8 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context
 
@@ -53,7 +51,7 @@ Ouput
    Vertically concatenate two 2x2 matrices:
    
    .. code-block:: csharp
-
+        
        // Create 2 by 2 matrix
        Matrix A = new Matrix(new double[,] {
            { 1, 2 },
@@ -76,7 +74,7 @@ Ouput
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 17: The name 'console' does not exist in the current context

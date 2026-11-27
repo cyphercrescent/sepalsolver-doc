@@ -7,7 +7,6 @@ Meshfun
    This method maps a user-defined function across every element in the input array or matrix and produces a transformed array or matrix of the same size.
 
 .. code-block:: csharp
-
    Matrix Meshfun(Func<double, double, double> fun, ColVec X, RowVec Y)
    Matrix Meshfun(Func<double, double, double> fun, RowVec X, ColVec Y)
    Matrix Meshfun(Func<double, double, double> fun, double[] X, double[] Y)
@@ -26,7 +25,6 @@ returns
    Create a mesh grid and apply a function to it:
    
    .. code-block:: csharp
-
        // Create column and row vectors
        ColVec x = new([1.0, 2.0, 3.0]);
        RowVec y = new([4.0, 5.0, 6.0]);
@@ -42,8 +40,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
        4   5   6 
        8  10  12 
       12  15  18 
@@ -54,7 +53,6 @@ Ouput
    Apply the square root function to a column vector:
    
    .. code-block:: csharp
-
        // Create column vector
        double[] X = [ 1.0, 9.0, 16 64.0];
        double[] Y = [4.0, 5.0, 6.0];
@@ -70,7 +68,7 @@ Ouput
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected

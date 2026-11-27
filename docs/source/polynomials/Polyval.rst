@@ -5,11 +5,8 @@ Polyval
 
    Evaluates a polynomial at a specific value x.
    Mathematically, for a polynomial:
-
    .. math::
-
-      P(x) = a_N x^N + a_{N-1} x^{N-1} + ... + a_1 x + a_0
-
+   P(x) = a_N x^N + a_{N-1} x^{N-1} + ... + a_1 x + a_0
    This method computes the value P(v) where v is the input value.
 
 *Parameters:*
@@ -23,15 +20,10 @@ returns
 .. admonition:: Example 
 
    .. math::
-
-      P(x) = 3x^2 + 2x + 1, ~ x = 2
-      Evaluation: 3(2)^2 + 2(2) + 1 = 12 + 4 + 1 = 17
+   P(x) = 3x^2 + 2x + 1, ~ x = 2
+   Evaluation: 3(2)^2 + 2(2) + 1 = 12 + 4 + 1 = 17
    
    .. code-block:: csharp
-
-       // import libraries
-       using System;
-       using static SepalSolver.Math;
    
        // Example of evaluating a polynomial
        double[] coefficients = [3, 2, 1];
@@ -46,10 +38,6 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       Result at x=2: 17
-
-   <terminal>
-   Result at x=2: 17
-   </terminal>

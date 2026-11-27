@@ -8,7 +8,6 @@ Ifft
    This operation is the inverse of the FFT and reconstructs the original signal from its frequency representation.
 
 .. code-block:: csharp
-
    Complex[] Ifft(double[] X, int n = 1)
 
 *Parameters:*
@@ -25,7 +24,6 @@ returns
    Compute the IFFT to reconstruct a time domain signal from frequency coefficients:
    
    .. code-block:: csharp
-
        // import libraries
        using System;
        using System.Numerics;
@@ -48,11 +46,10 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
-
    <terminal>
    Sample 0: 1.000000 + 0.000000i
    Sample 1: 1.000000 + 0.000000i
@@ -65,7 +62,6 @@ Ouput
    Compute the IFFT with custom normalization to reconstruct a scaled signal:
    
    .. code-block:: csharp
-
        // import libraries
        using System;
        using System.Numerics;
@@ -88,11 +84,10 @@ Ouput
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
-
    <terminal>
    Time sample 0: 0.500000 + 0.000000i
    Time sample 1: 0.500000 + 0.000000i

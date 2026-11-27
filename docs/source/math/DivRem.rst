@@ -7,7 +7,6 @@ DivRem
    This method performs an integer division of a dividend, a by a divisor, b and returns both the quotient and remainder as a tuple.
 
 .. code-block:: csharp
-
    (int, int) DivRem(int a, int b)
 
 *Parameters:*
@@ -23,7 +22,7 @@ returns
    Divide 17 by 5 and get both the quotient and remainder:
    
    .. code-block:: csharp
-
+   
        // Perform division
        (int q, int r) = DivRem(17, 5);
    
@@ -34,6 +33,6 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       Quotient: 3, Remainder: 2

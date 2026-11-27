@@ -7,7 +7,6 @@ Arrayfun
    This method maps a user-defined function across every element in the input array or matrix and produces a transformed array or matrix of the same size.
 
 .. code-block:: csharp
-
    ColVec Arrayfun(Func<double, double> fun, ColVec X)
    ColVec Arrayfun(Func<double, double, double> fun, ColVec X, ColVec Y)
    RowVec Arrayfun(Func<double, double> fun, RowVec X)
@@ -29,7 +28,6 @@ returns
    Apply the square root function to a column vector:
    
    .. code-block:: csharp
-
        // Create column vector
        ColVec vec = new double[] { 1.0, 9.0, 16 64.0 };
    
@@ -45,7 +43,7 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected

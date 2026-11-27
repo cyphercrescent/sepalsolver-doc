@@ -7,7 +7,6 @@ ReadColVec
    This method parses multiple lines of input from the specified file, with each line representing a single value in the column vector.
 
 .. code-block:: csharp
-
    ColVec ReadColVec(string filename)
 
 *Parameters:*
@@ -22,7 +21,6 @@ returns
    Read a column vector from a file named "colvector_dat.txt":
    
    .. code-block:: csharp
-
        // import libraries 
        using System;
        using static SepalSolver.Math;
@@ -40,8 +38,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
          0.8235
          0.6948
          0.3171

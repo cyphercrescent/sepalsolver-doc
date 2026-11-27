@@ -7,7 +7,6 @@ Meshgrid
    This method creates two 2D arrays representing all pairs of x and y coordinates from the input vectors, which is often used for evaluating functions over a grid.
 
 .. code-block:: csharp
-
    (Matrix X, Matrix Y) Meshgrid(ColVec x, ColVec y)
    (Matrix X, Matrix Y) Meshgrid(ColVec x)
 
@@ -26,7 +25,7 @@ returns
    Generate a 2D grid from x = [1, 2, 3] and y = [10, 20]
    
    .. code-block:: csharp
-
+   
        // Define input vectors
        ColVec x =new double[]{ 1, 2, 3 };
        ColVec y = new double[] { 10, 20 };
@@ -47,7 +46,7 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
       Line 7: Argument 2: cannot convert from 'SepalSolver.ColVec' to 'SepalSolver.RowVec'

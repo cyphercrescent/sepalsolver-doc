@@ -5,28 +5,24 @@ Deconv
 
    Performs polynomial deconvolution (division) of two polynomials and returns the quotient and remainder.
    Mathematically, this can be represented as:
-
    .. math::
-
-      P(x) = D(x) \times Q(x) + R(x)
-
+   P(x) = D(x) \times Q(x) + R(x)
    where P(x) is the dividend polynomial, D(x) is the divisor polynomial, Q(x) is the quotient polynomial, and R(x) is the remainder polynomial.
    
    .. code-block:: csharp
-
-      (double[] Quotient, double[] Remainder) Deconv(double[] Polynomial, double[] Divisor)
-      (Complex[] Quotient, Complex[] Remainder) Deconv(Complex[] Polynomial, Complex[] Divisor)
+   (double[] Quotient, double[] Remainder) Deconv(double[] Polynomial, double[] Divisor)
+   (Complex[] Quotient, Complex[] Remainder) Deconv(Complex[] Polynomial, Complex[] Divisor)
    
    
 
 Ouput
 
    
-   .. code-block:: text
-
-      ❌ Syntax Error in Documentation:
-      Line 1: ; expected
-      Line 2: ; expected
+   .. terminal::
+   
+   ❌ Syntax Error in Documentation:
+   Line 1: ; expected
+   Line 2: ; expected
 
 *Parameters:*
    *Polynomial*:   The coefficients of the dividend polynomial (numerator).
@@ -41,17 +37,11 @@ returns
 .. admonition:: Example 
 
    .. math::
-
-      P(x) = x^5 + 2x^4 + 3x^3 + 4x^2 + 5x + 6,~ D(x) = x^2 + 2x + 3
-
+   P(x) = x^5 + 2x^4 + 3x^3 + 4x^2 + 5x + 6,~ D(x) = x^2 + 2x + 3
    In this example, we perform polynomial deconvolution on two polynomials.
    The dividend polynomial is represented by the coefficients { 1, 2, 3, 4, 5, 6 } and the divisor polynomial by { 1, 2, 3 }.
    
    .. code-block:: csharp
-
-       // import libraries
-       using System;
-       using SepalSolver.Math;
    
        // Example of performing polynomial deconvolution
        double[] Polynomial = [1, 2, 3, 4, 5, 6];
@@ -66,11 +56,10 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
-      ❌ Syntax Error in Documentation:
-      Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
-
+   .. terminal::
+   
+      Quotient: 1, 0, 0, 4
+      Remainder: 0, 0, 0, 0, -3, -6
    <terminal>
    Quotient: 1, 0, 0, 4
    Remainder: 0, 0, 0, 0, -3, -6
@@ -83,19 +72,14 @@ Ouput
 .. admonition:: Example 
 
    .. math::
-
-      \begin{array}{rcl}
-      P(x) &=& (7+3i)x^3 + (9+10i)x^2 + (10+4i)x + (2+7i) \\
-      D(x) &=& (3+2i)x^2 + (4+2i)x + (3+i)
-      \end{array}
+   \begin{array}{rcl}
+   P(x) &=& (7+3i)x^3 + (9+10i)x^2 + (10+4i)x + (2+7i) \\
+   D(x) &=& (3+2i)x^2 + (4+2i)x + (3+i)
+   \end{array}
    
    In this example, we perform polynomial deconvolution on two polynomials with complex coefficients.
    
    .. code-block:: csharp
-
-       // import libraries
-       using System;
-       using SepalSolver.Math;
    
        // Example of performing polynomial deconvolution
        Complex[] P = [new(7,3), new(9,10), new(10,4), new(2,7)], 
@@ -111,15 +95,8 @@ Ouput
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       ❌ Syntax Error in Documentation:
-      Line 7: Bad array declarator: To declare a managed array the rank specifier precedes the variable's identifier. To declare a fixed size buffer field, use the fixed keyword before the field type.
-      Line 7: ; expected
-
-   <terminal>
-   Q = 
-   2.0769 - 0.3846i ,  1.1183 + 1.7160i
-   R =
-   0.0000 + 0.0000i ,  0.0000 + 0.0000i ,  2.3432 - 6.0237i ,  0.3609 + 0.7337i
-   </terminal>
+      Line 4: Bad array declarator: To declare a managed array the rank specifier precedes the variable's identifier. To declare a fixed size buffer field, use the fixed keyword before the field type.
+      Line 4: ; expected

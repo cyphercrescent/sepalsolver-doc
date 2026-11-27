@@ -7,7 +7,6 @@ Repelem
    This method expands the input matrix by repeating each element M times row-wise (vertically) and N times column-wise (horizontally), returning the result as a new Matrix with repetitive elements.
 
 .. code-block:: csharp
-
    Matrix Repelem(Matrix A, int M, int N)
 
 *Parameters:*
@@ -24,7 +23,7 @@ returns
    Create a 4x6 matrix by replicating a 2x2 matrix:
    
    .. code-block:: csharp
-
+       
        // Create a 2 by 2 matrix
        Matrix A  = new double[,]{{1, 2},{3,4}};
    
@@ -39,8 +38,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
        1   1   1   2   2   2 
        1   1   1   2   2   2 
        3   3   3   4   4   4 

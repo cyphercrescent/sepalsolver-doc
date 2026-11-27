@@ -7,7 +7,6 @@ Any
    This method checks each element in the input array and returns true if at least one value is true; otherwise, false.
 
 .. code-block:: csharp
-
    bool Any(bool[] A)
    bool Any(bool[,] A)
 
@@ -23,7 +22,7 @@ returns
    Check if any value in an array or matrix is true
    
    .. code-block:: csharp
-
+         
        bool[] flags = { false, false, true };
    
        // Evaluate
@@ -36,6 +35,6 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
       True

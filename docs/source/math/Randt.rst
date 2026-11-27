@@ -7,7 +7,6 @@ Randt
    This method creates an M x N matrix where each element is independently sampled from a triangular distribution defined by minimum bound value, mode of distribution likely, and maximum bound value.
 
 .. code-block:: csharp
-
    double[] Randt(int N, double min = 0.0, double likely = 0.5, double max = 1.0)
    double[,] Randt(int M, int N, double min = 0.0, double likely = 0.5, double max = 1.0)
    double[,] Randt(int[] Size, double min = 0.0, double likely = 0.5, double max = 1.0) => RandTri(Size[0], Size[1], min, likely, max)
@@ -28,7 +27,6 @@ returns
    Create a 2x3 matrix sampled from a triangular distribution between 10 and 20 with a peak at 15:
    
    .. code-block:: csharp
-
        Matrix triMatrix = Randt(2, 3, 10, 15, 20);
    
        // Display result// Display result
@@ -39,10 +37,11 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
-        15.3091   12.9680   15.1867
-        17.1352   10.8322   18.3606
+   .. terminal::
+   
+      
+        15.7321   16.2879   14.9264
+        12.8463   16.2992   14.5809
       
    <terminal>
    13.2676   15.2280   17.8264

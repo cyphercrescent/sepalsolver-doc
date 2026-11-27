@@ -7,7 +7,6 @@ Linspace
    This method produces a one-dimensional array of N evenly spaced values from a to b, inclusive. If N is 1, the array contains just a.
 
 .. code-block:: csharp
-
    double[] Linspace(double a, double b, int N = 100)
 
 *Parameters:*
@@ -24,7 +23,6 @@ returns
    Generate 10 points from -1 to 1:
    
    .. code-block:: csharp
-
        //Generate point from -1 to 1
        RowVec line = Linspace(-1.0, 1.0, 10);
    
@@ -36,8 +34,9 @@ returns
 Ouput
 
    
-   .. code-block:: text
-
+   .. terminal::
+   
+      
         -1.0000   -0.7778   -0.5556   -0.3333   -0.1111    0.1111    0.3333    0.5556    0.7778    1.0000
       
    <terminal>
