@@ -29,14 +29,14 @@ returns
    Integrate a continuous polynomial function x² from 0 to 2:
    
    .. code-block:: csharp
-    // Define function and limits
-    Func<double, double> polynomial = x =>; x * x;
-    double lowerLimit = 0.0;
-    double upperLimit = 2.0;
+        // Define function and limits
+        Func<double, double> polynomial = x => x * x;
+        double lowerLimit = 0.0;
+        double upperLimit = 2.0;
     
-    // Compute integral
-    double result = Trapz(polynomial, lowerLimit, upperLimit);
-    Console.WriteLine($"∫₀² x² dx = {result:F6}");
+        // Compute integral
+        double result = Trapz(polynomial, lowerLimit, upperLimit);
+        Console.WriteLine($"∫₀² x² dx = {result:F6}");
    
    
 
@@ -45,24 +45,20 @@ Ouput
    
    .. terminal::
    
-      ❌ Syntax Error in Documentation:
-      Line 2: Invalid expression term ';'
-   <terminal>
-   ∫₀² x² dx = 2.666667
-   </terminal>
+      ∫₀² x² dx = 2.666667
 
 .. admonition:: Example 
 
    Integrate discrete samples of a quadratic function:
    
    .. code-block:: csharp
-    // Discrete data points over [0, 2]
-    ColVec xValues = new([ 0.0, 0.5, 1.0, 1.5, 2.0 ]);
-    ColVec yValues = new([ 0.0, 0.25, 1.0, 2.25, 4.0 ]);
+        // Discrete data points over [0, 2]
+        ColVec xValues = new([ 0.0, 0.5, 1.0, 1.5, 2.0 ]);
+        ColVec yValues = new([ 0.0, 0.25, 1.0, 2.25, 4.0 ]);
     
-    // Compute composite trapezoidal approximation
-    double result = Trapz(xValues, yValues);
-    Console.WriteLine($"∫₀² x² dx ≈ {result:F6}");
+        // Compute composite trapezoidal approximation
+        double result = Trapz(xValues, yValues);
+        Console.WriteLine($"∫₀² x² dx ≈ {result:F6}");
    
    
 

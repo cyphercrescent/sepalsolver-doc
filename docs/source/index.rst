@@ -26,15 +26,10 @@ Contents
 
 .. toctree::
 
-   Linear_Algebra
-   Optimization
-   Special_Function
-   Polynomial_Computation
-   Numerical_Integration
-   Ordinary_Differential_Equation
-   Numerical_Laplace_Transform_and_Inversion
-   Advanced_Engineering_Applications
-   api
+   Math\index.rst
+   Polynomials\index.rst
+   Integrators\index.rst
+   
 
 
 CCL Math hosts its documentation on Read the Docs.
