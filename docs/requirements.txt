@@ -1,7 +1,5 @@
-sphinx==7.1.2
-sphinx-rtd-theme==1.3.0rc1
-sphinx-tabs==3.4.7
-sphinx-copybutton
-sphinxcontrib-mermaid
-sphinx-design
-sphinxcontrib-youtube
+sphinx>=7.4,<8.2
+sphinx-rtd-theme>=2.0,<4
+sphinx-tabs>=3.4.5
+sphinx-copybutton>=0.5.2
+sphinx-design>=0.6.0
