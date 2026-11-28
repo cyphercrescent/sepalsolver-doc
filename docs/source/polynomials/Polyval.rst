@@ -1,37 +1,36 @@
-
-
 Polyval
 =======
 
-   Evaluates a polynomial at a specific value x.
-   Mathematically, for a polynomial:
-   .. math::
-   P(x) = a_N x^N + a_{N-1} x^{N-1} + ... + a_1 x + a_0
-   This method computes the value P(v) where v is the input value.
+Evaluates a polynomial at a specific value x.
+Mathematically, for a polynomial:
+.. math::
+P(x) = a_N x^N + a_{N-1} x^{N-1} + ... + a_1 x + a_0
+This method computes the value P(v) where v is the input value.
 
-*Parameters:*
-   *coefficients*:   An array containing the coefficients of the polynomial, starting with the highest degree term.
-   *x*:   The value at which to evaluate the polynomial.
+**Parameters:**
 
-returns
+* ``coefficients``: An array containing the coefficients of the polynomial, starting with the highest degree term.
+* ``x``: The value at which to evaluate the polynomial.
 
-   A double representing the result of the polynomial evaluation.
+**Returns:**
 
-.. admonition:: Example 
+A double representing the result of the polynomial evaluation.
 
-   .. math::
-   P(x) = 3x^2 + 2x + 1, ~ x = 2
+.. admonition:: Example
+
+      .. math::
+          P(x) = 3x^2 + 2x + 1, ~ x = 2
    Evaluation: 3(2)^2 + 2(2) + 1 = 12 + 4 + 1 = 17
    
    .. code-block:: csharp
    
-       // Example of evaluating a polynomial
-       double[] coefficients = [3, 2, 1];
-       double x = 2;
-       double result = Polyval(coefficients, x);
-   
-       // Print the result
-       Console.WriteLine($"Result at x={x}: {result}");
+      // Example of evaluating a polynomial
+      double[] coefficients = [3, 2, 1];
+      double x = 2;
+      double result = Polyval(coefficients, x);
+      
+      // Print the result
+      Console.WriteLine($"Result at x={x}: {result}");
    
    
 
@@ -41,3 +40,4 @@ Ouput
    .. terminal::
    
       Result at x=2: 17
+   

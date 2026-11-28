@@ -29,13 +29,12 @@ API
    :toctree: generated/
    :nosignatures:
 
-   .. Add core classes and functions for Integrators here
-
    Trapz
    Integral
    Integral2
    Integral3
    Integral4
+
 See Also
 --------
 

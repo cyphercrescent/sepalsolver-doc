@@ -25,14 +25,12 @@ API
 
 .. toctree::
 
-   .. Add core classes and functions for Math here
-
    Hist
    Meshgrid
+   Write
    ReadMatrix
    ReadRowVec
    ReadColVec
-   WriteMatrix
    All
    Any
    Find
@@ -59,10 +57,10 @@ API
    Hcart
    Vcart
    Pow
-   Div
    Diff
    Fft
    Ifft
+
 
 
 See Also

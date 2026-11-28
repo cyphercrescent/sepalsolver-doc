@@ -29,8 +29,6 @@ API
    :toctree: generated/
    :nosignatures:
 
-   .. Add core classes and functions for Polynomials here
-
    Polyfit
    Polyadd
    Polysub
@@ -40,6 +38,7 @@ API
    Roots
    Deconv
    Conv
+
 See Also
 --------
 

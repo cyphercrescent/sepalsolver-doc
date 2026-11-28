@@ -26,9 +26,9 @@ Contents
 
 .. toctree::
 
-   math/index.rst
-   polynomials/index.rst
-   integrators/index.rst
+   math/index
+   polynomials/index
+   integrators/index
    
 
 
