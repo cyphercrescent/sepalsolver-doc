@@ -25,7 +25,7 @@ extensions = [
 ]
 
 autosectionlabel_prefix_document = True
-autosummary_generate = False
+autosummary_generate = True
 
 intersphinx_mapping = {
     'python': ('https://docs.python.org/3/', None),
