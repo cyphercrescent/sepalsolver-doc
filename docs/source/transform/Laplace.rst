@@ -52,7 +52,7 @@ Returns the numerical approximation of the integral :math:`\int_0^{\infty} f(t)e
       Console.WriteLine($"f(t) = e^(-2t)");
       Console.WriteLine($"L{{f(t)}}({s}) = {result:F8}");
       Console.WriteLine($"Analytical: 1/({s}+2) = {analytical:F8}");
-      Console.WriteLine($"Error: {Math.Abs(result - analytical):E2}");
+      Console.WriteLine($"Error: {Abs(result - analytical):E2}");
    
    
 
@@ -61,8 +61,10 @@ Ouput
    
    .. code-block::
    
-      ❌ Syntax Error in Documentation:
-      Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
+      f(t) = e^(-2t)
+      L{f(t)}(3) = 0.20000000
+      Analytical: 1/(3+2) = 0.20000000
+      Error: 5.16E-015
    
 .. admonition:: Example
 
@@ -79,13 +81,13 @@ Ouput
       double result = Laplace(f, s, eps);
       
       // Compare with analytical result
-      double analytical = 2.0 / Math.Pow(s + 1.0, 3);
+      double analytical = 2.0 / Pow(s + 1.0, 3);
       
       // Output the results
       Console.WriteLine($"f(t) = t²e^(-t)");
       Console.WriteLine($"L{{f(t)}}({s}) = {result:F6}");
       Console.WriteLine($"Analytical: 2/(s+1)³ = {analytical:F6}");
-      Console.WriteLine($"Error: {Math.Abs(result - analytical):E2}");
+      Console.WriteLine($"Error: {Abs(result - analytical):E2}");
    
    
 
@@ -94,7 +96,8 @@ Ouput
    
    .. code-block::
    
-      ❌ Syntax Error in Documentation:
-      Line 11: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
-      Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
+      f(t) = t²e^(-t)
+      L{f(t)}(2) = 0.074074
+      Analytical: 2/(s+1)³ = 0.074074
+      Error: 6.11E-016
    
