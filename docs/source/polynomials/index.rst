@@ -13,11 +13,6 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation
    Polyfit
    Polyadd
    Polysub
@@ -27,3 +22,8 @@ See Also
    Roots
    Deconv
    Conv
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation

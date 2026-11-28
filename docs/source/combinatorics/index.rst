@@ -13,10 +13,10 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
+   nchoosek
+   permute
 
 See Also
 --------
 
 * :doc:`../index` — SepalSolver Main Documentation
-   nchoosek
-   permute

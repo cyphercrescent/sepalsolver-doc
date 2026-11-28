@@ -13,11 +13,6 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation
    decic
    Ode23
    Ode45
@@ -34,3 +29,8 @@ See Also
    Ode85s
    Ode85i
    Ode85a
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation

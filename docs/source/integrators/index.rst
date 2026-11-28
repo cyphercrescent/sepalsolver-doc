@@ -13,13 +13,13 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation
    Trapz
    Integral
    Integral2
    Integral3
    Integral4
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation

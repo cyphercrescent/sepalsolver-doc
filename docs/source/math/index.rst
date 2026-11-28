@@ -13,11 +13,6 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation
    Hist
    Meshgrid
    Write
@@ -51,3 +46,8 @@ See Also
    Vcart
    Pow
    Diff
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation

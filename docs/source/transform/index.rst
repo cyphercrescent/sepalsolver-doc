@@ -13,12 +13,12 @@ API Reference
    :maxdepth: 1
    :caption: Methods
 
+   Laplace
+   NiLaplace
+   Fft
+   Ifft
 
 See Also
 --------
 
 * :doc:`../index` — SepalSolver Main Documentation
-   Laplace
-   NiLaplace
-   Fft
-   Ifft
