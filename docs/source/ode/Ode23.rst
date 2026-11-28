@@ -64,9 +64,9 @@ For best results, the function should be smooth within the integration interval.
       Title("Solution of van der Pol Equation (μ = 1) with ODE23");
       SaveAs("Van-der-Pol-(μ=1)-Ode23.png");
    
-   .. figure:: images/Van-der-Pol-(μ=1
+   .. figure:: images/Van-der-Pol-(μ=1)-Ode23.png
       :align: center
-      :alt: Van-der-Pol-(μ=1
+      :alt: Van-der-Pol-(μ=1)-Ode23.png
    
 **Throws:**
 

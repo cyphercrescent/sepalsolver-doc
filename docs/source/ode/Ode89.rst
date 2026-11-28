@@ -79,9 +79,9 @@ Ouput
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
    
-   .. figure:: images/Van-der-Pol-(μ=1
+   .. figure:: images/Van-der-Pol-(μ=1)-Ode89.png
       :align: center
-      :alt: Van-der-Pol-(μ=1
+      :alt: Van-der-Pol-(μ=1)-Ode89.png
    
 **Throws:**
 

@@ -75,9 +75,9 @@ Ouput
       Line 12: The name 'Ode45s' does not exist in the current context
       Line 16: The name 'Alignment' does not exist in the current context
    
-   .. figure:: images/Van-der-Pol-(μ=1e5
+   .. figure:: images/Van-der-Pol-(μ=1e5)-Ode45s
       :align: center
-      :alt: Van-der-Pol-(μ=1e5
+      :alt: Van-der-Pol-(μ=1e5)-Ode45s
    
    <figure>
    .. figure:: images/Van-der-Pol-(μ=1e5)-Ode45s.png
