@@ -7,7 +7,6 @@ Solves non-stiff ordinary differential equations (ODE) using the Jim Verner 5th 
 
    Ode.Result Ode56(Func<double, double, double> dydx, double initcon, double[] tspan, OdeOptions options = null)
    Ode.Result Ode56(Func<double, ColVec, ColVec> dydx, double[] initcon, double[] tspan, OdeOptions options = null)
-   Ode.Result Ode56(Func<double, double[], double[]> dydx, double[] initcon, double[] tspan, OdeOptions options = null)
 
 **Parameters:**
 

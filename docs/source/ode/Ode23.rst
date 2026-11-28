@@ -7,7 +7,6 @@ Solves non-stiff ordinary differential equations (ODE) using the Bogacki-Shampin
 
    Ode.Result Ode23(Func<double, double, double> dydx, double initcon, double[] tspan, OdeOptions options = null)
    Ode.Result Ode23(Func<double, ColVec, ColVec> dydx, double[] initcon, double[] tspan, OdeOptions options = null)
-   Ode.Result Ode23(Func<double, double[], double[]> dydx, double[] initcon, double[] tspan, OdeOptions options = null)
 
 **Parameters:**
 
