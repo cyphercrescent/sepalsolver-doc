@@ -26,12 +26,12 @@ Contents
 
 .. toctree::
 
+   transform/index
    ode/index
    math/index
    polynomials/index
    integrators/index
    combinatorics/index
-   transform/index
    
 
 
