@@ -11,8 +11,13 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Math Methods
+   :caption: Methods
 
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation
    Hist
    Meshgrid
    Write
@@ -46,10 +51,3 @@ API Reference
    Vcart
    Pow
    Diff
-
-
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation

@@ -11,14 +11,12 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Combinatorics Methods
-
-   nchoosek
-   permute
-
+   :caption: Methods
 
 
 See Also
 --------
 
 * :doc:`../index` — SepalSolver Main Documentation
+   nchoosek
+   permute

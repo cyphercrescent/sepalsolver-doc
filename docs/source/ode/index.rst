@@ -11,8 +11,13 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Ode Methods
+   :caption: Methods
 
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation
    decic
    Ode23
    Ode45
@@ -29,8 +34,3 @@ API Reference
    Ode85s
    Ode85i
    Ode85a
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation

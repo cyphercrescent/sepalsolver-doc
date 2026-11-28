@@ -11,16 +11,14 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Transform Methods
-
-   Laplace
-   NiLaplace
-   Fft
-   Ifft
-
+   :caption: Methods
 
 
 See Also
 --------
 
 * :doc:`../index` — SepalSolver Main Documentation
+   Laplace
+   NiLaplace
+   Fft
+   Ifft

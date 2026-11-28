@@ -11,8 +11,13 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Polynomials Methods
+   :caption: Methods
 
+
+See Also
+--------
+
+* :doc:`../index` — SepalSolver Main Documentation
    Polyfit
    Polyadd
    Polysub
@@ -22,8 +27,3 @@ API Reference
    Roots
    Deconv
    Conv
-
-See Also
---------
-
-* :doc:`../index` — SepalSolver Main Documentation

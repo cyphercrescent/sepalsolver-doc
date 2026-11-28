@@ -11,15 +11,15 @@ API Reference
 
 .. toctree::
    :maxdepth: 1
-   :caption: Integrators Methods
+   :caption: Methods
 
-   Trapz
-   Integral
-   Integral2
-   Integral3
-   Integral4
 
 See Also
 --------
 
 * :doc:`../index` — SepalSolver Main Documentation
+   Trapz
+   Integral
+   Integral2
+   Integral3
+   Integral4

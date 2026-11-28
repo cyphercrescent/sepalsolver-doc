@@ -38,7 +38,7 @@ Returns the numerical approximation of the integral :math:`\int_0^{\infty} f(t)e
    .. code-block:: csharp
    
       // Define the function f(t) = e^(-2t)
-      Func< double, double> f = t => Math.Exp(-2.0 * t);
+      Func< double, double> f = t => Exp(-2.0 * t);
       double s = 3.0;
       double eps = 1e-8;
       
@@ -62,7 +62,6 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
       Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
    
 .. admonition:: Example
@@ -72,7 +71,7 @@ Ouput
    .. code-block:: csharp
    
       // Define the function f(t) = t²e^(-t)
-      Func<double, double> f = t => t * t * Math.Exp(-t);
+      Func<double, double> f = t => t * t * Exp(-t);
       double s = 2.0;
       double eps = 1e-6;
       
@@ -96,7 +95,6 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
       Line 11: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
       Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
    
