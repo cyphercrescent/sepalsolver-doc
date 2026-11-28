@@ -38,7 +38,7 @@ An array containing the coefficients of the resulting polynomial, starting with 
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Resulting Coefficients: 1, 3, 7
    

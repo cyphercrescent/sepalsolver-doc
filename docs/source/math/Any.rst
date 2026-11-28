@@ -35,7 +35,7 @@ True, if at least one element in the array is true; otherwise, false.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       True
    

@@ -54,7 +54,7 @@ The computed absolute value, complex magnitude, or transformed collection.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 12: The call is ambiguous between the following methods or properties: 'SepalSolver.Matrix.Matrix(System.Collections.Generic.List<double[]>)' and 'SepalSolver.Matrix.Matrix(System.ReadOnlySpan<double[]>)'

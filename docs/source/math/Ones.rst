@@ -37,7 +37,7 @@ An array of vector of size M or matrix of size M by N filled with ones.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
        1   1   1 
        1   1   1 

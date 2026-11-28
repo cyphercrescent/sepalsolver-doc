@@ -48,7 +48,7 @@ The length of the hypotenuse.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       5
    
@@ -69,7 +69,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
          7.2801    7.6158    8.0623    8.6023
          6.3246    6.7082    7.2111    7.8102

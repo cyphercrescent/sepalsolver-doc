@@ -70,7 +70,7 @@ If x_1 equals x_2 then the method will return 0.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead

@@ -37,7 +37,7 @@ A double representing the result of the polynomial evaluation.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Result at x=2: 17
    

@@ -35,7 +35,7 @@ An array containing N linearly spaced values between a and b.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
         -1.0000   -0.7778   -0.5556   -0.3333   -0.1111    0.1111    0.3333    0.5556    0.7778    1.0000
       

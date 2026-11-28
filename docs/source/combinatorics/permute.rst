@@ -13,7 +13,7 @@ Matrix permute(RowVec str, int l, int r)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -66,7 +66,7 @@ The total number of permutations returned is (r-l+1)!.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 16: Syntax error, ',' expected
@@ -97,7 +97,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Original vector: [1, 2, 3, 4, 5]
       Permuting indices 1 to 3:

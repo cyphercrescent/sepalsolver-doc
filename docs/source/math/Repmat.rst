@@ -14,7 +14,7 @@ Matrix Repmat(Matrix A, int[] S)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -51,7 +51,7 @@ A matrix of dimensions M x N where all values are equal to A.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
          3.1416    3.1416    3.1416    3.1416
          3.1416    3.1416    3.1416    3.1416

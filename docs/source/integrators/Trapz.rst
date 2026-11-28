@@ -44,7 +44,7 @@ The approximate value of the definite integral as a double precision scalar.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ∫₀² x² dx = 2.666667
    
@@ -67,7 +67,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ∫₀² x² dx ≈ 2.750000
    

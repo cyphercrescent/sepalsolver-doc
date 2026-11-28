@@ -35,7 +35,7 @@ A two-dimensional integer array containing the values read from the file.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       12  18   3 
       15  25  30 

@@ -38,7 +38,7 @@ An Indexer object representing the index where the array values are true, up to 
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       1 3 4 
    

@@ -39,7 +39,7 @@ An array containing the coefficients of the integrated polynomial, starting with
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Integral Coefficients: 1, 1, 1, 10
    

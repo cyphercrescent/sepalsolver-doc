@@ -36,9 +36,9 @@ An array (vector) of size M or matrix of size M x N populated with random values
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
-         0.3572    0.6042    0.1551
-         0.3112    0.5778    0.7995
-         0.1718    0.6321    0.9617
+         0.4857    0.8082    0.1094
+         0.8540    0.0186    0.0019
+         0.5280    0.2094    0.0740
       

@@ -40,7 +40,7 @@ A new array of size less than 1 , where each element is the difference X[i+1] - 
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       3 5 7 
    

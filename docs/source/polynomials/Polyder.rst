@@ -39,7 +39,7 @@ An array containing the coefficients of the nth derivative, starting with the hi
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Derivative Coefficients: 9, 8, 2
    

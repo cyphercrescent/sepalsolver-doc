@@ -46,7 +46,7 @@ A tuple (X, Y):
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       (1,10) (1,20) 
       (2,10) (2,20) 

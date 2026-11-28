@@ -14,7 +14,7 @@ Complex[] Conv(Complex[] Polynomial, Complex[] Multiplier)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -50,7 +50,7 @@ An array containing the coefficients of the resulting polynomial.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Product: 1, 3, 5, 3
    
@@ -75,7 +75,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Product: <-12; -5>, <-6; 17>, <-14; -22>, <13; 11>
    

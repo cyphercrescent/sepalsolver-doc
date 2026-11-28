@@ -14,7 +14,7 @@ where P(x) is the dividend polynomial, D(x) is the divisor polynomial, Q(x) is t
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -53,7 +53,7 @@ A tuple containing two arrays:
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Quotient: 1, 0, 0, 4
       Remainder: 0, 0, 0, 0, -3, -6
@@ -93,7 +93,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 4: Bad array declarator: To declare a managed array the rank specifier precedes the variable's identifier. To declare a fixed size buffer field, use the fixed keyword before the field type.

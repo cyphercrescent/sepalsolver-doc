@@ -33,7 +33,7 @@ A tuple containing the integer quotient and remainder:(quotient, remainder).
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Quotient: 3, Remainder: 2
    

@@ -14,7 +14,7 @@ Complex[] Roots(Complex[] Coeffs)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -47,7 +47,7 @@ An array of Complex numbers representing the roots of the polynomial.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Roots:
        <-0.5853939911875343; 0>
@@ -83,11 +83,11 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Roots:
-       <0.20965022666202415; 0.7704839816080951>
-       <-0.7572351037257329; 0.6704424194328991>
-       <-0.7625951645937075; -0.9962891401169348>
-       <0.31018004165741625; -1.444637260924059>
+       <0.20965022666202418; 0.7704839816080951>
+       <-0.757235103725733; 0.6704424194328992>
+       <-0.762595164593708; -0.9962891401169351>
+       <0.3101800416574168; -1.444637260924059>
    

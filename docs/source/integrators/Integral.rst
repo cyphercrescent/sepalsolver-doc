@@ -51,7 +51,7 @@ If x_1 equals x_2 then the method will return 0.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ∫₀² x² dx ≈ 0.333333
    

@@ -52,7 +52,7 @@ A scalar value representing the linearly interpolated value at the given point x
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Interpolated value at x=1.5: 15
    

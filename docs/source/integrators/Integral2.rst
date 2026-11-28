@@ -15,7 +15,7 @@ double Integral2( Func<double, double, double> fun, double x_1, double x_2, Func
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -76,7 +76,7 @@ If x_1 equals x_2 then the method will return 0.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
@@ -121,7 +121,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
@@ -162,7 +162,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 16: 'Integrators' does not contain a definition for 'GaussLeg2'
@@ -203,7 +203,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 16: 'Integrators' does not contain a definition for 'GaussLeg2'
@@ -245,7 +245,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: ; expected

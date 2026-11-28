@@ -35,7 +35,7 @@ An array of N values logarithmically spaced between 10^a and 10^b.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
          1.0000    3.1623   10.0000   31.6228  100.0000
       

@@ -39,7 +39,7 @@ True, if all elements in the array are true; otherwise, false.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       True
    

@@ -59,7 +59,7 @@ Returns the numerical approximation of the integral :math:`\int_0^{\infty} f(t)e
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
@@ -93,7 +93,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'

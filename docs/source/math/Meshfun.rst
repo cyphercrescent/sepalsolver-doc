@@ -41,7 +41,7 @@ A new matrix with each element equal to the result of applying the function to t
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
        4   5   6 
        8  10  12 
@@ -68,7 +68,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected

@@ -12,7 +12,7 @@ Matrix nchoosek(RowVec items, int n)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -63,7 +63,7 @@ The combinations are returned in lexicographic order based on the indices of the
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 11: Cannot implicitly convert type 'System.Collections.Generic.List<int[]>' to 'System.Collections.Generic.List<System.Collections.Generic.List<int>>'
@@ -96,7 +96,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       All combinations of 3 from [10, 20, 30, 40, 50]:
       Result Matrix:

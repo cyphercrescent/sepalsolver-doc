@@ -38,10 +38,10 @@ An array (vector) of dimension M or matrix of dimensions M x N populated with ra
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
-        14.4405   17.9018   15.7706
-        16.1810   12.1921   13.7126
+        11.0969   14.7822   16.0913
+        16.1470   12.2640   14.4863
       
    <terminal>
       13.2676   15.2280   17.8264

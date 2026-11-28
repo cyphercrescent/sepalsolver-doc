@@ -35,7 +35,7 @@ A one-dimensional matrix representing the row vector read from the file.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
-         0.9224    0.0383    0.2672    0.3776    0.8166
+         0.8586    0.8556    0.0482    0.3345    0.8852
       

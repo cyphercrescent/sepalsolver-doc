@@ -42,7 +42,7 @@ A vector or matrix consisting of a followed by the entries of B.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context
@@ -75,7 +75,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 17: The name 'console' does not exist in the current context

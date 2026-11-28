@@ -36,7 +36,7 @@ A output with the specified dimensions.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
        1   2   3 
        4   5   6 

@@ -37,8 +37,8 @@ An array (vector) of size M or matrix of dimensions M x N filled with normally d
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
-        -0.3481    9.9274    4.7230
-         7.5665    4.6100    7.0137
+         6.8481    4.8154    3.0095
+         5.2607    5.8068    0.1058
       

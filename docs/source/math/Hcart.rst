@@ -15,7 +15,7 @@ Matrix Hcart(Matrix A, params Matrix[] Matrices)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -59,7 +59,7 @@ A vector or matrix consisting of concatenated values.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 8: The name 'console' does not exist in the current context
@@ -93,7 +93,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 13: ; expected

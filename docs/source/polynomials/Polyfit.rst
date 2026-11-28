@@ -40,7 +40,7 @@ An array containing the coefficients of the fitted polynomial, starting with the
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Coefficients: 1, 0, 0
    

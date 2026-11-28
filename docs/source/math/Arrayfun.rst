@@ -44,7 +44,7 @@ A new array or matrix with each element equal to function of inputed values wher
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 2: Syntax error, ',' expected

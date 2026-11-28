@@ -27,7 +27,7 @@ double Integral3( Func<double, double, double, double> fun, double x_1, double x
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -108,7 +108,7 @@ If x_1 equals x_2 then the method will return 0.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 1.874999999999984
    
@@ -153,7 +153,7 @@ Ouput
 Ouput
 
       
-      .. terminal::
+      .. code-block::
       
          ❌ Syntax Error in Documentation:
          Line 3: ; expected
@@ -198,7 +198,7 @@ Ouput
 Ouput
 
       
-      .. terminal::
+      .. code-block::
       
          The triple integral of x*y*z is approximately: -0.41666666666666324
       
@@ -242,7 +242,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 2.291666666666647
    
@@ -286,7 +286,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
@@ -335,7 +335,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead
@@ -380,7 +380,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x^2*y^2*z is approximately: 0.808888888888881
    
@@ -424,7 +424,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 3.635416666665707
    
@@ -468,7 +468,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x+y+z is approximately: 20.71666666666649
    
@@ -513,7 +513,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: ; expected
@@ -558,7 +558,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of 1/(1+x+y+z) is approximately: 1.402085856070391
    
@@ -602,7 +602,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of xy+z is approximately: 119.27174230829314
    
@@ -646,7 +646,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x-y+2z is approximately: 353.66666666666356
    
@@ -691,7 +691,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       ❌ Syntax Error in Documentation:
       Line 3: ; expected
@@ -737,7 +737,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 1.4340277777777652
    
@@ -781,7 +781,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 1.5685185185175703
    
@@ -825,7 +825,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: -0.13449074073980133
    
@@ -870,7 +870,7 @@ Ouput
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       The triple integral of x*y*z is approximately: 0.06412037025310191
    

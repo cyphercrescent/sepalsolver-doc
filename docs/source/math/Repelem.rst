@@ -38,7 +38,7 @@ A new Matrix instance containing the expanded result with replicated elements.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
        1   1   1   2   2   2 
        1   1   1   2   2   2 

@@ -34,7 +34,7 @@ A <c>string</c> that represents the given double-precision number.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       Pi as string:    3.1416
    

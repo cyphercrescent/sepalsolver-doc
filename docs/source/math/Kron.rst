@@ -40,7 +40,7 @@ A Matrix representing the Kronecker product of X and Y.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
        0   5   0  10 
        6   7  12  14 

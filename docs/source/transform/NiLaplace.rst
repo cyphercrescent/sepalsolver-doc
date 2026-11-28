@@ -14,7 +14,7 @@ double NiLaplace(Func<double, double> Lapfun, double t)
 
 Ouput
 
-.. terminal::
+.. code-block::
 
 ❌ Syntax Error in Documentation:
 Line 1: ; expected
@@ -51,7 +51,7 @@ A double precision value representing the numerical approximation of :math:`f(t)
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       f(1) ≈ 0.1353929309317171
    

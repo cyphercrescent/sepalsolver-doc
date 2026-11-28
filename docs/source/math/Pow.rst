@@ -35,7 +35,7 @@ A value(s) representing x raised to the power n.
 Ouput
 
    
-   .. terminal::
+   .. code-block::
    
       2³ = 8
    
