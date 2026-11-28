@@ -8,22 +8,11 @@ The transform is particularly useful for solving differential equations, analyzi
 
 .. code-block:: csharp
 
-double Laplace(Func< double, double > f, double s, double eps = 1e-6)
-Complex Laplace(Func< double, Complex > f, Complex s, double eps = 1e-6)
-Matrix Laplace(Func< double, Matrix > f, double s, double eps = 1e-6)
-ColVec Laplace(Func< double, ColVec > f, double s, double eps = 1e-6)
-RowVec Laplace(Func< double, RowVec > f, double s, double eps = 1e-6)
-
-Ouput
-
-.. terminal::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
+   double Laplace(Func< double, double > f, double s, double eps = 1e-6)
+   Complex Laplace(Func< double, Complex > f, Complex s, double eps = 1e-6)
+   Matrix Laplace(Func< double, Matrix > f, double s, double eps = 1e-6)
+   ColVec Laplace(Func< double, ColVec > f, double s, double eps = 1e-6)
+   RowVec Laplace(Func< double, RowVec > f, double s, double eps = 1e-6)
 
 **Parameters:**
 
@@ -48,10 +37,6 @@ Returns the numerical approximation of the integral :math:`\int_0^{\infty} f(t)e
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the function f(t) = e^(-2t)
       Func< double, double> f = t => Math.Exp(-2.0 * t);
       double s = 3.0;
@@ -76,10 +61,9 @@ Ouput
    
    .. terminal::
    
-      f(t) = e^(-2t)
-      L{f(t)}(3) = 0.20000000
-      Analytical: 1/(3+2) = 0.20000000
-      Error: 5.16E-015
+      ❌ Syntax Error in Documentation:
+      Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
+      Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
    
 .. admonition:: Example
 
@@ -87,10 +71,6 @@ Ouput
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the function f(t) = t²e^(-t)
       Func<double, double> f = t => t * t * Math.Exp(-t);
       double s = 2.0;
@@ -115,8 +95,8 @@ Ouput
    
    .. terminal::
    
-      f(t) = t²e^(-t)
-      L{f(t)}(2) = 0.074074
-      Analytical: 2/(s+1)³ = 0.074074
-      Error: 6.11E-016
+      ❌ Syntax Error in Documentation:
+      Line 3: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
+      Line 11: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
+      Line 17: 'Math' is an ambiguous reference between 'SepalSolver.Math' and 'System.Math'
    

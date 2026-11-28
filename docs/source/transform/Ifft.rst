@@ -27,11 +27,6 @@ matches the input length, containing the time-domain samples as complex values.
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using System.Numerics;
-      using static SepalSolver.Math;
-        
       // Create frequency domain coefficients (representing a DC component)
       double[] freqCoeffs = { 4.0, 0.0, 0.0, 0.0 };
       
@@ -52,7 +47,7 @@ Ouput
    .. terminal::
    
       ❌ Syntax Error in Documentation:
-      Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+      Line 11: 'Complex' does not contain a definition for 'Imaginary' and no accessible extension method 'Imaginary' accepting a first argument of type 'Complex' could be found (are you missing a using directive or an assembly reference?)
    
 .. admonition:: Example
 
@@ -60,11 +55,6 @@ Ouput
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using System.Numerics;
-      using static SepalSolver.Math;
-       
       // Create frequency domain representation of a simple pattern
       double[] freqData = { 8.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 };
       
@@ -85,5 +75,5 @@ Ouput
    .. terminal::
    
       ❌ Syntax Error in Documentation:
-      Line 10: Cannot implicitly convert type 'SepalSolver.Complex[]' to 'System.Numerics.Complex[]'
+      Line 11: 'Complex' does not contain a definition for 'Imaginary' and no accessible extension method 'Imaginary' accepting a first argument of type 'Complex' could be found (are you missing a using directive or an assembly reference?)
    
