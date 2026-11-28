@@ -29,6 +29,8 @@ Contents
    math/index
    polynomials/index
    integrators/index
+   combinatorics/index
+   transform/index
    
 
 

@@ -58,8 +58,6 @@ API
    Vcart
    Pow
    Diff
-   Fft
-   Ifft
 
 
 
