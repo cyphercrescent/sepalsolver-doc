@@ -1,29 +1,17 @@
 Math
 ====
 
-.. module:: SepalSolver.Math
-   :synopsis: Core mathematical constants, arithmetic utilities, complex number operations, and fundamental numerical helpers.
-
 Overview
 --------
 
 Core mathematical constants, arithmetic utilities, complex number operations, and fundamental numerical helpers.
 
-Contents
---------
+API Reference
+-------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Math Reference
-
-   overview
-   examples
-   api
-
-API
----
-
-.. toctree::
+   :maxdepth: 1
+   :caption: Math Methods
 
    Hist
    Meshgrid

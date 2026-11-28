@@ -1,29 +1,17 @@
 Transform
 =========
 
-.. module:: SepalSolver.Transform
-   :synopsis: Fourier transforms, Laplace transforms, numerical Laplace inversion, and spectral transformation utilities.
-
 Overview
 --------
 
 Fourier transforms, Laplace transforms, numerical Laplace inversion, and spectral transformation utilities.
 
-Contents
---------
+API Reference
+-------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Transform Reference
-
-   overview
-   examples
-   api
-
-API
----
-
-.. toctree::
+   :maxdepth: 1
+   :caption: Transform Methods
 
    Laplace
    NiLaplace

@@ -1,29 +1,17 @@
 Combinatorics
 =============
 
-.. module:: SepalSolver.Combinatorics
-   :synopsis: Permutations, combinations, factorials, binomial coefficients, and discrete counting utilities.
-
 Overview
 --------
 
 Permutations, combinations, factorials, binomial coefficients, and discrete counting utilities.
 
-Contents
---------
+API Reference
+-------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Combinatorics Reference
-
-   overview
-   examples
-   api
-
-API
----
-
-.. toctree::
+   :maxdepth: 1
+   :caption: Combinatorics Methods
 
    nchoosek
    permute

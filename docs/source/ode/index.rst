@@ -1,33 +1,17 @@
 Ode
 ===
 
-.. module:: SepalSolver.Ode
-   :synopsis: Initial and boundary value problem solvers for ordinary differential equations, including stiff and non-stiff Runge-Kutta and multistep methods.
-
 Overview
 --------
 
 Initial and boundary value problem solvers for ordinary differential equations, including stiff and non-stiff Runge-Kutta and multistep methods.
 
-Contents
---------
+API Reference
+-------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Ode Reference
-
-   overview
-   examples
-   api
-
-API
----
-
-.. currentmodule:: SepalSolver.Ode
-
-.. autosummary::
-   :toctree: generated/
-   :nosignatures:
+   :maxdepth: 1
+   :caption: Ode Methods
 
    decic
    Ode23

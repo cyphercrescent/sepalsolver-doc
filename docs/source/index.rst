@@ -31,6 +31,7 @@ Contents
    polynomials/index
    integrators/index
    combinatorics/index
+   transcendentals/index
    transform/index
    
 

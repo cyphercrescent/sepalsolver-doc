@@ -1,33 +1,17 @@
 Polynomials
 ===========
 
-.. module:: SepalSolver.Polynomials
-   :synopsis: Polynomial representation, evaluation, root-finding, interpolation, differentiation, and algebraic manipulation.
-
 Overview
 --------
 
 Polynomial representation, evaluation, root-finding, interpolation, differentiation, and algebraic manipulation.
 
-Contents
---------
+API Reference
+-------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Polynomials Reference
-
-   overview
-   examples
-   api
-
-API
----
-
-.. currentmodule:: SepalSolver.Polynomials
-
-.. autosummary::
-   :toctree: generated/
-   :nosignatures:
+   :maxdepth: 1
+   :caption: Polynomials Methods
 
    Polyfit
    Polyadd
