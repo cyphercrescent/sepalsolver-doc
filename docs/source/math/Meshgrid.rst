@@ -27,15 +27,15 @@ A tuple (X, Y):
    .. code-block:: csharp
    
       // Define input vectors
-      ColVec x =new double[]{ 1, 2, 3 };
-      ColVec y = new double[] { 10, 20 };
+      ColVec x = [1, 2, 3];
+      RowVec y = [10, 20];
       
       // Call meshgrid function
       var (X, Y) = Meshgrid(x, y);
       
       // Print result
-      for (int i = 0; i < Y.Numel; i++) {
-          for (int j = 0; j < X.Numel; j++) {
+      for (int i = 0; i < x.Numel; i++) {
+          for (int j = 0; j < y.Numel; j++) {
               Console.Write($"({X[i,j]},{Y[i,j]}) ");
           }
           Console.WriteLine();
@@ -48,6 +48,7 @@ Ouput
    
    .. terminal::
    
-      ❌ Syntax Error in Documentation:
-      Line 7: Argument 2: cannot convert from 'SepalSolver.ColVec' to 'SepalSolver.RowVec'
+      (1,10) (1,20) 
+      (2,10) (2,20) 
+      (3,10) (3,20) 
    
