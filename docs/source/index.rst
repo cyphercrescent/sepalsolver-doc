@@ -26,6 +26,7 @@ Contents
 
 .. toctree::
 
+   ode/index
    math/index
    polynomials/index
    integrators/index

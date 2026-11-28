@@ -1,0 +1,2 @@
+❌ Syntax Error in Documentation:
+Line 1: A 'using namespace' directive can only be applied to namespaces; 'Math' is a type not a namespace. Consider a 'using static' directive instead

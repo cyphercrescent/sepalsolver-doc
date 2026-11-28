@@ -62,19 +62,9 @@ For best results, the function should be smooth within the integration interval.
       // Plot the result
       Plot(T, Y, "-o");
       Xlabel("Time t"); Ylabel("Soluton y");
-      Legend(["y_1", "y_2"], Alignment.UpperLeft);
+      Legend(["y_1", "y_2"], UpperLeft);
       Title("Solution of van der Pol Equation (μ = 1) with ODE67");
       SaveAs("Van-der-Pol-(μ=1)-Ode67.png");
-   
-   
-
-Ouput
-
-   
-   .. code-block::
-   
-      ❌ Syntax Error in Documentation:
-      Line 13: The name 'Alignment' does not exist in the current context
    
    .. figure:: images/Van-der-Pol-(μ=1
       :align: center
