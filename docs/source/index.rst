@@ -33,6 +33,7 @@ Contents
    integrators/index
    combinatorics/index
    solvers/index
+   linearalgebra/index
    
 
 

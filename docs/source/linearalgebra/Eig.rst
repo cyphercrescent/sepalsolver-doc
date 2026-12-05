@@ -1,0 +1,9 @@
+Eig
+===
+
+**Parameters:**
+
+* ``A``: 
+
+**Returns:**
+
