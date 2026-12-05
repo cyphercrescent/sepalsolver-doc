@@ -32,6 +32,7 @@ Contents
    polynomials/index
    integrators/index
    combinatorics/index
+   solvers/index
    
 
 
