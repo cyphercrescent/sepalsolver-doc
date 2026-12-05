@@ -1,0 +1,2 @@
+❌ Syntax Error in Documentation:
+Line 3: Array creation must have array size or array initializer
