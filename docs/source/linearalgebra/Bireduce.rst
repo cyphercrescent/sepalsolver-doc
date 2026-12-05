@@ -8,16 +8,8 @@ The bidiagonal reduction is a key step in computing the Singular Value Decomposi
 
 .. code-block:: csharp
 
-(Matrix U, Matrix B, Matrix V) Bireduce(Matrix A)
-(SparseMatrix U, SparseMatrix B, SparseMatrix V) Bireduce(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix U, Matrix B, Matrix V) Bireduce(Matrix A)
+   (SparseMatrix U, SparseMatrix B, SparseMatrix V) Bireduce(SparseMatrix A)
 
 **Parameters:**
 

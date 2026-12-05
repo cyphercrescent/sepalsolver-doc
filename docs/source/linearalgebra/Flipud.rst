@@ -7,16 +7,8 @@ For a matrix A with m rows, the element A[i,j] becomes A[m-1-i,j] in the flipped
 
 .. code-block:: csharp
 
-Matrix Flipud(Matrix A)
-SparseMatrix Flipud(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   Matrix Flipud(Matrix A)
+   SparseMatrix Flipud(SparseMatrix A)
 
 **Parameters:**
 

@@ -9,16 +9,8 @@ and solving ill-conditioned linear systems.
 
 .. code-block:: csharp
 
-(Matrix U, Vector S, Matrix V) Svd(Matrix A)
-(SparseMatrix U, SparseMatrix S, SparseMatrix V) Svd(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix U, Vector S, Matrix V) Svd(Matrix A)
+   (SparseMatrix U, SparseMatrix S, SparseMatrix V) Svd(SparseMatrix A)
 
 **Parameters:**
 

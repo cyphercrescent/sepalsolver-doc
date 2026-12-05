@@ -7,16 +7,8 @@ For a matrix A with n columns, the element A[i,j] becomes A[i,n-1-j] in the flip
 
 .. code-block:: csharp
 
-Matrix Fliplr(Matrix A)
-SparseMatrix Fliplr(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   Matrix Fliplr(Matrix A)
+   SparseMatrix Fliplr(SparseMatrix A)
 
 **Parameters:**
 

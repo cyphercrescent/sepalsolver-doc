@@ -6,18 +6,9 @@ This function takes a sparse matrix and returns a standard dense matrix where al
 
 .. code-block:: csharp
 
-Matrix Full(SparseMatrix A)
-Matrix Full(SparseColVec A)
-Matrix Full(SparseRowVec A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
+   Matrix Full(SparseMatrix A)
+   Matrix Full(SparseColVec A)
+   Matrix Full(SparseRowVec A)
 
 **Parameters:**
 

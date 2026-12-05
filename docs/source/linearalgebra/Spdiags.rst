@@ -7,16 +7,8 @@ The function places the vectors in Alist along the diagonals specified by klist 
 
 .. code-block:: csharp
 
-SparseMatrix Spdiags(List<SparseColVec> Alist, List<int> klist)
-Spdiags(List<ColVec> Alist, List<int> klist)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: Syntax error, ',' expected
+   SparseMatrix Spdiags(List<SparseColVec> Alist, List<int> klist)
+   Spdiags(List<ColVec> Alist, List<int> klist)
 
 **Parameters:**
 

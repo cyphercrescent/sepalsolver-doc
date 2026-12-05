@@ -8,16 +8,8 @@ Only non-zero elements are stored in the resulting sparse column vector, making 
 
 .. code-block:: csharp
 
-SparseColVec Spdiag(SparseMatrix A, int k = 0)
-SparseMatrix Spdiag(ColVec A, int k = 0)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   SparseColVec Spdiag(SparseMatrix A, int k = 0)
+   SparseMatrix Spdiag(ColVec A, int k = 0)
 
 **Parameters:**
 

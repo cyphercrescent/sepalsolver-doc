@@ -8,16 +8,8 @@ linear systems and computing determinants of symmetric matrices without requirin
 
 .. code-block:: csharp
 
-(Matrix L, Matrix D) Ldl(Matrix A)
-(SparseMatrix L, SparseMatrix D) Ldl(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix L, Matrix D) Ldl(Matrix A)
+   (SparseMatrix L, SparseMatrix D) Ldl(SparseMatrix A)
 
 **Parameters:**
 

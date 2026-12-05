@@ -1,2 +1,7 @@
 ❌ Syntax Error in Documentation:
-Line 3: Array creation must have array size or array initializer
+Line 6: The type or namespace name 'Int' could not be found (are you missing a using directive or an assembly reference?)
+Line 3: The name 'CreateGridLaplacian' does not exist in the current context
+Line 7: Argument 1: cannot convert from 'Int[]' to 'int'
+Line 7: Argument 2: cannot convert from 'Int[]' to 'int'
+Line 10: The name 'Bandwidth' does not exist in the current context
+Line 11: The name 'Bandwidth' does not exist in the current context

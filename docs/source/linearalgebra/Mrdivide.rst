@@ -8,16 +8,8 @@ and then transposing the result. The function is equivalent to MATLAB's forward 
 
 .. code-block:: csharp
 
-RowVec Mrdivide(RowVec b, Matrix A)
-Matrix Mrdivide(Matrix B, Matrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   RowVec Mrdivide(RowVec b, Matrix A)
+   Matrix Mrdivide(Matrix B, Matrix A)
 
 **Parameters:**
 

@@ -6,18 +6,9 @@ This function generates a square matrix where all diagonal elements are 1.0 and 
 
 .. code-block:: csharp
 
-Matrix Eye(int N)
-Matrix Eye(int[] Size)
-Matrix Eye(int M, int N)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
+   Matrix Eye(int N)
+   Matrix Eye(int[] Size)
+   Matrix Eye(int M, int N)
 
 **Parameters:**
 

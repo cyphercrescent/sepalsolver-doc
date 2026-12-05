@@ -8,16 +8,8 @@ The LU decomposition is fundamental for solving linear systems, computing determ
 
 .. code-block:: csharp
 
-(Matrix L, Matrix U, PermIndexer P) Lu(Matrix A)
-(SparseMatrix L, SparseMatrix U, PermIndexer P) Lu(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix L, Matrix U, PermIndexer P) Lu(Matrix A)
+   (SparseMatrix L, SparseMatrix U, PermIndexer P) Lu(SparseMatrix A)
 
 **Parameters:**
 
