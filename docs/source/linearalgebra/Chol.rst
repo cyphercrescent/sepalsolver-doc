@@ -80,7 +80,7 @@ Ouput
       Matrix L = Chol(A);
       
       // Verify: A should equal L * L^T
-      Matrix reconstructed = L * L.Transpose();
+      Matrix reconstructed = L * L.T;
       
       // Output the results
       Console.WriteLine("Cholesky factor L:");
@@ -95,6 +95,15 @@ Ouput
    
    .. code-block::
    
-      ❌ Syntax Error in Documentation:
-      Line 13: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
-   
+      Cholesky factor L:
+      
+         3.0000    0.0000    0.0000
+         1.0000    2.0000    0.0000
+         0.3333    0.3333    1.3333
+      
+      Reconstructed A = L * L^T:
+      
+         9.0000    3.0000    1.0000
+         3.0000    5.0000    1.0000
+         1.0000    1.0000    2.0000
+      
