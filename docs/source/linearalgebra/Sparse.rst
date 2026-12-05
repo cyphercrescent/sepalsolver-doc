@@ -6,30 +6,9 @@ This function takes a standard dense matrix and returns a sparse matrix where on
 
 .. code-block:: csharp
 
-SparseMatrix Sparse(Matrix A)
-SparseMatrix Sparse(int[] I, int[] J, double[] V)
-Sparse(int[] I, int[] J, double[] V, int M, int N)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: Invalid expression term 'int'
-Line 3: Syntax error; value expected
-Line 3: Syntax error, ',' expected
-Line 3: Invalid expression term 'int'
-Line 3: Syntax error; value expected
-Line 3: Syntax error, ',' expected
-Line 3: Invalid expression term 'double'
-Line 3: Syntax error; value expected
-Line 3: Syntax error, ',' expected
-Line 3: Invalid expression term 'int'
-Line 3: Syntax error, ',' expected
-Line 3: Invalid expression term 'int'
-Line 3: Syntax error, ',' expected
+   SparseMatrix Sparse(Matrix A)
+   SparseMatrix Sparse(int[] I, int[] J, double[] V)
+   Sparse(int[] I, int[] J, double[] V, int M, int N)
 
 **Parameters:**
 

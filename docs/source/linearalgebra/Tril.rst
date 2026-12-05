@@ -7,16 +7,8 @@ The main diagonal and all elements below it are preserved from the original matr
 
 .. code-block:: csharp
 
-Matrix Tril(Matrix A)
-SparseMatrix Tril(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   Matrix Tril(Matrix A)
+   SparseMatrix Tril(SparseMatrix A)
 
 **Parameters:**
 

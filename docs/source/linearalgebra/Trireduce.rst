@@ -8,16 +8,8 @@ The tridiagonal reduction is a key step in computing eigenvalues and eigenvector
 
 .. code-block:: csharp
 
-(Matrix U, Matrix T, Matrix V) Trireduce(Matrix A)
-(SparseMatrix U, SparseMatrix T, SparseMatrix V) Trireduce(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix U, Matrix T, Matrix V) Trireduce(Matrix A)
+   (SparseMatrix U, SparseMatrix T, SparseMatrix V) Trireduce(SparseMatrix A)
 
 **Parameters:**
 

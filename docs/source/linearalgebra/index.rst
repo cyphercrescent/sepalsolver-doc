@@ -35,6 +35,9 @@ API Reference
    Mldivide
    Mrdivide
    ConjGrad
+   GenMinRes
+   Symamd
+   Symrcm
 
 See Also
 --------

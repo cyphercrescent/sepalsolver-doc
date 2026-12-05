@@ -7,16 +7,8 @@ The main diagonal and all elements above it are preserved from the original matr
 
 .. code-block:: csharp
 
-Matrix Triu(Matrix A)
-SparseMatrix Triu(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   Matrix Triu(Matrix A)
+   SparseMatrix Triu(SparseMatrix A)
 
 **Parameters:**
 

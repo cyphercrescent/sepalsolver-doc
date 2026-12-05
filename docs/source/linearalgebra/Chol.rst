@@ -7,16 +7,8 @@ with positive diagonal elements. This decomposition is unique and numerically st
 
 .. code-block:: csharp
 
-Matrix Chol(Matrix A)
-SparseMatrix Chol(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   Matrix Chol(Matrix A)
+   SparseMatrix Chol(SparseMatrix A)
 
 **Parameters:**
 

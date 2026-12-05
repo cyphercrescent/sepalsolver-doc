@@ -7,16 +7,8 @@ fundamental in numerical linear algebra and is used for solving linear least squ
 
 .. code-block:: csharp
 
-(Matrix Q, Matrix R) Qr(Matrix A)
-(SparseMatrix Q, SparseMatrix R) Qr(SparseMatrix A)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   (Matrix Q, Matrix R) Qr(Matrix A)
+   (SparseMatrix Q, SparseMatrix R) Qr(SparseMatrix A)
 
 **Parameters:**
 
