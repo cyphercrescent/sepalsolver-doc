@@ -26,14 +26,7 @@ Contents
 
 .. toctree::
 
-   transform/index
-   ode/index
    math/index
-   polynomials/index
-   integrators/index
-   combinatorics/index
-   solvers/index
-   linearalgebra/index
    
 
 
