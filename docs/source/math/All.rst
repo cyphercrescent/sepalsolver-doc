@@ -7,6 +7,8 @@ This method checks each element in the input array and returns true only if all 
 .. code-block:: csharp
 
    bool All(bool[] A)
+   bool All(BitArray A)
+   bool All(Logical A)
    bool All(bool[,] A)
 
 **Parameters:**

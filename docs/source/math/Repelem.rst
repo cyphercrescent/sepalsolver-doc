@@ -7,6 +7,7 @@ This method expands the input matrix by repeating each element M times row-wise 
 .. code-block:: csharp
 
    Matrix Repelem(Matrix A, int M, int N)
+   Matrix Repelem(Matrix A, int[] S)
 
 **Parameters:**
 

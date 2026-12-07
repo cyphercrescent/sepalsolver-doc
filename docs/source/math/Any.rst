@@ -8,6 +8,7 @@ This method checks each element in the input array and returns true if at least 
 
    bool Any(bool[] A)
    bool Any(bool[,] A)
+   bool Any(BitArray A)
 
 **Parameters:**
 

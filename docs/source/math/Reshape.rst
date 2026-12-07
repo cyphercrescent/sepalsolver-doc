@@ -7,13 +7,21 @@ This method returns a output with the given dimensions, populated with the data 
 .. code-block:: csharp
 
    Matrix Reshape(double[] data, int[] Size)
+   Matrix Reshape(double[] data, int M)
    Matrix Reshape(List<double> data, int[] Size)
    Matrix Reshape(Matrix data, int[] Size)
+   Matrix Reshape(double[] data, int M, int N)
+   Matrix Reshape(List<double> data, int M, int N)
+   Matrix Reshape(Matrix data, int M, int N)
+   Matrix Reshape(Matrix data, int M)
+   Matrix Reshape(ColVec data, int M)
 
 **Parameters:**
 
 * ``data``: The one-dimensional or multi-dimensional array to be reshaped.
 * ``Size``: An array containing the dimensions [rows, columns] for the new matrix.
+* ``M``: The number of rows in the resulting matrix. When N is omitted, the number of columns is computed as the total number of elements divided by M..
+* ``N``: The number of columns in the resulting matrix.
 
 **Returns:**
 

@@ -6,22 +6,11 @@ This method returns a vector of size M or matrix of size M x N in which every el
 
 .. code-block:: csharp
 
-double[] Repmat(double A, int M)
-double[,] Repmat(double A, int M, int N)
-double[,] Repmat(double A, int[] S)
-Matrix Repmat(Matrix A, int M, int N)
-Matrix Repmat(Matrix A, int[] S)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
+   double[] Repmat(double A, int M)
+   double[,] Repmat(double A, int M, int N)
+   double[,] Repmat(double A, int[] S)
+   Matrix Repmat(Matrix A, int M, int N)
+   Matrix Repmat(Matrix A, int[] S)
 
 **Parameters:**
 
