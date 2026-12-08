@@ -6,19 +6,29 @@ This method computes the result of raising x to the power n, returning x^n.
 
 .. code-block:: csharp
 
+   Pow(int x, int n)
+   double Pow(double x, int n)
    Pow(double x, double n)
    Pow(Complex x, double n)
    Pow(double x, Complex n)
    Pow(Complex x, Complex n)
+   RowVec Pow(double x, RowVec N)
+   ColVec Pow(double x, ColVec N)
+   Matrix Pow(double x, Matrix N)
+   Matrix Pow(Matrix A, int N)
+   AutoDiff Pow(AutoDiff x, double n)
+   SparseAutoDiff Pow(SparseAutoDiff x, double n)
 
 **Parameters:**
 
 * ``x``: The base value.
 * ``n``: The exponent value (can be negative, fractional, or zero).
+* ``A``: The square matrix to be raised to the integer power N. When N is negative, A must be invertible.
+* ``N``: Scaler exponent value or Collection of exponent values (can be negative, fractional, or zero).
 
 **Returns:**
 
-A value(s) representing x raised to the power n.
+A value(s) representing x raised to the power n. Some outputes depends on the input type, which can be a scalar, vector, or matrix.
 
 .. admonition:: Example
 

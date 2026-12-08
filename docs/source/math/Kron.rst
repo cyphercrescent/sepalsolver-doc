@@ -24,7 +24,7 @@ A Matrix representing the Kronecker product of X and Y.
    .. code-block:: csharp
    
       // create a 2 by 2 matrix
-      Matrix A = new double[,]{{1, 2},{3, 4}};;
+      Matrix A = new double[,]{{1, 2},{3, 4}};
         
       // create a 2 by 2 matrix
       Matrix B = new double[,]{{0, 5},{6, 7}};

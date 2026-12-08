@@ -35,7 +35,7 @@ A vector or matrix consisting of a followed by the entries of B.
       ColVec result = Vcart(1.0, B);
       
       // Output the result
-      console.writeline($"The concatenated matrix is: {result}")
+      Console.Writeline($"The concatenated matrix is: {result}");
    
    
 
@@ -45,7 +45,7 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 8: The name 'console' does not exist in the current context
+      Line 8: 'Console' does not contain a definition for 'Writeline'
    
 .. admonition:: Example
 
@@ -68,7 +68,7 @@ Ouput
       Matrix result = Vcart(A, B);
       
       // Output the result
-      console.writeline($"The concatenated matrix is: {result}")
+      Console.Writeline($"The concatenated matrix is: {result}");
    
    
 
@@ -78,5 +78,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 17: The name 'console' does not exist in the current context
+      Line 17: 'Console' does not contain a definition for 'Writeline'
    

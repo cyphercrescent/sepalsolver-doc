@@ -54,7 +54,7 @@ Ouput
    .. code-block:: csharp
    
       // Create column vector
-      double[] X = [ 1.0, 9.0, 16 64.0];
+      double[] X = [ 1.0, 9.0, 16];
       double[] Y = [4.0, 5.0, 6.0];
       
       // Apply transformation
@@ -70,6 +70,7 @@ Ouput
    
    .. code-block::
    
-      ❌ Syntax Error in Documentation:
-      Line 2: Syntax error, ',' expected
-   
+         4.1231    9.8489   16.4924
+         5.0990   10.2956   16.7631
+         6.0828   10.8167   17.0880
+      

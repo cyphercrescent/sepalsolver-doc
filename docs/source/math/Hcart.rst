@@ -6,29 +6,12 @@ This method concatenate a scalar value to a vector or matrix to a matrix and oth
 
 .. code-block:: csharp
 
-RowVec Hcart(double a, RowVec B)
-RowVec Hcart(RowVec A, double b)
-RowVec Hcart(RowVec A, RowVec B
-RowVec Hcart(RowVec A, params RowVec[] RowVecs)
-Matrix Hcart(Matrix A, Matrix B)
-Matrix Hcart(Matrix A, params Matrix[] Matrices)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: Syntax error, ',' expected
-Line 4: Syntax error, ',' expected
-Line 4: Type expected
-Line 4: ) expected
-Line 4: Identifier expected
-Line 4: Syntax error, ',' expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
+   RowVec Hcart(double a, RowVec B)
+   RowVec Hcart(RowVec A, double b)
+   RowVec Hcart(RowVec A, RowVec B
+   RowVec Hcart(RowVec A, params RowVec[] RowVecs)
+   Matrix Hcart(Matrix A, Matrix B)
+   Matrix Hcart(Matrix A, params Matrix[] Matrices)
 
 **Parameters:**
 
@@ -52,7 +35,7 @@ A vector or matrix consisting of concatenated values.
       RowVec result = Hcart(1.0, B);
       
       // Output the result
-      console.writeline($"The concatenated matrix is: {rows}")
+      Console.Writeline($"The concatenated matrix is: {rows}");
    
    
 
@@ -62,8 +45,8 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 8: The name 'console' does not exist in the current context
       Line 8: The name 'rows' does not exist in the current context
+      Line 8: 'Console' does not contain a definition for 'Writeline'
    
 .. admonition:: Example
 
@@ -82,11 +65,11 @@ Ouput
           { 5, 6 },
           { 7, 8 }
       };
-      Concatenate the two matrix together
+      // Concatenate the two matrix together
       Matrix result = Hcart(A, B);
       
       // Output the result
-      console.writeline($"The concatenated matrix is: {result}")
+      Console.Writeline($"The concatenated matrix is: {result}");
    
    
 
@@ -96,7 +79,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 13: ; expected
-      Line 13: ; expected
-      Line 14: ; expected
+      Line 17: 'Console' does not contain a definition for 'Writeline'
    
