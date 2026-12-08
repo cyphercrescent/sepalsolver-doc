@@ -30,7 +30,7 @@ An array (vector) of dimension M or matrix of dimensions M x N populated with ra
    
       Matrix triMatrix = Randt(2, 3, 10, 15, 20);
       
-      // Display result// Display result
+      // Display result
       Console.WriteLine(triMatrix);
    
    
@@ -40,11 +40,6 @@ Ouput
    
    .. code-block::
    
-        15.0091   10.5783   14.8879
-        16.0210   13.9923   14.8001
+        17.4130   12.1711   12.7268
+        11.3111   14.6906   16.1250
       
-   <terminal>
-      13.2676   15.2280   17.8264
-      13.2270   11.4989   17.5193
-   </terminal>
-

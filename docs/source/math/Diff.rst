@@ -32,6 +32,7 @@ A new array of size less than 1 , where each element is the difference X[i+1] - 
       // Calculate the vector differences 
       double[] delta = Diff(values);
       
+      // Display the differences
       foreach (double d in delta)
           Console.Write(d + " ");
    

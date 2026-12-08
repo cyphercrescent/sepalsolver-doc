@@ -30,7 +30,7 @@ A new array or matrix with each element equal to function of inputed values wher
    .. code-block:: csharp
    
       // Create column vector
-      ColVec vec = new double[] { 1.0, 9.0, 16 64.0 };
+      ColVec vec = new double[] { 1.0, 9.0, 16, 64.0 };
       
       // Apply transformation
       ColVec result = Arrayfun(Sqrt, vec);
@@ -46,6 +46,8 @@ Ouput
    
    .. code-block::
    
-      ❌ Syntax Error in Documentation:
-      Line 2: Syntax error, ',' expected
+      1
+      3
+      4
+      8
    
