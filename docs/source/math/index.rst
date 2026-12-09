@@ -29,6 +29,10 @@ API Reference
    Reshape
    Hypot
    Abs
+   Mod
+   a2bModn
+   isPrime
+   Norm
    Flatten
    Zeros
    Ones
@@ -46,6 +50,9 @@ API Reference
    Vcart
    Pow
    Diff
+   Sum
+   Prod
+   Der
 
 See Also
 --------
