@@ -6,12 +6,12 @@ This method computes the result of raising x to the power n, returning x^n.
 
 .. code-block:: csharp
 
-   Pow(int x, int n)
+   double Pow(int x, int n)
    double Pow(double x, int n)
-   Pow(double x, double n)
-   Pow(Complex x, double n)
-   Pow(double x, Complex n)
-   Pow(Complex x, Complex n)
+   doublePow(double x, double n)
+   Complex Pow(Complex x, double n)
+   Complex Pow(double x, Complex n)
+   Complex Pow(Complex x, Complex n)
    RowVec Pow(double x, RowVec N)
    ColVec Pow(double x, ColVec N)
    Matrix Pow(double x, Matrix N)
