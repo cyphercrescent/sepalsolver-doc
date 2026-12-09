@@ -54,7 +54,7 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 3: 'SparseMatrix' does not contain a constructor that takes 2 arguments
+      Line 2: 'SparseMatrix' does not contain a constructor that takes 2 arguments
    
 .. admonition:: Example
 
@@ -93,5 +93,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 3: 'SparseMatrix' does not contain a constructor that takes 2 arguments
+      Line 2: 'SparseMatrix' does not contain a constructor that takes 2 arguments
    

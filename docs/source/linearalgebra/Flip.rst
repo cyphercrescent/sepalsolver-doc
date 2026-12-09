@@ -7,8 +7,16 @@ For a matrix A with n columns, the element A[i,j] becomes A[i,n-1-j] in the flip
 
 .. code-block:: csharp
 
-   Matrix Fliplr(Matrix A)
-   SparseMatrix Fliplr(SparseMatrix A)
+Matrix Fliplr(Matrix A)
+SparseMatrix Fliplr(SparseMatrix A)
+
+Ouput
+
+.. code-block::
+
+❌ Syntax Error in Documentation:
+Line 1: ; expected
+Line 2: ; expected
 
 **Parameters:**
 
@@ -24,6 +32,10 @@ A new matrix of the same dimensions as the input matrix A, with columns in rever
    
    .. code-block:: csharp
    
+      // import libraries
+      using System;
+      using static SepalSolver.Math;
+        
       // Create a 3×3 matrix
       Matrix A = new double[,] {
           {1, 2, 3},
@@ -65,6 +77,10 @@ Ouput
    
    .. code-block:: csharp
    
+      // import libraries
+      using System;
+      using static SepalSolver.Math;
+       
       // Create a 2×4 rectangular matrix
       Matrix A = new double[,] {
           {1, 2, 3, 4},

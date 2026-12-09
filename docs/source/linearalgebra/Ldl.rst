@@ -48,7 +48,7 @@ Such that A = L * D * L^T
       Console.WriteLine(D);
       
       // Verify the decomposition
-      Matrix reconstructed = L * D * L.T;
+      Matrix reconstructed = L * D * L.Transpose();
       Console.WriteLine("\nReconstructed A = L * D * L^T:");
       Console.WriteLine(reconstructed);
    
@@ -59,30 +59,9 @@ Ouput
    
    .. code-block::
    
-      Original matrix A:
-      
-         4.0000    2.0000    1.0000
-         2.0000    3.0000    0.5000
-         1.0000    0.5000    2.0000
-      
-      Lower triangular matrix L:
-      
-         1.0000    0.0000    0.0000
-         0.5000    1.0000    0.0000
-         0.2500    0.0000    1.0000
-      
-      Diagonal matrix D:
-      
-         4.0000    0.0000    0.0000
-         0.0000    2.0000    0.0000
-         0.0000    0.0000    1.7500
-      
-      Reconstructed A = L * D * L^T:
-      
-         4.0000    2.0000    1.0000
-         2.0000    3.0000    0.5000
-         1.0000    0.5000    2.0000
-      
+      ❌ Syntax Error in Documentation:
+      Line 20: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+   
 .. admonition:: Example
 
    Use LDL decomposition to solve a linear system Ax = b:
@@ -124,8 +103,8 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 17: The name 'ForwardSubstitution' does not exist in the current context
-      Line 20: The name 'DiagonalSolve' does not exist in the current context
-      Line 23: The name 'BackSubstitution' does not exist in the current context
-      Line 23: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
+      Line 16: The name 'ForwardSubstitution' does not exist in the current context
+      Line 19: The name 'DiagonalSolve' does not exist in the current context
+      Line 22: The name 'BackSubstitution' does not exist in the current context
+      Line 22: 'Matrix' does not contain a definition for 'Transpose' and no accessible extension method 'Transpose' accepting a first argument of type 'Matrix' could be found (are you missing a using directive or an assembly reference?)
    

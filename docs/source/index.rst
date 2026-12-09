@@ -27,6 +27,7 @@ Contents
 .. toctree::
 
    math/index
+   linearalgebra/index
    
 
 

@@ -99,7 +99,7 @@ Ouput
           if (i < 4) A[i, i+1] = -1.0;
       }
       
-      ColVec b = [3, 2, 2, 2, 1];
+      ColVec b = new double[] {3, 2, 2, 2, 1};
       
       // Solve with stricter tolerance and more iterations
       var (x, flag, relres, iter, resvec) = ConjGrad(A, b, tol: 1e-10, maxiter: 50);
@@ -125,5 +125,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 3: Array creation must have array size or array initializer
+      Line 2: Array creation must have array size or array initializer
    

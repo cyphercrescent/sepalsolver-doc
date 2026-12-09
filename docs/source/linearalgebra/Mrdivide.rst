@@ -60,7 +60,7 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 20: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
+      Line 19: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
    
 .. admonition:: Example
 
@@ -100,5 +100,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 18: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
+      Line 17: Cannot implicitly convert type 'SepalSolver.Matrix' to 'SepalSolver.RowVec'. An explicit conversion exists (are you missing a cast?)
    

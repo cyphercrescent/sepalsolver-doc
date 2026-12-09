@@ -15,7 +15,9 @@ API Reference
 
    Full
    Sparse
+   Spalloc
    Eye
+   Speye
    Triu
    Tril
    Flipud
@@ -23,7 +25,6 @@ API Reference
    Trireduce
    Bireduce
    Compan
-   Eig
    Diag
    Spdiag
    Spdiags
@@ -33,11 +34,9 @@ API Reference
    Ldl
    Svd
    Mldivide
+   LinSolve
    Mrdivide
    ConjGrad
-   GenMinRes
-   Symamd
-   Symrcm
 
 See Also
 --------
