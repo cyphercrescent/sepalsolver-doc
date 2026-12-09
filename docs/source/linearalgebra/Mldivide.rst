@@ -9,6 +9,7 @@ for overdetermined systems. The function is equivalent to MATLAB's backslash ope
 .. code-block:: csharp
 
    ColVec Mldivide(Matrix A, ColVec b)
+   ColVec Mldivide(SparseMatrix A, ColVec b)
    Matrix Mldivide(Matrix A, Matrix B)
 
 **Parameters:**

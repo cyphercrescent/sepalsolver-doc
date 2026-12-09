@@ -7,8 +7,6 @@ This function takes a sparse matrix and returns a standard dense matrix where al
 .. code-block:: csharp
 
    Matrix Full(SparseMatrix A)
-   Matrix Full(SparseColVec A)
-   Matrix Full(SparseRowVec A)
 
 **Parameters:**
 
@@ -34,7 +32,7 @@ A dense Matrix containing all elements from the sparse matrix, with zeros explic
       Matrix result = Full(sparseA);
       
       // Output the result
-      Console.WriteLine($"Full matrix:\n{result}")
+      Console.WriteLine($"Full matrix:\n{result}");
    
    
 
@@ -55,10 +53,6 @@ Ouput
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Create a sparse column vector
       SparseColVec sparseVec = new double[4];
       sparseVec[0] = 2.5;
@@ -68,7 +62,7 @@ Ouput
       Matrix result = Full(sparseVec);
       
       // Output the result
-      Console.WriteLine($"Full matrix from sparse vector:\n{result}")
+      Console.WriteLine($"Full matrix from sparse vector:\n{result}");
    
    
 

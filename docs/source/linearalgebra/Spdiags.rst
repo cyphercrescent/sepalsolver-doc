@@ -8,7 +8,9 @@ The function places the vectors in Alist along the diagonals specified by klist 
 .. code-block:: csharp
 
    SparseMatrix Spdiags(List<SparseColVec> Alist, List<int> klist)
-   Spdiags(List<ColVec> Alist, List<int> klist)
+   SparseMatrix Spdiags(List<ColVec> Alist, List<int> klist)
+   SparseMatrix Spdiags(List<ColVec> Alist, List<int> klist, int N)
+   SparseMatrix Spdiags(List<ColVec> Alist, List<int> klist, int M, int N)
 
 **Parameters:**
 
@@ -18,6 +20,9 @@ The function places the vectors in Alist along the diagonals specified by klist 
 * ``klist``: A list of integers specifying the diagonal positions where the vectors from Alist will be placed.
   Positive values represent super-diagonals (above main diagonal), zero represents the main diagonal,
   and negative values represent sub-diagonals (below main diagonal).
+* ``M``: The number of rows of the resulting sparse matrix.
+* ``N``: The number of columns of the resulting sparse matrix. For the three-argument overload, it is the size,
+  of the square N by N result.
 
 **Returns:**
 

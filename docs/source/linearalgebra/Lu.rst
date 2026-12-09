@@ -95,7 +95,7 @@ Ouput
       var (L, U, P) = Lu(A);
       
       // Reconstruct the permuted matrix: PA = L * U
-      Matrix PA = P * A;
+      Matrix PA = P.ApplyToRows(A);
       Matrix LU = L * U;
       
       // Output the results
@@ -113,24 +113,6 @@ Ouput
    
    .. code-block::
    
-      Original matrix A:
-      
-       1   2   3   4 
-       5   6   7   8 
-       9  10  11  12 
-      13  14  15  16 
-      
-      L * U reconstruction:
-      
-        13.0000   14.0000   15.0000   16.0000
-         1.0000    2.0000    3.0000    4.0000
-         9.0000   10.0000   11.0000   12.0000
-         5.0000    6.0000    7.0000    8.0000
-      
-      P * A (permuted A):
-      
-      13  14  15  16 
-       1   2   3   4 
-       9  10  11  12 
-       5   6   7   8 
-      
+      ❌ Syntax Error in Documentation:
+      Line 13: 'PermIndexer' does not contain a definition for 'ApplyToRows' and no accessible extension method 'ApplyToRows' accepting a first argument of type 'PermIndexer' could be found (are you missing a using directive or an assembly reference?)
+   
