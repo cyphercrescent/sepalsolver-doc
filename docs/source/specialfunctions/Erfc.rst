@@ -6,28 +6,14 @@ The complementary error function is widely used in probability theory, statistic
 
 .. code-block:: csharp
 
-double Erfc(double x)
-Complex Erfc(Complex x)
-Matrix Erfc(Matrix x)
-ColVec Erfc(ColVec x)
-RowVec Erfc(RowVec x)
-SparseMatrix Erfc(SparseMatrix x)
-SparseColVec Erfc(SparseColVec x)
-SparseRowVec Erfc(SparseRowVec x)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
-Line 7: ; expected
-Line 8: ; expected
+   double Erfc(double x)
+   Complex Erfc(Complex x)
+   Matrix Erfc(Matrix x)
+   ColVec Erfc(ColVec x)
+   RowVec Erfc(RowVec x)
+   SparseMatrix Erfc(SparseMatrix x)
+   SparseColVec Erfc(SparseColVec x)
+   SparseRowVec Erfc(SparseRowVec x)
 
 **Parameters:**
 
@@ -43,10 +29,6 @@ The value of the complementary error function erfc(x) evaluated at x. Returns a 
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the argument
       double x = 0.0;
       
@@ -65,20 +47,12 @@ Ouput
    
       erfc(0.0) = 1
    
-   <terminal>
-      erfc(0.0) = 1.000000
-   </terminal>
-
 .. admonition:: Example
 
    Compute the complementary error function at x = 1.0:
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the argument
       double x = 1.0;
       
@@ -97,7 +71,3 @@ Ouput
    
       erfc(1.0) = 0.15729920997081737
    
-   <terminal>
-      erfc(1.0) = 0.157299
-   </terminal>
-

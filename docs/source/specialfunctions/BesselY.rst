@@ -53,13 +53,10 @@ Ouput
    
    .. code-block:: csharp
    
-      // Import libraries
-      using System;
-      using SepalSolver;
-      using static SepalSolver.Math;
-      
       // Compute BesselY function
       var result = BesselY(1, 2.0);
+      
+      // Output result
       Console.WriteLine(result);
    
    
@@ -87,25 +84,9 @@ Ouput
       Xlabel("x-axis"); Ylabel("y-axis");
       Title("Bessel function Y");
       Legend(Enumerable.Range(0, 5).Select(i => "Y_"+ i + "(x)"), LowerRight);
-      SaveAs(imagepath + "BesselfunctionPlotY.png");
+      SaveAs("BesselfunctionPlotY.png");
    
-   
-
-Ouput
-
-   
-   .. code-block::
-   
-      ❌ Syntax Error in Documentation:
-      Line 11: The name 'imagepath' does not exist in the current context
-   
-   .. figure:: images/
+   .. figure:: images/BesselfunctionPlotY.png
       :align: center
-      :alt: 
+      :alt: BesselfunctionPlotY.png
    
-   <figure>
-      .. figure:: images/BesselfunctionPlotY.png
-         :align: center
-         :alt: BesselfunctionPlotY.png
-   </figure>
-

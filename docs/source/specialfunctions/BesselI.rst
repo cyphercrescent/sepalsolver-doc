@@ -91,9 +91,3 @@ Ouput
       :align: center
       :alt: BesselfunctionPlotI.png
    
-   <figure>
-      .. figure:: images/BesselfunctionPlotI.png
-         :align: center
-         :alt: BesselfunctionPlotI.png
-   </figure>
-

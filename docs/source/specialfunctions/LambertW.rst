@@ -6,16 +6,20 @@ The Lambert W function has multiple branches, where n specifies the branch numbe
 
 .. code-block:: csharp
 
-double LambertW(double n, double x)
-Complex LambertW(double n, Complex x)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
+   double LambertW(double x)
+   ColVec LambertW(ColVec x)
+   AutoDiff LambertW(AutoDiff x)
+   Matrix LambertW(Matrix x)
+   ColVec LambertW(ColVec x)
+   RowVec LambertW(RowVec x)
+   SparseMatrix LambertW(SparseMatrix x)
+   SparseColVec LambertW(SparseColVec x)
+   SparseRowVec LambertW(SparseRowVec x)
+   dynamic LambertW(int n, double x)
+   Complex LambertW(int n, Complex x)
+   AutoDiff LambertW(int n, AutoDiff x)
+   double LambertW(double n, double x)
+   Complex LambertW(double n, Complex x)
 
 **Parameters:**
 
@@ -32,10 +36,6 @@ The value of the Lambert W function W_n(x) evaluated at x for the specified bran
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the branch and argument
       double n = 0;
       double x = 1.0;
@@ -54,22 +54,14 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 10: Argument 1: cannot convert from 'double' to 'int'
+      Line 6: Argument 1: cannot convert from 'double' to 'int'
    
-   <terminal>
-      W_0(1.0) = 0.567143
-   </terminal>
-
 .. admonition:: Example
 
    Compute the Lambert W function -1 branch at x = -0.2:
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the branch and argument
       double n = -1;
       double x = -0.2;
@@ -88,9 +80,5 @@ Ouput
    .. code-block::
    
       ❌ Syntax Error in Documentation:
-      Line 10: Argument 1: cannot convert from 'double' to 'int'
+      Line 6: Argument 1: cannot convert from 'double' to 'int'
    
-   <terminal>
-      W_{-1}(-0.2) = -2.542641
-   </terminal>
-

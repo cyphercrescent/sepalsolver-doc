@@ -6,30 +6,15 @@ This method evaluates the Gamma function Γ(x), for a given real positive number
 
 .. code-block:: csharp
 
-double Gamma(double z)
-Complex Gamma(Complex z)
-Matrix Gamma(Matrix x)
-ColVec Gamma(ColVec x)
-RowVec Gamma(RowVec x)
-SparseMatrix Gamma(SparseMatrix x)
-SparseColVec Gamma(SparseColVec x)
-SparseRowVec Gamma(SparseRowVec x)
-double Gamma(double z, double tolerance = 1e-10)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
-Line 7: ; expected
-Line 8: ; expected
-Line 9: ; expected
+   double Gamma(double z)
+   Complex Gamma(Complex z)
+   Matrix Gamma(Matrix x)
+   ColVec Gamma(ColVec x)
+   RowVec Gamma(RowVec x)
+   SparseMatrix Gamma(SparseMatrix x)
+   SparseColVec Gamma(SparseColVec x)
+   SparseRowVec Gamma(SparseRowVec x)
+   double Gamma(double z, double tolerance = 1e-10)
 
 **Parameters:**
 
@@ -49,10 +34,6 @@ The value of the Gamma function at z.
       
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-      
       // compute Gamma(4)
       double result = Gamma(4);
       
@@ -68,8 +49,3 @@ Ouput
    
       6
    
-   <terminal>
-      
-      6.0000
-   </terminal>
-

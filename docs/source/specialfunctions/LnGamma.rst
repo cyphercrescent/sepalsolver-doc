@@ -7,28 +7,14 @@ It satisfies the functional equation ln(Γ(x+1)) = ln(Γ(x)) + ln(x) and is rela
 
 .. code-block:: csharp
 
-double LnGamma(double x)
-Complex LnGamma(Complex x)
-Matrix LnGamma(Matrix x)
-ColVec LnGamma(ColVec x)
-RowVec LnGamma(RowVec x)
-SparseMatrix LnGamma(SparseMatrix x)
-SparseColVec LnGamma(SparseColVec x)
-SparseRowVec LnGamma(SparseRowVec x)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
-Line 7: ; expected
-Line 8: ; expected
+   double LnGamma(double x)
+   Complex LnGamma(Complex x)
+   Matrix LnGamma(Matrix x)
+   ColVec LnGamma(ColVec x)
+   RowVec LnGamma(RowVec x)
+   SparseMatrix LnGamma(SparseMatrix x)
+   SparseColVec LnGamma(SparseColVec x)
+   SparseRowVec LnGamma(SparseRowVec x)
 
 **Parameters:**
 
@@ -44,10 +30,6 @@ The value of the natural logarithm of the gamma function ln(Γ(x)) evaluated at 
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the argument
       double x = 1.0;
       
@@ -66,20 +48,12 @@ Ouput
    
       ln(Γ(1.0)) = 0
    
-   <terminal>
-      ln(Γ(1.0)) = 0.000000
-   </terminal>
-
 .. admonition:: Example
 
    Compute the log-gamma function at x = 5.5:
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the argument
       double x = 5.5;
       
@@ -98,7 +72,3 @@ Ouput
    
       ln(Γ(5.5)) = 3.9578139676187165
    
-   <terminal>
-      ln(Γ(5.5)) = 3.957813
-   </terminal>
-

@@ -6,28 +6,14 @@ The Laguerre polynomials are orthogonal polynomials that arise in quantum mechan
 
 .. code-block:: csharp
 
-double Laguerre(int n, double x)
-Complex Laguerre(int n, Complex x)
-Matrix Laguerre(int i, Matrix x)
-ColVec Laguerre(int i, ColVec x)
-RowVec Laguerre(int i, RowVec x)
-SparseMatrix Laguerre(int i, SparseMatrix x)
-SparseColVec Laguerre(int i, SparseColVec x)
-SparseRowVec Laguerre(int i, SparseRowVec x)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
-Line 7: ; expected
-Line 8: ; expected
+   double Laguerre(int n, double x)
+   Complex Laguerre(int n, Complex x)
+   Matrix Laguerre(int i, Matrix x)
+   ColVec Laguerre(int i, ColVec x)
+   RowVec Laguerre(int i, RowVec x)
+   SparseMatrix Laguerre(int i, SparseMatrix x)
+   SparseColVec Laguerre(int i, SparseColVec x)
+   SparseRowVec Laguerre(int i, SparseRowVec x)
 
 **Parameters:**
 
@@ -44,10 +30,6 @@ The value of the Laguerre polynomial L_n(x) evaluated at x. Returns a double-pre
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the degree and argument
       int n = 0;
       double x = 1.0;
@@ -67,20 +49,12 @@ Ouput
    
       L_0(1.0) = 1
    
-   <terminal>
-      L_0(1.0) = 1.000000
-   </terminal>
-
 .. admonition:: Example
 
    Compute the Laguerre polynomial of degree 3 at x = 2.0:
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the degree and argument
       int n = 3;
       double x = 2.0;
@@ -100,7 +74,3 @@ Ouput
    
       L_3(2.0) = -0.3333333333333333
    
-   <terminal>
-      L_3(2.0) = -0.333333
-   </terminal>
-

@@ -6,28 +6,14 @@ The Hermite polynomials are orthogonal polynomials that arise in quantum mechani
 
 .. code-block:: csharp
 
-double HermiteH(int n, double x)
-Complex HermiteH(int n, Complex x)
-Matrix HermiteH(int i, Matrix x)
-ColVec HermiteH(int i, ColVec x)
-RowVec HermiteH(int i, RowVec x)
-SparseMatrix HermiteH(int i, SparseMatrix x)
-SparseColVec HermiteH(int i, SparseColVec x)
-SparseRowVec HermiteH(int i, SparseRowVec x)
-
-Ouput
-
-.. code-block::
-
-❌ Syntax Error in Documentation:
-Line 1: ; expected
-Line 2: ; expected
-Line 3: ; expected
-Line 4: ; expected
-Line 5: ; expected
-Line 6: ; expected
-Line 7: ; expected
-Line 8: ; expected
+   double HermiteH(int n, double x)
+   Complex HermiteH(int n, Complex x)
+   Matrix HermiteH(int i, Matrix x)
+   ColVec HermiteH(int i, ColVec x)
+   RowVec HermiteH(int i, RowVec x)
+   SparseMatrix HermiteH(int i, SparseMatrix x)
+   SparseColVec HermiteH(int i, SparseColVec x)
+   SparseRowVec HermiteH(int i, SparseRowVec x)
 
 **Parameters:**
 
@@ -44,10 +30,6 @@ The value of the Hermite polynomial H_n(x) evaluated at x. Returns a double-prec
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-        
       // Define the degree and argument
       int n = 0;
       double x = 1.0;
@@ -67,20 +49,12 @@ Ouput
    
       H_0(1.0) = 1
    
-   <terminal>
-      H_0(1.0) = 1.000000
-   </terminal>
-
 .. admonition:: Example
 
    Compute the Hermite polynomial of degree 3 at x = 2.0:
    
    .. code-block:: csharp
    
-      // import libraries
-      using System;
-      using static SepalSolver.Math;
-       
       // Define the degree and argument
       int n = 3;
       double x = 2.0;
@@ -100,7 +74,3 @@ Ouput
    
       H_3(2.0) = 40
    
-   <terminal>
-      H_3(2.0) = 40.000000
-   </terminal>
-
